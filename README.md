@@ -23,6 +23,9 @@ uv sync --all-groups
 uv run python reproduce.py demo
 ```
 
+Got the code as a ZIP download instead (for example from an anonymised review copy)? Skip the `git clone` line:
+unzip, open a terminal in the unzipped folder, and run the other two commands. Nothing here needs the Git history.
+
 The demo builds a tiny project with one rule ("the UI must not import the database layer"), pushes a change that
 breaks it, and runs SARMS. You see every step and, at the end:
 
