@@ -194,6 +194,11 @@ def run(repo, out=None, model=None, base_url=None, tests=None, onto=None, dry_ru
         ("Indirect violations", len([r for r in viol if not r.get("direct")])),
     ], log)
     outcomes = []
+    # Fixes are applied one after another: each later violation is drafted and gated on top of the previous applied
+    # fix, so every fix lands as its own commit on the fixes branch (earlier ones are never overwritten) and reverts on
+    # its own. G0 always judges the developer's change (head^..head), whatever the base.
+    base = head
+    dev_parent = git(repo, "rev-parse", f"{head}^", check=False).strip() or None
     for r in demoted:
         x = undone_for(r)[-1]
         why = f"rule demoted: a human fixed the system's change ({x['how']} {x['by'][:12]} of {x['fix'][:12]})"
@@ -203,14 +208,19 @@ def run(repo, out=None, model=None, base_url=None, tests=None, onto=None, dry_ru
         edge = f"{r['edge_from']}->{r['edge_to']}"
         log(f"[draft] {edge} ({r['rule_id']})")
         # second guard: whatever a human undid anywhere is never drafted again, even under another rule
-        result, d = draft_one(repo, head, rules_dir, out, edge=edge, tests=tests, model=model, base_url=base_url, template=template,
-                              log=lambda s: log("   " + s), reverted=fixed)
+        try:
+            result, d = draft_one(repo, base, rules_dir, out, edge=edge, tests=tests, model=model, base_url=base_url, template=template,
+                                  log=lambda s: log("   " + s), reverted=fixed)
+        except SystemExit:
+            # the violation is no longer present on the base: an earlier fix in this run removed it as well
+            outcomes.append({"edge": edge, "rule": r["rule_id"], "outcome": "resolved", "why": "gone after an earlier fix in this run"})
+            continue
         led.record_action(head, "draft", r["rule_id"], {"verdict": result["verdict"], "tries": result["tries"], "dir": str(d)})
         if result["verdict"] != "draft_passes":
             led.record_action(head, "escalate", r["rule_id"], {"reason": "no draft passed the static checks", "dir": str(d)})
             outcomes.append({"edge": edge, "rule": r["rule_id"], "outcome": "left_standing", "why": "no passing draft"})
             continue
-        record, path = run_gate(repo, head, rules_dir, d, out, tests=tests, log=lambda s: log("   " + s))
+        record, path = run_gate(repo, base, rules_dir, d, out, tests=tests, log=lambda s: log("   " + s), author_parent=dev_parent)
         led.record_action(head, "gate", r["rule_id"], {"verdict": record["verdict"], "stopped_at": record.get("stopped_at"), "decision": str(path)})
         if record["verdict"] != "accept" or dry_run:
             outcomes.append({"edge": edge, "rule": r["rule_id"], "outcome": "left_standing" if record["verdict"] != "accept" else "dry_run",
@@ -220,6 +230,7 @@ def run(repo, out=None, model=None, base_url=None, tests=None, onto=None, dry_ru
             continue
         fix = apply_decision(repo, path, d, ledger=led, onto=onto, push=push, log=lambda s: log("   " + s))
         outcomes.append({"edge": edge, "rule": r["rule_id"], "outcome": "applied", "commit": fix, "decision": str(path)})
+        base = fix
     report = {"repo": repo.name, "head": head, "rules": {"written": len([x for x in load_rules(rules_dir) if x["source"]["type"] != "recovered"]),
                                                           "certified": len(rules), "changes": {k: len(v) for k, v in changes.items() if k in ("new", "kept", "retired")},
                                                           "verified": verified},

@@ -52,7 +52,14 @@ def test_gate_accepts_a_real_fix_and_the_kernel_lands_it(repo, tmp_path):
     assert result["verdict"] == "draft_passes"
     record, path = run_gate(repo, sha, rules_dir, d, rms, tests="python -m pytest -q -p no:cacheprovider", log=lambda s: None)
     assert record["verdict"] == "accept", [(x["line"], x["pass"], x["evidence"]) for x in record["gate"]]
-    assert [x["pass"] for x in record["gate"]] == [True] * 9
+    import shutil
+    if shutil.which("mutmut"):
+        assert [x["pass"] for x in record["gate"]] == [True] * 9
+    else:
+        # G4 could not run here: recorded as not evaluated (never as passed); the default policy does not block on it
+        assert [x["pass"] for x in record["gate"]] == [True] * 4 + [None] + [True] * 4
+        assert record["gate"][4]["status"] == "not_evaluated"
+    assert record["candidate_tree"]
     from sarms.verify.gate import _salt
     assert verify_signature(record, _salt(repo))
     led = Ledger(rms / "sthg")

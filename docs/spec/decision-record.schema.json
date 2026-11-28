@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "sarms/decision-record.schema.json",
-  "title": "Decision record (.rms/decisions/<sha>.json), spec v0",
+  "title": "Decision record (.rms/decisions/<sha>-<draft>.json), spec v0.2",
   "description": "What the gate decided about one draft. The kernel executes nothing else; a gate line without evidence is a fail; verdict accept is applied without a human in the loop.",
   "type": "object",
   "additionalProperties": false,
@@ -73,7 +73,7 @@
               "boolean",
               "null"
             ],
-            "description": "null = not reached because an earlier line failed"
+            "description": "true only when status is pass; null = not reached, or not evaluated"
           },
           "evidence": {
             "type": [
@@ -81,6 +81,15 @@
               "null"
             ],
             "description": "the evidence field(s) named in docs/spec/gate.md for this line"
+          },
+          "status": {
+            "enum": [
+              "pass",
+              "fail",
+              "not_evaluated",
+              "not_reached"
+            ],
+            "description": "pass/fail; not_evaluated = the line could not run (e.g. no mutation tool); not_reached = an earlier line stopped the run. A not-evaluated line is never recorded as passed."
           }
         }
       }
@@ -120,6 +129,28 @@
       ],
       "pattern": "^[0-9a-f]{40}$",
       "description": "sha of the system's own commit when verdict = accept; null otherwise"
+    },
+    "candidate_tree": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Git tree id of the gate's own re-applied candidate; the kernel lands only a commit with this tree"
+    },
+    "seconds": {
+      "type": "number",
+      "description": "wall time of the gate run (outside the signature)"
+    },
+    "timings": {
+      "type": "object",
+      "description": "seconds per stage and Differ cache hits (outside the signature)"
+    },
+    "stopped_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "the first line that did not pass, or null when accepted (outside the signature)"
     }
   }
 }

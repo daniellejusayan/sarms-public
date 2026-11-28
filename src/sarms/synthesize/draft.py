@@ -30,12 +30,15 @@ import sys
 import time
 from pathlib import Path
 
-from sarms.differ.diff import VIOLATION_LABELS, diff_commit
+from sarms.differ.cache import diff_cached
+from sarms.differ.diff import VIOLATION_LABELS, diff_commit  # noqa: F401  (diff_commit kept for callers importing it from here)
 from sarms.mining.common import git, module_matches, patch_fingerprint, resolve_ref, worktree_path
 from sarms.mining.tree import pythonpath
 from sarms.rules.compile import load_bundle, load_rules
 from sarms.synthesize import llm
 from sarms.synthesize import prompt as P
+from sarms.verify.candidate import apply_patch, make_patch, patch_text, tree_id
+from sarms.verify.runner import run_command
 
 BLOCK = re.compile(r"FILE:\s*(?P<path>\S+)\s*\n<{7} FIND\n(?P<find>.*?)\n?={7}\n(?P<repl>.*?)\n?>{7} REPLACE", re.S)
 REASON = re.compile(r"^REASON:\s*(.+)$", re.M)
@@ -52,8 +55,24 @@ def parse(reply: str):
     return blocks, reason, problems
 
 
+def _newline(tree: Path, rel: Path, existing: bytes | None) -> str:
+    """The line ending a file in this checkout should have: an existing file keeps its own; a new file follows
+    Git's rules for its path (`eol` attribute, then core.autocrlf), so the copy holds what a checkout would."""
+    if existing is not None:
+        return "\r\n" if b"\r\n" in existing else "\n"
+    attr = subprocess.run(["git", "-C", str(tree), "check-attr", "eol", "--", rel.as_posix()], capture_output=True, text=True).stdout
+    if attr.strip().endswith(": crlf"):
+        return "\r\n"
+    if attr.strip().endswith(": lf"):
+        return "\n"
+    auto = subprocess.run(["git", "-C", str(tree), "config", "core.autocrlf"], capture_output=True, text=True).stdout.strip().lower()
+    return "\r\n" if auto == "true" else "\n"
+
+
 def apply(tree: Path, blocks, allowed_roots):
-    """Apply blocks to the copy. -> problems (empty = applied)."""
+    """Apply blocks to the copy. -> problems (empty = applied). Text is matched with normalised newlines and written
+    back with the file's own line ending (never the platform's), so the copy is byte-for-byte what the saved patch
+    recreates."""
     problems = []
     for path, find, repl in blocks:
         rel = Path(path.lstrip("./"))
@@ -72,12 +91,14 @@ def apply(tree: Path, blocks, allowed_roots):
                 problems.append(f"{path}: empty FIND but the file exists")
                 continue
             f.parent.mkdir(parents=True, exist_ok=True)
-            f.write_text(repl.rstrip("\n") + "\n", encoding="utf-8")
+            f.write_text(repl.rstrip("\n") + "\n", encoding="utf-8", newline=_newline(tree, rel, None))
             continue
         if not f.exists():
             problems.append(f"{path}: file does not exist, so there is nothing to FIND in it; edit one of the files you were "
                             f"shown, or create a new file with an EMPTY FIND block")
             continue
+        raw = f.read_bytes()
+        nl = _newline(tree, rel, raw)
         src = f.read_text(encoding="utf-8")
         n = src.count(find)
         if n == 0:
@@ -93,7 +114,7 @@ def apply(tree: Path, blocks, allowed_roots):
         if n > 1:
             problems.append(f"{path}: FIND text occurs {n} times; include more context lines")
             continue
-        f.write_text(src.replace(find, repl, 1), encoding="utf-8")
+        f.write_text(src.replace(find, repl, 1), encoding="utf-8", newline=nl)
     return problems
 
 
@@ -238,14 +259,27 @@ def fresh_copy(repo_dir: Path, sha: str):
 
 
 def run_tests(tree: Path, cmd: str, timeout: int):
-    t0 = time.time()
-    try:
-        p = subprocess.run(cmd, shell=True, cwd=tree, capture_output=True, text=True, timeout=timeout)
-        out = (p.stdout + p.stderr)
-        return {"command": cmd, "exit": p.returncode, "pass": p.returncode == 0, "seconds": round(time.time() - t0, 1),
-                "tail": out[-3000:]}
-    except subprocess.TimeoutExpired:
-        return {"command": cmd, "exit": None, "pass": False, "seconds": timeout, "tail": "timeout"}
+    """The draft stage's G3: the same runner the gate uses (sarms.verify.runner)."""
+    return run_command(cmd, cwd=tree, timeout=timeout)
+
+
+def verify_patch(repo_dir: Path, sha: str, patch: bytes, expect_tree: str):
+    """Phase-2 check: the saved patch alone, applied to a clean copy of the commit, must recreate the drafted
+    candidate exactly (same Git tree id). -> problems (empty = faithful)."""
+    wt = worktree_path(repo_dir, "patchcheck").resolve()
+    if not wt.exists():
+        git(repo_dir, "worktree", "add", "--detach", "-f", str(wt), sha)
+    else:
+        git(wt, "checkout", "-q", "--force", sha)
+        git(wt, "reset", "-q", "--hard", sha)
+        git(wt, "clean", "-fdq")
+    ok, msg = apply_patch(wt, patch)
+    if not ok:
+        return [f"the saved patch does not apply to a clean copy: {msg[-300:]}"]
+    got = tree_id(wt)
+    if got != expect_tree:
+        return [f"the saved patch does not recreate the candidate (tree {got[:12]} != {expect_tree[:12]})"]
+    return []
 
 
 def draft_one(repo_dir, sha=None, rules_dir=None, rms_dir=None, edge=None, pick_mode="direct", tests=None,
@@ -263,7 +297,7 @@ def draft_one(repo_dir, sha=None, rules_dir=None, rms_dir=None, edge=None, pick_
     # the draft step works only in its own copy (<repo>.draft), never in the shared <repo>.wt worktree,
     # so a replay running at the same time cannot change what it sees
     copy = fresh_copy(repo_dir, sha)
-    before = diff_commit(repo_dir, sha, rules_dir, rms, src, tree=copy)
+    before = diff_cached(repo_dir, sha, rules_dir, rms, src=src, tree=copy)
     v = pick(before, edge)
     rule = rules.get(v["rule_id"])
     before_set = {(r["contract"], r["edge_from"], r["edge_to"]) for r in before["rows"] if r["label"] in VIOLATION_LABELS}
@@ -321,8 +355,12 @@ def draft_one(repo_dir, sha=None, rules_dir=None, rms_dir=None, edge=None, pick_
             result["attempts"].append(att)
             log(f"  attempt {attempt}: {problems[0]}")
             continue
-        patch = git(copy, "diff", "--", ".", check=False) + git(copy, "ls-files", "--others", "--exclude-standard", check=False)
-        (out / f"patch{attempt}.diff").write_text(patch)
+        # the candidate as data: new files with their contents, Git-normalised bytes (sarms.verify.candidate); its
+        # tree id is taken now, before any test run can leave files behind in the copy
+        patch_bytes = make_patch(copy)
+        patch = patch_text(patch_bytes)
+        cand_tree = tree_id(copy)
+        (out / f"patch{attempt}.diff").write_bytes(patch_bytes)
         fp = patch_fingerprint(patch)
         again = [x["fix"] for x in reverted if fp and fp == x["fingerprint"]]
         if again:
@@ -358,7 +396,7 @@ def draft_one(repo_dir, sha=None, rules_dir=None, rms_dir=None, edge=None, pick_
             result["attempts"].append(att)
             log(f"  attempt {attempt}: still imports {v['edge_to']} ({len(left)} line(s))")
             continue
-        after = diff_commit(repo_dir, sha, rules_dir, None, src, tree=copy, write_files=False)
+        after = diff_cached(repo_dir, sha, rules_dir, None, src=src, tree=copy, write_files=False)
         after_set = {(r["contract"], r["edge_from"], r["edge_to"]) for r in after["rows"] if r["label"] in VIOLATION_LABELS}
         gone = (v["contract"], v["edge_from"], v["edge_to"]) not in after_set
         new = sorted(after_set - before_set)
@@ -367,11 +405,24 @@ def draft_one(repo_dir, sha=None, rules_dir=None, rms_dir=None, edge=None, pick_
         if tests and att["g1"]["pass"]:
             att["g3"] = run_tests(copy, tests, test_timeout)
         ok = att["g1"]["pass"] and (att.get("g3", {"pass": True})["pass"])
+        if ok:
+            faithful = verify_patch(repo_dir, sha, patch_bytes, cand_tree)
+            att["patch_check"] = {"candidate_tree": cand_tree, "faithful": not faithful, "problems": faithful}
+            if faithful:
+                # a defect of the recording, not of the model's edit: escalate rather than hand the gate a wrong patch
+                att["problems"] = faithful
+                ok = False
         att["pass"] = ok
         result["attempts"].append(att)
+        if att.get("patch_check", {}).get("problems"):
+            log(f"  attempt {attempt}: {att['patch_check']['problems'][0]}")
+            break
         if ok:
             result["verdict"] = "draft_passes"
-            (out / "patch.diff").write_text(patch)
+            result["candidate_tree"] = cand_tree
+            if "g3" in att:
+                att["g3"]["candidate_tree"] = cand_tree
+            (out / "patch.diff").write_bytes(patch_bytes)
             log(f"  attempt {attempt}: PASS — violation gone, {len(after_set)} violations left (was {len(before_set)})"
                 + (f"; tests pass in {att['g3']['seconds']}s" if "g3" in att else ""))
             break

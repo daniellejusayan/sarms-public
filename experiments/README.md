@@ -19,6 +19,7 @@ those raw results from scratch. Use the `paper-measured` tag to get the paper's 
 | RQ4 evidence | `dst_evidence.py` | `dst-evidence.md` | How often a draft that passes the static checks also passes the test, by kind of fix. |
 | Tables and numbers | `make_tables.py` | `generated/*.tex`, `summary.md` | Pure standard library. `expected/` holds the files the paper was compiled with. |
 | Inspect by hand | `make_report.py` | `report.html` | One page with every plant, every draft, every gate verdict and patch. |
+| Repaired gate (Threats) | `tools/bench_gate.py`, then `bench-safer-fixes/combine.py` | `bench-safer-fixes/*/bench.csv` | 104 plant × drafter cases, each run with reuse off and on; compared with `fi-full-gate.csv` (the measured gate). Needs the `paper-repaired` version. |
 
 `subjects.csv` pins all 38 field-run subjects to the exact commit the paper analysed (`commit`), with the paper's
 outcome (`paper_status`), the commit count and the sampling step. For the 29 completed runs the commit is the one

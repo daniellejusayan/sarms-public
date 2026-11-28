@@ -18,6 +18,7 @@ import subprocess
 from pathlib import Path
 
 from sarms.mining.common import git, patch_fingerprint
+from sarms.verify.candidate import apply_patch, read_patch, tree_id
 from sarms.verify.gate import _salt, verify_signature
 
 BOT = ["-c", "user.name=sensolens-sarms", "-c", "user.email=sensolens-sarms@sarms.invalid"]
@@ -34,7 +35,7 @@ def apply_decision(repo_dir, record_path, draft_dir, ledger=None, branch="sarms/
         return None
     if not verify_signature(record, _salt(repo_dir)):
         raise PermissionError("decision record signature does not verify; the kernel refuses")
-    patch = (draft_dir / "patch.diff").read_text()
+    patch = read_patch(draft_dir)
     base = record["sha"]
     target = onto or branch
     # work on a detached worktree so the developer's checkout is never touched
@@ -43,9 +44,12 @@ def apply_decision(repo_dir, record_path, draft_dir, ledger=None, branch="sarms/
     git(repo_dir, "worktree", "prune", check=False)
     subprocess.run(["git", "-C", str(repo_dir), "worktree", "add", "--detach", "-f", str(wt), base], check=True, capture_output=True)
     try:
-        r = subprocess.run(["git", "-C", str(wt), "apply", "--whitespace=nowarn", "-"], input=patch, text=True, capture_output=True)
-        if r.returncode != 0:
-            raise RuntimeError("patch does not apply on the base commit: " + r.stderr[-300:])
+        ok, msg = apply_patch(wt, patch)
+        if not ok:
+            raise RuntimeError("patch does not apply on the base commit: " + msg[-300:])
+        # what lands is exactly what the gate verified: the same candidate tree
+        if record.get("candidate_tree") and tree_id(wt) != record["candidate_tree"]:
+            raise RuntimeError("the patch does not recreate the tree the gate verified; refusing to land it")
         subprocess.run(["git", "-C", str(wt), "add", "-A"], check=True, capture_output=True)
         v = json.loads((draft_dir / "result.json").read_text()).get("violation") or {}
         msg = (f"sarms: {v.get('edge_from')} must not import {v.get('edge_to')} ({v.get('rule_id')})\n\n"

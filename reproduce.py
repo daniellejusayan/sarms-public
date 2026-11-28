@@ -93,6 +93,34 @@ def recorded_rq3_rq4():
     return out
 
 
+def repaired_gate_claim():
+    """The paper's Threats section: re-running 104 plant-drafter cases with the repaired gate accepted 6 more correct
+    fixes, lost none, and cut the gate's median time from 11.8 to 6.7 s (reuse off -> on)."""
+    b = EXP / "bench-safer-fixes"
+    if not (b / "full" / "bench.csv").exists():
+        return []
+    import statistics  # noqa: PLC0415
+    full = list(csv.DictReader(open(b / "full" / "bench.csv", encoding="utf-8")))
+    rerun = list(csv.DictReader(open(b / "g8-rerun" / "bench.csv", encoding="utf-8")))
+    redo = {r["repo"] for r in rerun}
+    rows = [r for r in full if r["repo"] not in redo] + rerun
+    pair = {}
+    for r in rows:
+        pair.setdefault((r["repo"], r["n"], r["drafter"]), {})[r["mode"]] = r
+    old = {(r["repo"], r["n"], r["drafter"]): r for r in csv.DictReader(open(EXP / "fi-full-gate.csv", encoding="utf-8"))}
+    gained = lost = 0
+    for k, v in pair.items():
+        o_acc = k in old and old[k]["verdict"] == "accept"
+        n_acc = v["on"]["verdict"] == "accept"
+        gained += (not o_acc) and n_acc
+        lost += o_acc and not n_acc
+    med = {m: statistics.median(float(r["gate_s"]) for r in rows if r["mode"] == m and float(r["gate_s"]) > 0) for m in ("off", "on")}
+    return [("plant-drafter cases re-run", "104", str(len(pair))),
+            ("more correct fixes accepted than the measured gate", "6", str(gained)),
+            ("fixes accepted before and now refused", "0", str(lost)),
+            ("gate median seconds, reuse off -> on", "11.8 -> 6.7", f"{med['off']:.1f} -> {med['on']:.1f}")]
+
+
 def cmd_check(_a):
     header("CHECK: rebuild the paper's tables and numbers from the shipped raw results")
     gen = RESULTS / "generated"
@@ -127,6 +155,15 @@ def cmd_check(_a):
         allok &= same_r
         print(f"  {label:60} paper {paper:>16}  report {rep:>16}   {ok(same_r)}")
         lines.append(f"| {label} | {paper} | {rep} | {src} |")
+    rep = repaired_gate_claim()
+    if rep:
+        print(f"\n  {BOLD}The repaired gate (Threats to Validity), from experiments/bench-safer-fixes{END}")
+        lines += ["", "## The repaired gate", "", "| quantity | paper | rebuilt |", "| --- | --- | --- |"]
+        for label, paper, got in rep:
+            same_g = paper == got
+            allok &= same_g
+            print(f"  {label:60} paper {paper:>16}  rebuilt {got:>16}   {ok(same_g)}")
+            lines.append(f"| {label} | {paper} | {got} |")
     verdict = "ALL NUMBERS MATCH THE PAPER" if allok else "SOME NUMBERS DIFFER (see the report)"
     print(f"\n  {BOLD}{verdict}{END}")
     lines += ["", f"**{verdict}**"]
