@@ -1,0 +1,23 @@
+{'repo': 'ggshield', 'n': '1', 'kind': 'unused', 'drafter': 'qwen', 'suite_with_fix': 'pass', 'summary': '3145 passed, 144 skipped, 91 deselected, 711 warnings in 147.23s (0:02:27)', 'seconds': 152}
+{'repo': 'ggshield', 'n': '1', 'kind': 'unused', 'drafter': 'template', 'suite_with_fix': 'pass', 'summary': '3145 passed, 144 skipped, 91 deselected, 711 warnings in 143.30s (0:02:23)', 'seconds': 146}
+{'repo': 'ggshield', 'n': '1', 'kind': 'unused', 'drafter': 'oracle', 'suite_with_fix': 'pass', 'summary': '3145 passed, 144 skipped, 91 deselected, 711 warnings in 138.08s (0:02:18)', 'seconds': 143}
+{'repo': 'ggshield', 'n': '2', 'kind': 'unused', 'drafter': 'qwen', 'suite_with_fix': 'pass', 'summary': '3145 passed, 144 skipped, 91 deselected, 711 warnings in 131.14s (0:02:11)', 'seconds': 134}
+{'repo': 'checkov', 'n': '1', 'kind': 'unused', 'drafter': 'template', 'suite_with_fix': 'pass', 'summary': '5253 passed, 40 skipped, 1 xfailed, 2 warnings in 304.14s (0:05:04)', 'seconds': 321}
+{'repo': 'checkov', 'n': '1', 'kind': 'unused', 'drafter': 'oracle', 'suite_with_fix': 'fail (1)', 'summary': '1 failed, 5252 passed, 40 skipped, 1 xfailed, 2 warnings in 298.21s (0:04:58)', 'suite_at_plant_without_fix': 'pass', 'seconds': 542}
+{'repo': 'checkov', 'n': '2', 'kind': 'unused', 'drafter': 'qwen', 'suite_with_fix': 'fail (1)', 'summary': '1 failed, 5252 passed, 40 skipped, 1 xfailed, 2 warnings in 315.94s (0:05:15)', 'suite_at_plant_without_fix': 'fail (1)', 'seconds': 514}
+{'repo': 'checkov', 'n': '2', 'kind': 'unused', 'drafter': 'template', 'suite_with_fix': 'pass', 'summary': '5253 passed, 40 skipped, 1 xfailed, 2 warnings in 396.80s (0:06:36)', 'seconds': 409}
+{'repo': 'checkov', 'n': '2', 'kind': 'unused', 'drafter': 'oracle', 'suite_with_fix': 'fail (1)', 'summary': '1 failed, 5252 passed, 40 skipped, 1 xfailed, 2 warnings in 475.37s (0:07:55)', 'suite_at_plant_without_fix': 'fail (1)', 'seconds': 903}
+{'repo': 'ggshield', 'n': '2', 'kind': 'unused', 'drafter': 'template', 'suite_with_fix': 'pass', 'summary': '3145 passed, 144 skipped, 91 deselected, 711 warnings in 272.56s (0:04:32)', 'seconds': 282}
+{'repo': 'ggshield', 'n': '2', 'kind': 'unused', 'drafter': 'oracle', 'suite_with_fix': 'pass', 'summary': '3145 passed, 144 skipped, 91 deselected, 711 warnings in 279.99s (0:04:39)', 'seconds': 286}
+{'repo': 'kedro', 'n': '1', 'kind': 'unused', 'drafter': 'qwen', 'suite_with_fix': 'pass', 'summary': '2424 passed, 1 skipped, 7 deselected in 234.42s (0:03:54)', 'seconds': 246}
+{'repo': 'kedro', 'n': '1', 'kind': 'unused', 'drafter': 'template', 'suite_with_fix': 'pass', 'summary': '2424 passed, 1 skipped, 7 deselected in 242.21s (0:04:02)', 'seconds': 250}
+{'repo': 'kedro', 'n': '1', 'kind': 'unused', 'drafter': 'oracle', 'suite_with_fix': 'pass', 'summary': '2424 passed, 1 skipped, 7 deselected in 218.90s (0:03:38)', 'seconds': 226}
+{'repo': 'kedro', 'n': '2', 'kind': 'unused', 'drafter': 'qwen', 'suite_with_fix': 'pass', 'summary': '2424 passed, 1 skipped, 7 deselected in 208.69s (0:03:28)', 'seconds': 215}
+{'repo': 'kedro', 'n': '2', 'kind': 'unused', 'drafter': 'template', 'suite_with_fix': 'pass', 'summary': '2424 passed, 1 skipped, 7 deselected in 230.44s (0:03:50)', 'seconds': 237}
+{'repo': 'kedro', 'n': '2', 'kind': 'unused', 'drafter': 'oracle', 'suite_with_fix': 'pass', 'summary': '2424 passed, 1 skipped, 7 deselected in 228.59s (0:03:48)', 'seconds': 236}
+{'repo': 'wemake-python-styleguide', 'n': '1', 'kind': 'unused', 'drafter': 'qwen', 'suite_with_fix': 'pass', 'summary': '27559 passed, 178 skipped, 64 deselected in 162.95s (0:02:42)', 'seconds': 173}
+{'repo': 'wemake-python-styleguide', 'n': '1', 'kind': 'unused', 'drafter': 'template', 'suite_with_fix': 'pass', 'summary': '27559 passed, 178 skipped, 64 deselected in 160.04s (0:02:40)', 'seconds': 169}
+{'repo': 'wemake-python-styleguide', 'n': '1', 'kind': 'unused', 'drafter': 'oracle', 'suite_with_fix': 'pass', 'summary': '27559 passed, 178 skipped, 64 deselected in 139.24s (0:02:19)', 'seconds': 148}
+{'repo': 'wemake-python-styleguide', 'n': '2', 'kind': 'unused', 'drafter': 'qwen', 'suite_with_fix': 'pass', 'summary': '27559 passed, 178 skipped, 64 deselected in 134.93s (0:02:14)', 'seconds': 143}
+{'repo': 'wemake-python-styleguide', 'n': '2', 'kind': 'unused', 'drafter': 'template', 'suite_with_fix': 'pass', 'summary': '27559 passed, 178 skipped, 64 deselected in 144.38s (0:02:24)', 'seconds': 152}
+{'repo': 'wemake-python-styleguide', 'n': '2', 'kind': 'unused', 'drafter': 'oracle', 'suite_with_fix': 'pass', 'summary': '27559 passed, 178 skipped, 64 deselected in 141.05s (0:02:21)', 'seconds': 149}

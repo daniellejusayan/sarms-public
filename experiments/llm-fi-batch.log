@@ -1,0 +1,84 @@
+
+=== abis-mapping ===
+abis-mapping: 488s, tests=on, LLM calls so far 28
+
+=== checkov ===
+checkov: 724s, tests=on, LLM calls so far 48
+
+=== cloudai ===
+  installing cloudai into ~\.sarms-fi-venvs\cloudai ...
+cloudai: 588s, tests=on, LLM calls so far 70
+
+=== codeflare-sdk ===
+  installing codeflare-sdk into ~\.sarms-fi-venvs\codeflare-sdk ...
+codeflare-sdk: eval_drafts exited no violation codeflare_sdk.ray.cluster.status -> codeflare_sdk.vendored at this commit; present: 
+codeflare-sdk: 3s, tests=on, LLM calls so far 70
+
+=== faststream ===
+  installing faststream into ~\.sarms-fi-venvs\faststream ...
+faststream: 619s, tests=on, LLM calls so far 100
+
+=== ggshield ===
+  installing ggshield into ~\.sarms-fi-venvs\ggshield ...
+ggshield: 557s, tests=on, LLM calls so far 118
+
+=== gt4py ===
+  installing gt4py into ~\.sarms-fi-venvs\gt4py ...
+gt4py: 665s, tests=on, LLM calls so far 148
+
+=== kedro ===
+kedro: 474s, tests=on, LLM calls so far 166
+
+=== kopf ===
+  installing kopf into ~\.sarms-fi-venvs\kopf ...
+kopf: 605s, tests=on, LLM calls so far 196
+
+=== langextract ===
+  installing langextract into ~\.sarms-fi-venvs\langextract ...
+langextract: 322s, tests=on, LLM calls so far 211
+
+=== mlrun ===
+  installing mlrun into ~\.sarms-fi-venvs\mlrun ...
+  install failed: ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           File "C:\Projects\sarms\data\raw\mlrun\packages.py", line 37, in _get_package_dict
+             sub_package_dict = sub_package_dict[sub_package]
+                                ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+         KeyError: '\\alerts'
+
+mlrun: 527s, tests=unavailable, LLM calls so far 229
+
+=== MSS ===
+  installing MSS into ~\.sarms-fi-venvs\MSS ...
+MSS: 924s, tests=on, LLM calls so far 253
+
+=== nilearn ===
+  installing nilearn into ~\.sarms-fi-venvs\nilearn ...
+nilearn: 991s, tests=on, LLM calls so far 283
+
+=== ramses_rf ===
+  installing ramses_rf into ~\.sarms-fi-venvs\ramses_rf ...
+  install failed:  Python version (3.12.15) does not satisfy Python>=3.13 and ramses-rf==0.61.4 depends on Python>=3.13, we can conclude that ramses-rf==0.61.4 cannot be used.
+         And because only ramses-rf==0.61.4 is available and you require ramses-rf, we can conclude that your requirements are unsatisfiable.
+
+ramses_rf: 394s, tests=unavailable, LLM calls so far 307
+
+=== SolarWindPy ===
+  installing SolarWindPy into ~\.sarms-fi-venvs\SolarWindPy ...
+SolarWindPy: 514s, tests=on, LLM calls so far 331
+
+=== sqlfluff ===
+  installing sqlfluff into ~\.sarms-fi-venvs\sqlfluff ...
+sqlfluff: 384s, tests=on, LLM calls so far 353
+
+=== usethis-python ===
+  installing usethis-python into ~\.sarms-fi-venvs\usethis-python ...
+usethis-python: 454s, tests=on, LLM calls so far 377
+
+=== wemake-python-styleguide ===
+  installing wemake-python-styleguide into ~\.sarms-fi-venvs\wemake-python-styleguide ...
+wemake-python-styleguide: 411s, tests=on, LLM calls so far 395
+
+=== werkzeug ===
+  installing werkzeug into ~\.sarms-fi-venvs\werkzeug ...
+werkzeug: 281s, tests=on, LLM calls so far 414
+wrote 142 rows to <paper-repo>/experiments/llm-fi-batch.csv

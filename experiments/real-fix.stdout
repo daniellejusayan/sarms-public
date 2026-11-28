@@ -1,0 +1,20 @@
+=== faststream: tests on
+    faststream: exit 0, 258 s; faststream.specification->faststream.rabbit -> left_standing (no passing draft)
+=== wemake-python-styleguide: tests on
+    wemake-python-styleguide: exit 0, 94 s; wemake_python_styleguide->pygments -> left_standing (no passing draft)
+=== ggshield: tests on
+    ggshield: exit 0, 451 s; ggshield.cmd.machine->ggshield.cmd.honeytoken -> left_standing (no passing draft), ggshield.cmd.install->ggshield.verticals.ai -> left_standing (no passing draft), ggshield.cmd.secret->ggshield.verticals.ai -> left_standing (no passing draft), ggshield.cmd.auth->ggshield.verticals.auth -> left_standing (no passing draft), ggshield.cmd.auth->ggshield.verticals.hmsl -> left_standing (no passing draft)
+=== kedro: tests on
+    kedro: exit 0, 131 s; kedro.runner->kedro.framework.project -> left_standing (no passing draft)
+=== checkov: tests on
+    checkov: exit 0, 1005 s; checkov.common->checkov.sast -> left_standing (no passing draft), checkov.common->checkov.sca_image -> left_standing (no passing draft)
+=== mlrun: tests on
+    mlrun: exit 0, 176 s; tests->framework -> left_standing (no passing draft)
+=== nilearn: tests unavailable (pass-with-known-failures; = 2 failed, 9728 passed, 65 skipped, 912 xfailed, 933 warnings in 2282.09s (0:38:02) =)
+    nilearn: exit 0, 180 s; nilearn.decomposition->nilearn.utils -> left_standing (no passing draft), nilearn._base->nilearn.utils -> left_standing (no passing draft), nilearn.glm->nilearn.utils -> left_standing (no passing draft)
+=== ramses_rf: tests unavailable (cannot run (4); E   ModuleNotFoundError: No module named 'termios')
+    ramses_rf: exit 0, 139 s; ramses_rf.schemas->ramses_rf.gateway -> left_standing (no passing draft), ramses_rf.schemas->ramses_rf.devices -> left_standing (no passing draft), ramses_rf.schemas->ramses_rf.systems -> left_standing (no passing draft)
+=== sqlfluff: tests on
+    sqlfluff: exit 0, 107 s; sqlfluff.core.errors->sqlfluff.core.parser -> left_standing (no passing draft), sqlfluff.core.errors->sqlfluff.core.rules -> left_standing (no passing draft)
+=== nilearn: tests on
+    nilearn: exit 0, 219 s; nilearn.decomposition->nilearn.utils -> left_standing (no passing draft), nilearn.glm->nilearn.utils -> left_standing (no passing draft), nilearn._base->nilearn.utils -> left_standing (no passing draft)

@@ -1,0 +1,45 @@
+{'repo': 'ramses_rf', 'install': 'ok', 'baseline': 'cannot run (4)', 'failed_at_head': 0, 'hung': 0, 'broken_files': 0, 'pre_ignored': 0, 'g3_at_head': '', 'summary': "E   ModuleNotFoundError: No module named 'termios'", 'seconds': 14}
+{'repo': 'wemake-python-styleguide', 'install': 'ok', 'baseline': 'pass-with-known-failures', 'failed_at_head': 16, 'hung': 0, 'broken_files': 2, 'pre_ignored': 0, 'g3_at_head': 'fail (1)', 'summary': '===== 57 failed, 27564 passed, 178 skipped, 4 errors in 122.19s (0:02:02) =====', 'seconds': 247}
+{'repo': 'wemake-python-styleguide', 'install': 'ok', 'baseline': 'pass-with-known-failures', 'failed_at_head': 16, 'hung': 0, 'broken_files': 2, 'pre_ignored': 0, 'g3_at_head': 'pass', 'summary': '===== 57 failed, 27564 passed, 178 skipped, 4 errors in 82.01s (0:01:22) ======', 'seconds': 153}
+{'repo': 'sqlfluff', 'install': 'ok', 'baseline': 'pass-with-known-failures', 'failed_at_head': 6, 'hung': 0, 'broken_files': 0, 'pre_ignored': 0, 'g3_at_head': 'pass', 'summary': '=== 10 failed, 13719 passed, 3037 skipped, 5 warnings in 1140.16s (0:19:00) ===', 'seconds': 2231}
+{'repo': 'checkov', 'install': 'ok', 'baseline': 'timeout', 'failed_at_head': 0, 'hung': 0, 'broken_files': 0, 'pre_ignored': 0, 'g3_at_head': '', 'summary': 'timeout', 'seconds': 3665}
+{'repo': 'mlrun', 'install': 'ok', 'baseline': 'cannot run (4)', 'failed_at_head': 0, 'hung': 0, 'broken_files': 0, 'pre_ignored': 0, 'g3_at_head': '', 'summary': "E   ImportError: cannot import name 'ArgsKwargs' from 'pydantic_core._pydantic_core' (unknown location)", 'seconds': 59}
+{'repo': 'faststream', 'install': 'ok', 'baseline': 'pass-with-known-failures', 'failed_at_head': 1, 'hung': 0, 'broken_files': 16, 'pre_ignored': 0, 'g3_at_head': 'pass', 'summary': '==== 1 failed, 326 passed, 841 skipped, 28 deselected, 16 errors in 51.98s ====', 'seconds': 94}
+{'repo': 'ggshield', 'install': 'ok', 'baseline': 'pass-with-known-failures', 'failed_at_head': 57, 'hung': 0, 'broken_files': 0, 'pre_ignored': 0, 'g3_at_head': 'pass', 'summary': '=== 83 failed, 3152 passed, 144 skipped, 742 warnings in 199.69s (0:03:19) ====', 'seconds': 376}
+{'repo': 'nilearn', 'install': 'ok', 'baseline': 'timeout', 'failed_at_head': 0, 'hung': 0, 'broken_files': 0, 'pre_ignored': 0, 'g3_at_head': '', 'summary': 'timeout', 'seconds': 3628}
+{'repo': 'kedro', 'install': 'ok', 'baseline': 'pass-with-known-failures', 'failed_at_head': 3, 'hung': 0, 'broken_files': 0, 'pre_ignored': 9, 'g3_at_head': 'pass', 'summary': '============ 7 failed, 2423 passed, 1 skipped in 314.66s (0:05:14) ============', 'seconds': 568}
+Traceback (most recent call last):
+  File "<paper-repo>\experiments\real_baseline.py", line 212, in <module>
+    main()
+    ~~~~^^
+  File "<paper-repo>\experiments\real_baseline.py", line 183, in main
+    rc2, out2 = sh(row["test_cmd"] + " -rfE", cwd=repo, timeout=3600)
+                ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<paper-repo>\experiments\real_baseline.py", line 82, in sh
+    p = subprocess.Popen(cmd, cwd=cwd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True,
+                         encoding="utf-8", errors="replace", shell=isinstance(cmd, str))
+  File "~\AppData\Roaming\uv\python\cpython-3.13-windows-x86_64-none\Lib\subprocess.py", line 1040, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        pass_fds, cwd, env,
+                        ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~\AppData\Roaming\uv\python\cpython-3.13-windows-x86_64-none\Lib\subprocess.py", line 1555, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+                             # no special security
+                             ^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+                             cwd,
+                             ^^^^
+                             startupinfo)
+                             ^^^^^^^^^^^^
+FileNotFoundError: [WinError 206] The filename or extension is too long
+{'repo': 'checkov', 'install': 'ok', 'baseline': 'pass-with-known-failures', 'failed_at_head': 423, 'hung': 0, 'broken_files': 0, 'pre_ignored': 0, 'g3_at_head': 'pass', 'summary': '= 268 failed, 5285 passed, 40 skipped, 1 xfailed, 13 warnings, 171 errors in 1378.68s (0:22:58) =', 'seconds': 2410}
+{'repo': 'mlrun', 'install': 'ok', 'baseline': 'pass-with-known-failures', 'failed_at_head': 188, 'hung': 0, 'broken_files': 80, 'pre_ignored': 0, 'g3_at_head': 'pass', 'summary': '= 215 failed, 4720 passed, 252 skipped, 656 warnings, 158 errors in 1275.12s (0:21:15) =', 'seconds': 2155}
+{'repo': 'nilearn', 'install': 'ok', 'baseline': 'pass-with-known-failures', 'failed_at_head': 2, 'hung': 0, 'broken_files': 0, 'pre_ignored': 0, 'g3_at_head': 'fail (6)', 'summary': '= 2 failed, 9728 passed, 65 skipped, 912 xfailed, 933 warnings in 2282.09s (0:38:02) =', 'seconds': 4675}
+{'repo': 'nilearn', 'install': 'ok', 'baseline': 'pass-with-known-failures', 'failed_at_head': 2, 'hung': 0, 'broken_files': 0, 'pre_ignored': 0, 'g3_at_head': 'pass', 'summary': '= 2 failed, 9728 passed, 65 skipped, 912 xfailed, 932 warnings in 1713.67s (0:28:33) =', 'seconds': 4347}

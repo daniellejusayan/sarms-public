@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use SARMS or its results, please cite it as below."
+title: "SARMS: a self-adaptive repository management system that keeps code faithful to its architecture after every push"
+type: software
+license: MIT
+version: 0.1.0
+date-released: 2026-11-29
+authors:
+  - family-names: Jusayan
+    given-names: Danielle Jerick M.
+    affiliation: Mae Fah Luang University
+  - family-names: Liu
+    given-names: Eaindray
+    affiliation: Mae Fah Luang University
+  - family-names: Phoosorn
+    given-names: Kanthi
+    affiliation: Mae Fah Luang University
+  - family-names: Ninphan
+    given-names: Withuwit
+    affiliation: Mae Fah Luang University
+keywords:
+  - architectural drift
+  - architecture erosion
+  - self-adaptive systems
+  - MVE-K
+  - LLM-based repair
+repository-code: "https://github.com/daniellejusayan/sarms-public"

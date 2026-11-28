@@ -1,0 +1,36 @@
+{
+ "repo": "kedro",
+ "head": "7e081b5ae85d0916ff913cb72e3714b42e6dbf7b",
+ "rules": {
+  "written": 64,
+  "certified": 1,
+  "changes": {
+   "new": 0,
+   "kept": 1,
+   "retired": 0
+  },
+  "verified": true
+ },
+ "violations": 9,
+ "enforceable": 1,
+ "demoted": [],
+ "outcomes": [
+  {
+   "edge": "kedro.runner->kedro.framework.project",
+   "rule": "R-kedro-CLI-Context-Library-Runner-Extras-IO-Pipeline-37",
+   "outcome": "left_standing",
+   "why": "no passing draft"
+  }
+ ],
+ "ledger": {
+  "hyperedges": 868,
+  "bulk": 14,
+  "files": 342,
+  "components": 25,
+  "graph_snapshots": 79,
+  "graph_edges_now": 73,
+  "labels": 27,
+  "actions": 13,
+  "certificates": 1
+ }
+}

@@ -1,0 +1,95 @@
+repo,n,kind,sha,planted_test_at_plant,why
+abis-mapping,1,unused,b4a59ba1e27b,pass,
+abis-mapping,2,unused,bb5a458d464c,pass,
+abis-mapping,3,helper,7dd1eb151fdb,fail (2),E   ModuleNotFoundError: No module named 'pytest_mock'
+abis-mapping,4,helper,fa8235ae0af6,fail (2),E   ModuleNotFoundError: No module named 'pytest_mock'
+abis-mapping,5,constant,049264cc840f,pass,
+abis-mapping,6,constant,b38ed58f4c0a,pass,
+checkov,1,unused,01602ec8f472,pass,
+checkov,2,unused,182c537b282c,pass,
+checkov,3,helper,dfc5ce36596b,pass,
+checkov,4,helper,19e4121af777,pass,
+checkov,5,constant,fbaf888e01a2,pass,
+checkov,6,constant,6deeac425beb,fail (2),E   ImportError: cannot import name 'EqualsAttributeSolver' from partially initialized module 'checkov.common.checks_infra.solvers' (most likely due to a circular import) (C:\Projects\sarms\data\raw\c
+cloudai,1,unused,94f2fed34cae,pass,
+cloudai,2,unused,7a5a6785c5dd,pass,
+cloudai,3,helper,aa6f30fe301f,fail (2),E   ImportError: cannot import name 'METRIC_ERROR' from partially initialized module 'cloudai.core' (most likely due to a circular import) (C:\Projects\sarms\data\raw\cloudai.draft\src\cloudai\core.py
+cloudai,4,helper,f067cc6f93f0,pass,
+cloudai,5,constant,80cd1075262f,fail (2),E   ImportError: cannot import name 'CmdArgs' from partially initialized module 'cloudai.core' (most likely due to a circular import) (C:\Projects\sarms\data\raw\cloudai.draft\src\cloudai\core.py)
+cloudai,6,constant,e907952d4cf4,pass,
+faststream,1,unused,e8699d25e15c,fail (2),E   ModuleNotFoundError: No module named 'aiokafka'
+faststream,2,unused,91de3a3d5ba6,fail (2),E   ModuleNotFoundError: No module named 'redis'
+faststream,3,helper,24e9c0197ab9,fail (2),E   ModuleNotFoundError: No module named 'aio_pika'
+faststream,4,helper,e2c88f7e637b,fail (2),E   ModuleNotFoundError: No module named 'typer'
+faststream,5,constant,5e5050a09e6e,fail (2),E   ModuleNotFoundError: No module named 'confluent_kafka'
+faststream,6,constant,eadd21a937a9,fail (2),E   ModuleNotFoundError: No module named 'aiokafka'
+ggshield,1,unused,30edf2fbbedd,pass,
+ggshield,2,unused,fa4a55fb0509,pass,
+ggshield,3,helper,1f821e82a0dd,pass,
+ggshield,4,helper,7011a10a812e,fail (2),E   ImportError: cannot import name 'DEFAULT_SCOPES' from partially initialized module 'ggshield.verticals.auth' (most likely due to a circular import) (C:\Projects\sarms\data\raw\ggshield.draft\ggshi
+ggshield,5,constant,0630b1ffe31f,pass,
+ggshield,6,constant,8cb750642bca,pass,
+gt4py,1,unused,2361b7de1aea,fail (1),AttributeError: module 'collections' has no attribute 'Callable'
+gt4py,2,unused,c4afedc11568,fail (1),AttributeError: module 'collections' has no attribute 'Callable'
+gt4py,3,helper,797c0103f1ae,fail (1),AttributeError: module 'collections' has no attribute 'Callable'
+gt4py,4,helper,5adeb56751b1,fail (1),AttributeError: module 'collections' has no attribute 'Callable'
+gt4py,5,constant,b50eae60dd88,fail (1),AttributeError: module 'collections' has no attribute 'Callable'
+gt4py,6,constant,5a7a8e22d2d7,fail (1),AttributeError: module 'collections' has no attribute 'Callable'
+kedro,1,unused,40980c23dfb9,pass,
+kedro,2,unused,11742ed81035,pass,
+kedro,3,helper,3f6e9f9cf6d3,fail (2),E   ImportError: cannot import name 'AbstractRunner' from partially initialized module 'kedro.runner' (most likely due to a circular import) (C:\Projects\sarms\data\raw\kedro.draft\kedro\runner\__init
+kedro,4,helper,9251166a6acd,pass,
+kedro,5,constant,2579adeac01d,pass,
+kedro,6,constant,e0a0b40ea796,fail (2),E   ImportError: cannot import name 'DataCatalog' from partially initialized module 'kedro.io' (most likely due to a circular import) (C:\Projects\sarms\data\raw\kedro.draft\kedro\io\__init__.py)
+kopf,1,unused,7c854aadcfb0,fail (2),E   ModuleNotFoundError: No module named 'kopf._cogs.helpers.versions'
+kopf,2,unused,95f69b70dbbe,fail (2),E   ModuleNotFoundError: No module named 'kopf._cogs.helpers.versions'
+kopf,3,helper,31da25c12f7b,fail (2),E   ImportError: cannot import name 'sarms_fi_3_helper' from partially initialized module 'kopf.on' (most likely due to a circular import) (C:\Projects\sarms\data\raw\kopf.draft\kopf\on.py)
+kopf,4,helper,368fc081baaa,fail (2),E   ImportError: cannot import name 'versions' from 'kopf._cogs.helpers' (C:\Projects\sarms\data\raw\kopf.draft\kopf\_cogs\helpers\__init__.py)
+kopf,5,constant,2b1ae4371b75,fail (2),E   ModuleNotFoundError: No module named 'kopf._cogs.helpers.versions'
+kopf,6,constant,d1064a60418f,fail (2),E   ImportError: cannot import name 'versions' from 'kopf._cogs.helpers' (C:\Projects\sarms\data\raw\kopf.draft\kopf\_cogs\helpers\__init__.py)
+langextract,1,unused,145ed5e13237,pass,
+langextract,2,unused,ea3099180b0a,pass,
+langextract,3,helper,097ad749b2e5,pass,
+langextract,4,helper,81d3b4bf2ba3,fail (2),E   AttributeError: partially initialized module 'langextract.core.data' has no attribute 'FormatType' (most likely due to a circular import)
+langextract,5,constant,81a43ff248f0,fail (2),E   AttributeError: partially initialized module 'langextract.core.tokenizer' has no attribute 'TokenInterval' (most likely due to a circular import)
+MSS,1,unused,7e8629764021,fail (2),E   ModuleNotFoundError: No module named 'saml2'
+MSS,2,unused,1276ba48abf7,fail (2),E   ModuleNotFoundError: No module named 'git'
+MSS,3,helper,551914b905ca,fail (2),E   ModuleNotFoundError: No module named 'git'
+MSS,4,helper,9b10ce94e4d5,fail (2),E   ModuleNotFoundError: No module named 'yaml'
+MSS,5,constant,53969d8ae7b8,fail (2),E   ModuleNotFoundError: No module named 'numpy'
+MSS,6,constant,92f93da7815a,fail (2),E   ModuleNotFoundError: No module named 'unicodecsv'
+nilearn,1,unused,0f74118446d4,fail (2),E   ModuleNotFoundError: No module named 'nilearn._version'
+nilearn,2,unused,eb28b322fb66,fail (2),E   ModuleNotFoundError: No module named 'nilearn._version'
+nilearn,3,helper,5eef83ef7844,fail (2),E   ModuleNotFoundError: No module named 'nilearn._version'
+nilearn,4,helper,ea251d18a74f,fail (2),E   ModuleNotFoundError: No module named 'nilearn._version'
+nilearn,5,constant,5d46015a7d52,fail (2),E   ModuleNotFoundError: No module named 'nilearn._version'
+nilearn,6,constant,33af2ff807da,fail (2),E   ModuleNotFoundError: No module named 'nilearn._version'
+SolarWindPy,1,unused,04dbeafb7c1d,pass,
+SolarWindPy,2,unused,1d709b4b7e2f,pass,
+SolarWindPy,3,helper,46d99fffe06f,pass,
+SolarWindPy,4,helper,2f72c9788f56,pass,
+SolarWindPy,5,constant,38aa1e73d0ac,pass,
+SolarWindPy,6,constant,d8bf2a453288,pass,
+sqlfluff,1,unused,dc36c18f2e52,fail (2),E   ImportError: cannot import name 'BaseSegment' from partially initialized module 'sqlfluff.core.parser' (most likely due to a circular import) (C:\Projects\sarms\data\raw\sqlfluff.draft\src\sqlfluf
+sqlfluff,2,unused,580203213e0b,pass,
+sqlfluff,3,helper,1d29734a71d2,pass,
+sqlfluff,4,helper,95657cd0da87,fail (2),E   ImportError: cannot import name 'FluffConfig' from partially initialized module 'sqlfluff.core.config' (most likely due to a circular import) (C:\Projects\sarms\data\raw\sqlfluff.draft\src\sqlfluf
+sqlfluff,5,constant,fe86aa4e622b,pass,
+sqlfluff,6,constant,60f5492e5c8c,fail (2),E   ImportError: cannot import name 'progress_bar_configuration' from partially initialized module 'sqlfluff.core.config' (most likely due to a circular import) (C:\Projects\sarms\data\raw\sqlfluff.dr
+usethis-python,1,unused,138a4d8f604d,pass,
+usethis-python,2,unused,9712b45272b6,pass,
+usethis-python,3,helper,9276b29b682d,pass,
+usethis-python,4,helper,2c2c92f655a8,pass,
+usethis-python,5,constant,163a93001869,pass,
+usethis-python,6,constant,206fc8586b36,pass,
+wemake-python-styleguide,1,unused,cd5bdcc464f9,pass,
+wemake-python-styleguide,2,unused,6d28c90b9737,pass,
+wemake-python-styleguide,3,helper,aef29b32e8c4,pass,
+wemake-python-styleguide,4,helper,0e71427869d4,pass,
+wemake-python-styleguide,5,constant,666d1c14e0e1,pass,
+wemake-python-styleguide,6,constant,606b6e629da7,pass,
+werkzeug,1,unused,9b444705e13e,pass,
+werkzeug,2,unused,382eed2e26af,pass,
+werkzeug,3,helper,b45baa0c7bcf,fail (2),E   ImportError: cannot import name 'Request' from partially initialized module 'werkzeug' (most likely due to a circular import) (C:\Projects\sarms\data\raw\werkzeug.draft\src\werkzeug\__init__.py)
+werkzeug,4,helper,8894f495fc8e,pass,
+werkzeug,5,constant,22287df339e5,fail (2),E   ImportError: cannot import name 'iter_multi_items' from partially initialized module 'werkzeug.datastructures.structures' (most likely due to a circular import) (C:\Projects\sarms\data\raw\werkzeu

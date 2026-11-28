@@ -1,0 +1,28 @@
+
+=== abis-mapping ===
+  installing abis-mapping into ~\.sarms-fi-venvs\abis-mapping ...
+abis-mapping: 792s, tests=on, LLM calls so far 27
+
+=== checkov ===
+  installing checkov into ~\.sarms-fi-venvs\checkov ...
+    LLM busy (https://generativelanguage.googleapis.com/v1beta/openai answ...), retry 1 in 15s
+    LLM busy (https://generativelanguage.googleapis.com/v1beta/openai answ...), retry 2 in 30s
+    LLM busy (https://generativelanguage.googleapis.com/v1beta/openai answ...), retry 3 in 60s
+    LLM busy (https://generativelanguage.googleapis.com/v1beta/openai answ...), retry 1 in 15s
+    LLM busy (https://generativelanguage.googleapis.com/v1beta/openai answ...), retry 2 in 30s
+    LLM busy (https://generativelanguage.googleapis.com/v1beta/openai answ...), retry 3 in 60s
+    LLM busy (https://generativelanguage.googleapis.com/v1beta/openai answ...), retry 4 in 120s
+    LLM busy (https://generativelanguage.googleapis.com/v1beta/openai answ...), retry 5 in 240s
+    LLM busy (https://generativelanguage.googleapis.com/v1beta/openai answ...), retry 6 in 300s
+    LLM busy (https://generativelanguage.googleapis.com/v1beta/openai answ...), retry 7 in 300s
+    LLM busy (https://generativelanguage.googleapis.com/v1beta/openai answ...), retry 8 in 300s
+    LLM busy (https://generativelanguage.googleapis.com/v1beta/openai answ...), retry 9 in 300s
+    LLM busy (https://generativelanguage.googleapis.com/v1beta/openai answ...), retry 1 in 15s
+    LLM busy (https://generativelanguage.googleapis.com/v1beta/openai answ...), retry 2 in 30s
+    LLM busy (https://generativelanguage.googleapis.com/v1beta/openai answ...), retry 3 in 60s
+    LLM busy (https://generativelanguage.googleapis.com/v1beta/openai answ...), retry 4 in 120s
+    LLM busy (https://generativelanguage.googleapis.com/v1beta/openai answ...), retry 5 in 240s
+    LLM busy (https://generativelanguage.googleapis.com/v1beta/openai answ...), retry 6 in 300s
+    LLM busy (https://generativelanguage.googleapis.com/v1beta/openai answ...), retry 7 in 300s
+    LLM busy (https://generativelanguage.googleapis.com/v1beta/openai answ...), retry 1 in 15s
+    LLM busy (https://generativelanguage.googleapis.com/v1beta/openai answ...), retry 2 in 30s

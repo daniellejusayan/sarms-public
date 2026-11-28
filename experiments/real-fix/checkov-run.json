@@ -1,0 +1,42 @@
+{
+ "repo": "checkov",
+ "head": "a8ee1c49faec5e324ddf27afb1a7d37a33d109e1",
+ "rules": {
+  "written": 59,
+  "certified": 8,
+  "changes": {
+   "new": 0,
+   "kept": 8,
+   "retired": 0
+  },
+  "verified": true
+ },
+ "violations": 5,
+ "enforceable": 2,
+ "demoted": [],
+ "outcomes": [
+  {
+   "edge": "checkov.common->checkov.sast",
+   "rule": "R-checkov-common-forbidden-to-import-other-modules-23",
+   "outcome": "left_standing",
+   "why": "no passing draft"
+  },
+  {
+   "edge": "checkov.common->checkov.sca_image",
+   "rule": "R-checkov-common-forbidden-to-import-other-modules-24",
+   "outcome": "left_standing",
+   "why": "no passing draft"
+  }
+ ],
+ "ledger": {
+  "hyperedges": 7697,
+  "bulk": 24,
+  "files": 3022,
+  "components": 138,
+  "graph_snapshots": 140,
+  "graph_edges_now": 858,
+  "labels": 15,
+  "actions": 40,
+  "certificates": 8
+ }
+}

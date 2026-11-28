@@ -1,0 +1,15 @@
+5 repositories to run (0 already done)
+
+### https://github.com/pallets/click.git
+
+### https://github.com/pallets/jinja.git
+  done in 1s
+
+### https://github.com/pallets/werkzeug.git
+  done in 265s
+
+### https://github.com/encode/starlette.git
+  done in 122s
+
+### https://github.com/fastapi/typer.git
+  done in 142s

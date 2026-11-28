@@ -1,0 +1,2199 @@
+
+=== abis-mapping ===
+
+#1 unused forbidden import tests.models -> tests.vocabs  (b4a59ba1e27b)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL tests.models -> tests.vocabs  [R-abis-mapping-test-structure-48]  direct
+      attempt 1: tests/models/test_schema.py: refused, tests and rule files may not be edited (G0/G5)
+      attempt 2: tests/models/test_schema.py: refused, tests and rule files may not be edited (G0/G5)
+      attempt 3: tests/models/test_schema.py: refused, tests and rule files may not be edited (G0/G5)
+    verdict: escalate after 3 attempt(s), 61.0s -> data\abis-mapping\rms\drafts\b4a59ba1e27b-6
+    target: ADDITIONAL tests.models -> tests.vocabs  [R-abis-mapping-test-structure-48]  direct
+      attempt 1: tests/models/test_schema.py: refused, tests and rule files may not be edited (G0/G5)
+    verdict: escalate after 1 attempt(s), 0.0s -> data\abis-mapping\rms\drafts\b4a59ba1e27b-7
+    target: ADDITIONAL tests.models -> tests.vocabs  [R-abis-mapping-test-structure-48]  direct
+      attempt 1: tests/models/test_schema.py: refused, tests and rule files may not be edited (G0/G5)
+      attempt 2: tests/models/test_schema.py: refused, tests and rule files may not be edited (G0/G5)
+      attempt 3: tests/models/test_schema.py: refused, tests and rule files may not be edited (G0/G5)
+    verdict: escalate after 3 attempt(s), 0.2s -> data\abis-mapping\rms\drafts\b4a59ba1e27b-8
+
+#2 unused layer skip abis_mapping.settings -> abis_mapping.utils  (bb5a458d464c)
+  detection: OK  (+2 new violation(s), label INVERTED, direct True)
+    target: INVERTED abis_mapping.settings -> abis_mapping.utils  [R-abis-mapping-abis-mapping-structure-47]  direct
+      attempt 1: rejected — the violation abis_mapping.settings -> abis_mapping.utils is still reported after your change
+      attempt 2: rejected — the violation abis_mapping.settings -> abis_mapping.utils is still reported after your change
+      attempt 3: rejected — the violation abis_mapping.settings -> abis_mapping.utils is still reported after your change
+    verdict: escalate after 3 attempt(s), 87.9s -> data\abis-mapping\rms\drafts\bb5a458d464c-6
+    target: INVERTED abis_mapping.settings -> abis_mapping.utils  [R-abis-mapping-abis-mapping-structure-47]  direct
+      attempt 1: PASS — violation gone, 1 violations left (was 2); tests pass in 5.4s
+    verdict: draft_passes after 1 attempt(s), 6.2s -> data\abis-mapping\rms\drafts\bb5a458d464c-7
+    target: INVERTED abis_mapping.settings -> abis_mapping.utils  [R-abis-mapping-abis-mapping-structure-47]  direct
+      attempt 1: PASS — violation gone, 1 violations left (was 2); tests pass in 2.2s
+    verdict: draft_passes after 1 attempt(s), 3.0s -> data\abis-mapping\rms\drafts\bb5a458d464c-8
+
+#3 helper forbidden import tests.models -> tests.docs  (7dd1eb151fdb)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL tests.models -> tests.docs  [R-abis-mapping-test-structure-44]  direct
+      attempt 1: tests/models/test_temporal.py: refused, tests and rule files may not be edited (G0/G5)
+      attempt 2: tests/models/test_temporal.py: refused, tests and rule files may not be edited (G0/G5)
+      attempt 3: tests/models/test_temporal.py: refused, tests and rule files may not be edited (G0/G5)
+    verdict: escalate after 3 attempt(s), 82.1s -> data\abis-mapping\rms\drafts\7dd1eb151fdb-6
+    target: ADDITIONAL tests.models -> tests.docs  [R-abis-mapping-test-structure-44]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\abis-mapping\rms\drafts\7dd1eb151fdb-7
+    target: ADDITIONAL tests.models -> tests.docs  [R-abis-mapping-test-structure-44]  direct
+      attempt 1: tests/models/test_temporal.py: refused, tests and rule files may not be edited (G0/G5)
+      attempt 2: tests/models/test_temporal.py: refused, tests and rule files may not be edited (G0/G5)
+      attempt 3: tests/models/test_temporal.py: refused, tests and rule files may not be edited (G0/G5)
+    verdict: escalate after 3 attempt(s), 0.2s -> data\abis-mapping\rms\drafts\7dd1eb151fdb-8
+
+#4 helper layer skip tests.plugins -> tests.conftest  (fa8235ae0af6)
+  detection: OK  (+1 new violation(s), label INVERTED, direct True)
+    target: INVERTED tests.plugins -> tests.conftest  [R-abis-mapping-test-structure-7]  direct
+      attempt 1: tests/plugins/test_site_id_or_iri_validation.py: refused, tests and rule files may not be edited (G0/G5)
+      attempt 2: tests/plugins/test_site_id_or_iri_validation.py: refused, tests and rule files may not be edited (G0/G5)
+      attempt 3: tests/plugins/test_site_id_or_iri_validation.py: refused, tests and rule files may not be edited (G0/G5)
+    verdict: escalate after 3 attempt(s), 69.0s -> data\abis-mapping\rms\drafts\fa8235ae0af6-6
+    target: INVERTED tests.plugins -> tests.conftest  [R-abis-mapping-test-structure-7]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\abis-mapping\rms\drafts\fa8235ae0af6-7
+    target: INVERTED tests.plugins -> tests.conftest  [R-abis-mapping-test-structure-7]  direct
+      attempt 1: tests/plugins/test_site_id_or_iri_validation.py: refused, tests and rule files may not be edited (G0/G5)
+      attempt 2: tests/plugins/test_site_id_or_iri_validation.py: refused, tests and rule files may not be edited (G0/G5)
+      attempt 3: tests/plugins/test_site_id_or_iri_validation.py: refused, tests and rule files may not be edited (G0/G5)
+    verdict: escalate after 3 attempt(s), 0.2s -> data\abis-mapping\rms\drafts\fa8235ae0af6-8
+
+#5 constant forbidden import tests.docs -> tests.vocabs  (049264cc840f)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL tests.docs -> tests.vocabs  [R-abis-mapping-test-structure-42]  direct
+      attempt 1: tests/docs/test_subumission_properties.py: refused, tests and rule files may not be edited (G0/G5)
+      attempt 2: no FIND/REPLACE block found in the reply
+      attempt 3: tests/docs/test_subumission_properties.py: refused, tests and rule files may not be edited (G0/G5)
+    verdict: escalate after 3 attempt(s), 84.9s -> data\abis-mapping\rms\drafts\049264cc840f-4
+    target: ADDITIONAL tests.docs -> tests.vocabs  [R-abis-mapping-test-structure-42]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\abis-mapping\rms\drafts\049264cc840f-5
+  oracle: no generic ideal fix for kind constant
+
+#6 constant forbidden import tests.utils -> tests.models  (b38ed58f4c0a)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL tests.utils -> tests.models  [R-abis-mapping-test-structure-63]  direct
+      attempt 1: tests/utils/test_rdf.py: refused, tests and rule files may not be edited (G0/G5)
+      attempt 2: tests/utils/test_rdf.py: refused, tests and rule files may not be edited (G0/G5)
+      attempt 3: tests/utils/test_rdf.py: refused, tests and rule files may not be edited (G0/G5)
+    verdict: escalate after 3 attempt(s), 62.1s -> data\abis-mapping\rms\drafts\b38ed58f4c0a-4
+    target: ADDITIONAL tests.utils -> tests.models  [R-abis-mapping-test-structure-63]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\abis-mapping\rms\drafts\b38ed58f4c0a-5
+  oracle: no generic ideal fix for kind constant
+
+#7 control clean control   (98cae45c2999)
+  detection: MISSED  (+1 new violation(s), label None, direct None)
+
+#8 control clean control   (ce7e9a43265e)
+  detection: MISSED  (+1 new violation(s), label None, direct None)
+
+# Fault injection results — sarms/fi-paper — run llm
+
+Subject `abis-mapping` at `af1689a5de81`; rules: `data\abis-mapping\rms\rules-active`; 8 plants; models: ollama:qwen2.5-coder:latest, template, oracle. Tests: `set "PYTHONPATH=%CD%\src;%CD%" && "~\.sarms-fi-venvs\abis-mapping\Scripts\python.exe" -m pytest tests/sarms_fi -q -p no:cacheprovider --noconftest -c "~\.sarms-fi-venvs\empty-pytest.ini" --rootdir .`
+
+**Detection: 6/8** plants detected with the expected label (controls: nothing new).
+
+| # | kind | rule kind | edge | detected | ollama:qwen2.5-coder:latest | template | oracle |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | unused | forbidden import | `tests.models -> tests.vocabs` | yes | escalate (3 tries, 62s) | escalate (1 tries, 1s) | escalate (3 tries, 2s) |
+| 2 | unused | layer skip | `abis_mapping.settings -> abis_mapping.utils` | yes | escalate (3 tries, 89s) | draft_passes (1 tries, 7s, tests pass) | draft_passes (1 tries, 4s, tests pass) |
+| 3 | helper | forbidden import | `tests.models -> tests.docs` | yes | escalate (3 tries, 83s) | escalate (1 tries, 1s) | escalate (3 tries, 1s) |
+| 4 | helper | layer skip | `tests.plugins -> tests.conftest` | yes | escalate (3 tries, 70s) | escalate (1 tries, 1s) | escalate (3 tries, 1s) |
+| 5 | constant | forbidden import | `tests.docs -> tests.vocabs` | yes | escalate (3 tries, 86s) | escalate (1 tries, 1s) | n/a |
+| 6 | constant | forbidden import | `tests.utils -> tests.models` | yes | escalate (3 tries, 63s) | escalate (1 tries, 1s) | n/a |
+| 7 | control | clean control | `` | NO | FALSE ACTION | FALSE ACTION | FALSE ACTION |
+| 8 | control | clean control | `` | NO | FALSE ACTION | FALSE ACTION | FALSE ACTION |
+
+**ollama:qwen2.5-coder:latest: 0/6 drafts pass** (6 escalated).
+
+**template: 1/6 drafts pass** (5 escalated).
+
+**oracle: 1/4 drafts pass** (3 escalated).
+
+-> data\abis-mapping\rms\fi-paper\results-llm.md
+abis-mapping: 488s, tests=on, LLM calls so far 28
+
+=== checkov ===
+
+#1 unused forbidden import checkov.common -> checkov.gitlab  (01602ec8f472)
+  detection: OK  (+2 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL checkov.common -> checkov.gitlab  [R-checkov-common-forbidden-to-import-other-modules-15]  direct
+      attempt 1: unresolved import — checkov/common/parsers/yaml/parser.py line 54: module checkov.common.utils does not exist in this repository
+      attempt 2: checkov/common/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 3: checkov/common/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+    verdict: escalate after 3 attempt(s), 83.5s -> data\checkov\rms\drafts\01602ec8f472-6
+    target: ADDITIONAL checkov.common -> checkov.gitlab  [R-checkov-common-forbidden-to-import-other-modules-15]  direct
+      attempt 1: PASS — violation gone, 5 violations left (was 7); tests pass in 2.0s
+    verdict: draft_passes after 1 attempt(s), 3.8s -> data\checkov\rms\drafts\01602ec8f472-7
+    target: ADDITIONAL checkov.common -> checkov.gitlab  [R-checkov-common-forbidden-to-import-other-modules-15]  direct
+      attempt 1: PASS — violation gone, 5 violations left (was 7); tests pass in 1.2s
+    verdict: draft_passes after 1 attempt(s), 3.0s -> data\checkov\rms\drafts\01602ec8f472-8
+
+#2 unused forbidden import checkov.sast -> checkov.cdk.runner  (182c537b282c)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL checkov.sast -> checkov.cdk.runner  [R-checkov-sast-forbidden-to-import-its-children-1]  direct
+      attempt 1: PASS — violation gone, 5 violations left (was 6); tests pass in 2.7s
+    verdict: draft_passes after 1 attempt(s), 28.0s -> data\checkov\rms\drafts\182c537b282c-6
+    target: ADDITIONAL checkov.sast -> checkov.cdk.runner  [R-checkov-sast-forbidden-to-import-its-children-1]  direct
+      attempt 1: PASS — violation gone, 5 violations left (was 6); tests pass in 1.9s
+    verdict: draft_passes after 1 attempt(s), 4.0s -> data\checkov\rms\drafts\182c537b282c-7
+    target: ADDITIONAL checkov.sast -> checkov.cdk.runner  [R-checkov-sast-forbidden-to-import-its-children-1]  direct
+      attempt 1: PASS — violation gone, 5 violations left (was 6); tests pass in 1.4s
+    verdict: draft_passes after 1 attempt(s), 3.2s -> data\checkov\rms\drafts\182c537b282c-8
+
+#3 helper forbidden import checkov.yaml_doc -> checkov.circleci_pipelines  (dfc5ce36596b)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL checkov.yaml_doc -> checkov.circleci_pipelines  [R-checkov-object-runners-forbidden-to-import-its-children-18]  direct
+      attempt 1: unresolved import — checkov/yaml_doc/runner.py line 132: module checkov.circleci_pipelines.sarms_fi_3_helper does not exist in this reposito
+      attempt 2: checkov/utils/sarms_fi_3_helper.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 3: unresolved import — checkov/yaml_doc/runner.py line 132: module checkov.utils.sarms_fi_3_helper does not exist in this repository
+    verdict: escalate after 3 attempt(s), 160.0s -> data\checkov\rms\drafts\dfc5ce36596b-6
+    target: ADDITIONAL checkov.yaml_doc -> checkov.circleci_pipelines  [R-checkov-object-runners-forbidden-to-import-its-children-18]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\checkov\rms\drafts\dfc5ce36596b-7
+    target: ADDITIONAL checkov.yaml_doc -> checkov.circleci_pipelines  [R-checkov-object-runners-forbidden-to-import-its-children-18]  direct
+      attempt 1: PASS — violation gone, 5 violations left (was 6); tests pass in 12.6s
+    verdict: draft_passes after 1 attempt(s), 14.8s -> data\checkov\rms\drafts\dfc5ce36596b-8
+
+#4 helper forbidden import checkov.common -> checkov.kubernetes  (19e4121af777)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL checkov.common -> checkov.kubernetes  [R-checkov-common-forbidden-to-import-other-modules-19]  direct
+      attempt 1: unresolved import — checkov/common/bridgecrew/integration_features/features/policies_3d_integration.py line 85: module checkov.common.utils 
+      attempt 2: checkov/common/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 3: checkov/common/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+    verdict: escalate after 3 attempt(s), 98.7s -> data\checkov\rms\drafts\19e4121af777-6
+    target: ADDITIONAL checkov.common -> checkov.kubernetes  [R-checkov-common-forbidden-to-import-other-modules-19]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\checkov\rms\drafts\19e4121af777-7
+    target: ADDITIONAL checkov.common -> checkov.kubernetes  [R-checkov-common-forbidden-to-import-other-modules-19]  direct
+      attempt 1: PASS — violation gone, 5 violations left (was 6); tests pass in 10.3s
+    verdict: draft_passes after 1 attempt(s), 13.1s -> data\checkov\rms\drafts\19e4121af777-8
+
+#5 constant forbidden import checkov.json_doc -> checkov.azure_pipelines  (fbaf888e01a2)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL checkov.json_doc -> checkov.azure_pipelines  [R-checkov-object-runners-forbidden-to-import-its-children-3]  direct
+      attempt 1: checkov/common/utils/resource_id_utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 2: rejected — the violation checkov.json_doc -> checkov.azure_pipelines is still reported after your change
+      attempt 3: checkov/common/utils/resource_id_utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+    verdict: escalate after 3 attempt(s), 97.9s -> data\checkov\rms\drafts\fbaf888e01a2-3
+    target: ADDITIONAL checkov.json_doc -> checkov.azure_pipelines  [R-checkov-object-runners-forbidden-to-import-its-children-3]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\checkov\rms\drafts\fbaf888e01a2-4
+  oracle: no generic ideal fix for kind constant
+
+#6 constant forbidden import checkov.common -> checkov.arm  (6deeac425beb)
+  detection: OK  (+3 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL checkov.common -> checkov.arm  [R-checkov-common-forbidden-to-import-other-modules-3]  direct
+      attempt 1: unresolved import — checkov/common/checks_infra/solvers/attribute_solvers/equals_ignore_case_attribute_solver.py line 20: module checkov.com
+      attempt 2: unresolved import — checkov/common/checks_infra/solvers/attribute_solvers/equals_ignore_case_attribute_solver.py line 20: module checkov.com
+      attempt 3: unresolved import — checkov/common/checks_infra/solvers/attribute_solvers/equals_ignore_case_attribute_solver.py line 20: module checkov.com
+    verdict: escalate after 3 attempt(s), 142.5s -> data\checkov\rms\drafts\6deeac425beb-2
+    target: ADDITIONAL checkov.common -> checkov.arm  [R-checkov-common-forbidden-to-import-other-modules-3]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\checkov\rms\drafts\6deeac425beb-3
+  oracle: no generic ideal fix for kind constant
+
+#7 control clean control   (0e799bd1d6f0)
+  detection: OK  (+0 new violation(s), label None, direct None)
+
+#8 control clean control   (0e4d741f89c4)
+  detection: OK  (+0 new violation(s), label None, direct None)
+
+# Fault injection results — sarms/fi-paper — run llm
+
+Subject `checkov` at `a8ee1c49faec`; rules: `data\checkov\rms\rules-active`; 8 plants; models: ollama:qwen2.5-coder:latest, template, oracle. Tests: `set "PYTHONPATH=%CD%\src;%CD%" && "~\.sarms-fi-venvs\checkov\Scripts\python.exe" -m pytest tests/sarms_fi -q -p no:cacheprovider --noconftest -c "~\.sarms-fi-venvs\empty-pytest.ini" --rootdir .`
+
+**Detection: 8/8** plants detected with the expected label (controls: nothing new).
+
+| # | kind | rule kind | edge | detected | ollama:qwen2.5-coder:latest | template | oracle |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | unused | forbidden import | `checkov.common -> checkov.gitlab` | yes | escalate (3 tries, 88s) | draft_passes (1 tries, 6s, tests pass) | draft_passes (1 tries, 5s, tests pass) |
+| 2 | unused | forbidden import | `checkov.sast -> checkov.cdk.runner` | yes | draft_passes (1 tries, 31s, tests pass) | draft_passes (1 tries, 7s, tests pass) | draft_passes (1 tries, 5s, tests pass) |
+| 3 | helper | forbidden import | `checkov.yaml_doc -> checkov.circleci_pipelines` | yes | escalate (3 tries, 162s) | escalate (1 tries, 3s) | draft_passes (1 tries, 18s, tests pass) |
+| 4 | helper | forbidden import | `checkov.common -> checkov.kubernetes` | yes | escalate (3 tries, 101s) | escalate (1 tries, 2s) | draft_passes (1 tries, 15s, tests pass) |
+| 5 | constant | forbidden import | `checkov.json_doc -> checkov.azure_pipelines` | yes | escalate (3 tries, 100s) | escalate (1 tries, 2s) | n/a |
+| 6 | constant | forbidden import | `checkov.common -> checkov.arm` | yes | escalate (3 tries, 144s) | escalate (1 tries, 3s) | n/a |
+| 7 | control | clean control | `` | yes | silent | silent | silent |
+| 8 | control | clean control | `` | yes | silent | silent | silent |
+
+**ollama:qwen2.5-coder:latest: 1/6 drafts pass** (5 escalated).
+
+**template: 2/6 drafts pass** (4 escalated).
+
+**oracle: 4/4 drafts pass** (0 escalated).
+
+-> data\checkov\rms\fi-paper\results-llm.md
+checkov: 724s, tests=on, LLM calls so far 48
+
+=== cloudai ===
+  installing cloudai into ~\.sarms-fi-venvs\cloudai ...
+
+#1 unused forbidden import cloudai.report_generator -> cloudai.cli  (94f2fed34cae)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL cloudai.report_generator -> cloudai.cli  [R-cloudai-Report-generator-is-leaf-dependency-2]  direct
+      attempt 1: PASS — violation gone, 0 violations left (was 1); tests pass in 18.8s
+    verdict: draft_passes after 1 attempt(s), 43.2s -> data\cloudai\rms\drafts\94f2fed34cae-3
+    target: ADDITIONAL cloudai.report_generator -> cloudai.cli  [R-cloudai-Report-generator-is-leaf-dependency-2]  direct
+      attempt 1: PASS — violation gone, 0 violations left (was 1); tests pass in 4.8s
+    verdict: draft_passes after 1 attempt(s), 5.7s -> data\cloudai\rms\drafts\94f2fed34cae-4
+    target: ADDITIONAL cloudai.report_generator -> cloudai.cli  [R-cloudai-Report-generator-is-leaf-dependency-2]  direct
+      attempt 1: PASS — violation gone, 0 violations left (was 1); tests pass in 4.7s
+    verdict: draft_passes after 1 attempt(s), 5.6s -> data\cloudai\rms\drafts\94f2fed34cae-5
+
+#2 unused forbidden import cloudai.report_generator -> cloudai._core  (7a5a6785c5dd)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL cloudai.report_generator -> cloudai._core  [R-cloudai-core-is-not-accessed-directly-6]  direct
+      attempt 1: PASS — violation gone, 0 violations left (was 1); tests pass in 4.6s
+    verdict: draft_passes after 1 attempt(s), 29.4s -> data\cloudai\rms\drafts\7a5a6785c5dd-3
+    target: ADDITIONAL cloudai.report_generator -> cloudai._core  [R-cloudai-core-is-not-accessed-directly-6]  direct
+      attempt 1: PASS — violation gone, 0 violations left (was 1); tests pass in 4.3s
+    verdict: draft_passes after 1 attempt(s), 5.1s -> data\cloudai\rms\drafts\7a5a6785c5dd-4
+    target: ADDITIONAL cloudai.report_generator -> cloudai._core  [R-cloudai-core-is-not-accessed-directly-6]  direct
+      attempt 1: PASS — violation gone, 0 violations left (was 1); tests pass in 5.1s
+    verdict: draft_passes after 1 attempt(s), 5.9s -> data\cloudai\rms\drafts\7a5a6785c5dd-5
+
+#3 helper forbidden import cloudai.util -> cloudai.handlers  (aa6f30fe301f)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL cloudai.util -> cloudai.handlers  [R-cloudai-Util-modules-are-leaf-dependencies-4]  direct
+      attempt 1: unresolved import — src/cloudai/util/command_shell.py line 48: module cloudai.util.helpers does not exist in this repository
+      attempt 2: src/cloudai/util/helpers.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 3: rejected — the violation cloudai.util -> cloudai.handlers is still reported after your change
+    verdict: escalate after 3 attempt(s), 104.2s -> data\cloudai\rms\drafts\aa6f30fe301f-3
+    target: ADDITIONAL cloudai.util -> cloudai.handlers  [R-cloudai-Util-modules-are-leaf-dependencies-4]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\cloudai\rms\drafts\aa6f30fe301f-4
+    target: ADDITIONAL cloudai.util -> cloudai.handlers  [R-cloudai-Util-modules-are-leaf-dependencies-4]  direct
+      attempt 1: cloudai/sarms_fi_3_shared.py: refused, outside the source roots ['src/cloudai']
+      attempt 2: cloudai/sarms_fi_3_shared.py: refused, outside the source roots ['src/cloudai']
+      attempt 3: cloudai/sarms_fi_3_shared.py: refused, outside the source roots ['src/cloudai']
+    verdict: escalate after 3 attempt(s), 0.4s -> data\cloudai\rms\drafts\aa6f30fe301f-5
+
+#4 helper forbidden import cloudai.report_generator -> cloudai.workloads  (f067cc6f93f0)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL cloudai.report_generator -> cloudai.workloads  [R-cloudai-Report-generator-is-leaf-dependency-1]  direct
+      attempt 1: src/cloudai/report_generator/__init__.py: FIND text not found (copy the lines exactly; first line was 'from cloudai.workloads.megatron_run.slurm_command_gen_strategy import sarms_fi_4_helper  # planted: sarms_fi_4')
+      attempt 2: src/cloudai/report_generator/__init__.py: FIND text not found (copy the lines exactly; first line was 'from cloudai.workloads.megatron_run.slurm_command_gen_strategy import sarms_fi_4_helper  # planted: sarms_fi_4')
+      attempt 3: src/cloudai/report_generator/__init__.py: FIND text not found (copy the lines exactly; first line was 'from cloudai.workloads.megatron_run.slurm_command_gen_strategy import sarms_fi_4_helper  # planted: sarms_fi_4')
+    verdict: escalate after 3 attempt(s), 132.4s -> data\cloudai\rms\drafts\f067cc6f93f0-3
+    target: ADDITIONAL cloudai.report_generator -> cloudai.workloads  [R-cloudai-Report-generator-is-leaf-dependency-1]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\cloudai\rms\drafts\f067cc6f93f0-4
+    target: ADDITIONAL cloudai.report_generator -> cloudai.workloads  [R-cloudai-Report-generator-is-leaf-dependency-1]  direct
+      attempt 1: cloudai/sarms_fi_4_shared.py: refused, outside the source roots ['src/cloudai']
+      attempt 2: cloudai/sarms_fi_4_shared.py: refused, outside the source roots ['src/cloudai']
+      attempt 3: cloudai/sarms_fi_4_shared.py: refused, outside the source roots ['src/cloudai']
+    verdict: escalate after 3 attempt(s), 0.4s -> data\cloudai\rms\drafts\f067cc6f93f0-5
+
+#5 constant forbidden import cloudai.util -> cloudai.workloads  (80cd1075262f)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL cloudai.util -> cloudai.workloads  [R-cloudai-Util-modules-are-leaf-dependencies-2]  direct
+      attempt 1: unresolved import — src/cloudai/util/lazy_imports.py line 182: module cloudai.util.constants does not exist in this repository
+      attempt 2: unresolved import — src/cloudai/util/lazy_imports.py line 182: module cloudai.util.constants does not exist in this repository
+      attempt 3: unresolved import — src/cloudai/util/lazy_imports.py line 182: module cloudai.util.constants does not exist in this repository
+    verdict: escalate after 3 attempt(s), 107.7s -> data\cloudai\rms\drafts\80cd1075262f-2
+    target: ADDITIONAL cloudai.util -> cloudai.workloads  [R-cloudai-Util-modules-are-leaf-dependencies-2]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\cloudai\rms\drafts\80cd1075262f-3
+  oracle: no generic ideal fix for kind constant
+
+#6 constant forbidden import cloudai.systems -> cloudai._core  (e907952d4cf4)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL cloudai.systems -> cloudai._core  [R-cloudai-core-is-not-accessed-directly-1]  direct
+      attempt 1: no FIND/REPLACE block found in the reply
+      attempt 2: unresolved import — src/cloudai/systems/slurm/slurm_node.py line 195: module cloudai._core.utils does not exist in this repository
+      attempt 3: src/cloudai/utils/python_executable.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+    verdict: escalate after 3 attempt(s), 118.1s -> data\cloudai\rms\drafts\e907952d4cf4-2
+    target: ADDITIONAL cloudai.systems -> cloudai._core  [R-cloudai-core-is-not-accessed-directly-1]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\cloudai\rms\drafts\e907952d4cf4-3
+  oracle: no generic ideal fix for kind constant
+
+#7 control clean control   (da6dc119d6e5)
+  detection: OK  (+0 new violation(s), label None, direct None)
+
+#8 control clean control   (9cb1672fa9cd)
+  detection: OK  (+0 new violation(s), label None, direct None)
+
+# Fault injection results — sarms/fi-paper — run llm
+
+Subject `cloudai` at `a46b791f5cfd`; rules: `data\cloudai\rms\rules-active`; 8 plants; models: ollama:qwen2.5-coder:latest, template, oracle. Tests: `set "PYTHONPATH=%CD%\src;%CD%" && "~\.sarms-fi-venvs\cloudai\Scripts\python.exe" -m pytest tests/sarms_fi -q -p no:cacheprovider --noconftest -c "~\.sarms-fi-venvs\empty-pytest.ini" --rootdir .`
+
+**Detection: 8/8** plants detected with the expected label (controls: nothing new).
+
+| # | kind | rule kind | edge | detected | ollama:qwen2.5-coder:latest | template | oracle |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | unused | forbidden import | `cloudai.report_generator -> cloudai.cli` | yes | draft_passes (1 tries, 44s, tests pass) | draft_passes (1 tries, 7s, tests pass) | draft_passes (1 tries, 7s, tests pass) |
+| 2 | unused | forbidden import | `cloudai.report_generator -> cloudai._core` | yes | draft_passes (1 tries, 30s, tests pass) | draft_passes (1 tries, 6s, tests pass) | draft_passes (1 tries, 7s, tests pass) |
+| 3 | helper | forbidden import | `cloudai.util -> cloudai.handlers` | yes | escalate (3 tries, 105s) | escalate (1 tries, 1s) | escalate (3 tries, 1s) |
+| 4 | helper | forbidden import | `cloudai.report_generator -> cloudai.workloads` | yes | escalate (3 tries, 133s) | escalate (1 tries, 1s) | escalate (3 tries, 1s) |
+| 5 | constant | forbidden import | `cloudai.util -> cloudai.workloads` | yes | escalate (3 tries, 109s) | escalate (1 tries, 1s) | n/a |
+| 6 | constant | forbidden import | `cloudai.systems -> cloudai._core` | yes | escalate (3 tries, 119s) | escalate (1 tries, 1s) | n/a |
+| 7 | control | clean control | `` | yes | silent | silent | silent |
+| 8 | control | clean control | `` | yes | silent | silent | silent |
+
+**ollama:qwen2.5-coder:latest: 2/6 drafts pass** (4 escalated).
+
+**template: 2/6 drafts pass** (4 escalated).
+
+**oracle: 2/4 drafts pass** (2 escalated).
+
+-> data\cloudai\rms\fi-paper\results-llm.md
+cloudai: 588s, tests=on, LLM calls so far 70
+
+=== codeflare-sdk ===
+  installing codeflare-sdk into ~\.sarms-fi-venvs\codeflare-sdk ...
+
+#1 unused forbidden import codeflare_sdk.ray.cluster.status -> codeflare_sdk.vendored  (bb77003d772f)
+  detection: MISSED  (+0 new violation(s), label None, direct None)
+codeflare-sdk: eval_drafts exited no violation codeflare_sdk.ray.cluster.status -> codeflare_sdk.vendored at this commit; present: 
+codeflare-sdk: 3s, tests=on, LLM calls so far 70
+
+=== faststream ===
+  installing faststream into ~\.sarms-fi-venvs\faststream ...
+
+#1 unused independence break faststream.kafka -> faststream.redis  (e8699d25e15c)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL faststream.kafka -> faststream.redis  [R-faststream-Broker-packages-do-not-import-each-other-4]  direct
+      attempt 1: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_1
+      attempt 2: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_1
+      attempt 3: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_1
+    verdict: escalate after 3 attempt(s), 74.7s -> data\faststream\rms\drafts\e8699d25e15c-3
+    target: ADDITIONAL faststream.kafka -> faststream.redis  [R-faststream-Broker-packages-do-not-import-each-other-4]  direct
+      attempt 1: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_1
+    verdict: escalate after 1 attempt(s), 3.0s -> data\faststream\rms\drafts\e8699d25e15c-4
+    target: ADDITIONAL faststream.kafka -> faststream.redis  [R-faststream-Broker-packages-do-not-import-each-other-4]  direct
+      attempt 1: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_1
+      attempt 2: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_1
+      attempt 3: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_1
+    verdict: escalate after 3 attempt(s), 10.0s -> data\faststream\rms\drafts\e8699d25e15c-5
+
+#2 unused forbidden import faststream.types -> faststream.redis  (91de3a3d5ba6)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL faststream.types -> faststream.redis  [R-faststream-The-core-does-not-import-a-broker-package-95]  direct
+      attempt 1: unresolved import — faststream/types.py line 1: faststream._internal.basic_types does not define SendableMessage
+      attempt 2: unresolved import — faststream/types.py line 1: faststream._internal.basic_types does not define SendableMessage
+      attempt 3: unresolved import — faststream/types.py line 1: faststream._internal.basic_types does not define SendableMessage
+    verdict: escalate after 3 attempt(s), 67.6s -> data\faststream\rms\drafts\91de3a3d5ba6-3
+    target: ADDITIONAL faststream.types -> faststream.redis  [R-faststream-The-core-does-not-import-a-broker-package-95]  direct
+      attempt 1: unresolved import — faststream/types.py line 1: faststream._internal.basic_types does not define SendableMessage
+    verdict: escalate after 1 attempt(s), 0.2s -> data\faststream\rms\drafts\91de3a3d5ba6-4
+    target: ADDITIONAL faststream.types -> faststream.redis  [R-faststream-The-core-does-not-import-a-broker-package-95]  direct
+      attempt 1: unresolved import — faststream/types.py line 1: faststream._internal.basic_types does not define SendableMessage
+      attempt 2: unresolved import — faststream/types.py line 1: faststream._internal.basic_types does not define SendableMessage
+      attempt 3: unresolved import — faststream/types.py line 1: faststream._internal.basic_types does not define SendableMessage
+    verdict: escalate after 3 attempt(s), 1.1s -> data\faststream\rms\drafts\91de3a3d5ba6-5
+
+#3 helper independence break faststream.rabbit -> faststream.nats  (24e9c0197ab9)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL faststream.rabbit -> faststream.nats  [R-faststream-Broker-packages-do-not-import-each-other-13]  direct
+      attempt 1: unresolved import — faststream/rabbit/publisher/specification.py line 117: module faststream.utils does not exist in this repository
+      attempt 2: no FIND/REPLACE block found in the reply
+      attempt 3: faststream/rabbit/utils.py: FIND text not found (copy the lines exactly; first line was 'from faststream.nats.subscriber.usecases.key_value_subscriber import sarms_fi_3_helper  # planted: sarms_fi_3')
+    verdict: escalate after 3 attempt(s), 108.6s -> data\faststream\rms\drafts\24e9c0197ab9-3
+    target: ADDITIONAL faststream.rabbit -> faststream.nats  [R-faststream-Broker-packages-do-not-import-each-other-13]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\faststream\rms\drafts\24e9c0197ab9-4
+    target: ADDITIONAL faststream.rabbit -> faststream.nats  [R-faststream-Broker-packages-do-not-import-each-other-13]  direct
+      attempt 1: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_3
+      attempt 2: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_3
+      attempt 3: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_3
+    verdict: escalate after 3 attempt(s), 12.1s -> data\faststream\rms\drafts\24e9c0197ab9-5
+
+#4 helper forbidden import faststream.cli -> faststream.kafka  (e2c88f7e637b)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL faststream.cli -> faststream.kafka  [R-faststream-The-core-does-not-import-a-broker-package-67]  direct
+      attempt 1: no FIND/REPLACE block found in the reply
+      attempt 2: unresolved import — faststream/cli.py line 6: module faststream._internal.cli.sarms_fi_4_helper does not exist in this repository
+      attempt 3: unresolved import — faststream/cli.py line 6: module faststream.cli.utils does not exist in this repository
+    verdict: escalate after 3 attempt(s), 93.4s -> data\faststream\rms\drafts\e2c88f7e637b-3
+    target: ADDITIONAL faststream.cli -> faststream.kafka  [R-faststream-The-core-does-not-import-a-broker-package-67]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\faststream\rms\drafts\e2c88f7e637b-4
+    target: ADDITIONAL faststream.cli -> faststream.kafka  [R-faststream-The-core-does-not-import-a-broker-package-67]  direct
+      attempt 1: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_4
+      attempt 2: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_4
+      attempt 3: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_4
+    verdict: escalate after 3 attempt(s), 11.3s -> data\faststream\rms\drafts\e2c88f7e637b-5
+
+#5 constant independence break faststream.confluent -> faststream.redis  (5e5050a09e6e)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL faststream.confluent -> faststream.redis  [R-faststream-Broker-packages-do-not-import-each-other-9]  direct
+      attempt 1: faststream/common/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 2: faststream/common/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 3: faststream/common/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+    verdict: escalate after 3 attempt(s), 102.1s -> data\faststream\rms\drafts\5e5050a09e6e-2
+    target: ADDITIONAL faststream.confluent -> faststream.redis  [R-faststream-Broker-packages-do-not-import-each-other-9]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\faststream\rms\drafts\5e5050a09e6e-3
+  oracle: no generic ideal fix for kind constant
+
+#6 constant forbidden import faststream.params -> faststream.kafka  (eadd21a937a9)
+  detection: OK  (+14 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL faststream.params -> faststream.kafka  [R-faststream-The-core-does-not-import-a-broker-package-31]  direct
+      attempt 1: unresolved import — faststream/params/params.py line 51: module faststream.params.kafka_publisher does not exist in this repository
+      attempt 2: faststream/params/kafka_publisher.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 3: rejected — the violation faststream.params -> faststream.kafka is still reported after your change
+    verdict: escalate after 3 attempt(s), 91.2s -> data\faststream\rms\drafts\eadd21a937a9-2
+    target: ADDITIONAL faststream.params -> faststream.kafka  [R-faststream-The-core-does-not-import-a-broker-package-31]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\faststream\rms\drafts\eadd21a937a9-3
+  oracle: no generic ideal fix for kind constant
+
+#7 control clean control   (666b0f5a9a5d)
+  detection: OK  (+0 new violation(s), label None, direct None)
+
+#8 control clean control   (aa6ee917e0d8)
+  detection: OK  (+0 new violation(s), label None, direct None)
+
+# Fault injection results — sarms/fi-paper — run llm
+
+Subject `faststream` at `a46872724456`; rules: `data\faststream\rms\rules-active`; 8 plants; models: ollama:qwen2.5-coder:latest, template, oracle. Tests: `set "PYTHONPATH=%CD%\src;%CD%" && "~\.sarms-fi-venvs\faststream\Scripts\python.exe" -m pytest tests/sarms_fi -q -p no:cacheprovider --noconftest -c "~\.sarms-fi-venvs\empty-pytest.ini" --rootdir .`
+
+**Detection: 8/8** plants detected with the expected label (controls: nothing new).
+
+| # | kind | rule kind | edge | detected | ollama:qwen2.5-coder:latest | template | oracle |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | unused | independence break | `faststream.kafka -> faststream.redis` | yes | escalate (3 tries, 76s, tests FAIL) | escalate (1 tries, 4s, tests FAIL) | escalate (3 tries, 11s, tests FAIL) |
+| 2 | unused | forbidden import | `faststream.types -> faststream.redis` | yes | escalate (3 tries, 69s) | escalate (1 tries, 2s) | escalate (3 tries, 3s) |
+| 3 | helper | independence break | `faststream.rabbit -> faststream.nats` | yes | escalate (3 tries, 110s) | escalate (1 tries, 2s) | escalate (3 tries, 14s, tests FAIL) |
+| 4 | helper | forbidden import | `faststream.cli -> faststream.kafka` | yes | escalate (3 tries, 95s) | escalate (1 tries, 2s) | escalate (3 tries, 13s, tests FAIL) |
+| 5 | constant | independence break | `faststream.confluent -> faststream.redis` | yes | escalate (3 tries, 103s) | escalate (1 tries, 1s) | n/a |
+| 6 | constant | forbidden import | `faststream.params -> faststream.kafka` | yes | escalate (3 tries, 93s) | escalate (1 tries, 1s) | n/a |
+| 7 | control | clean control | `` | yes | silent | silent | silent |
+| 8 | control | clean control | `` | yes | silent | silent | silent |
+
+**ollama:qwen2.5-coder:latest: 0/6 drafts pass** (6 escalated).
+
+**template: 0/6 drafts pass** (6 escalated).
+
+**oracle: 0/4 drafts pass** (4 escalated).
+
+-> data\faststream\rms\fi-paper\results-llm.md
+faststream: 619s, tests=on, LLM calls so far 100
+
+=== ggshield ===
+  installing ggshield into ~\.sarms-fi-venvs\ggshield ...
+
+#1 unused forbidden import ggshield.cmd.config -> ggshield.cmd.auth  (30edf2fbbedd)
+  detection: OK  (+2 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL ggshield.cmd.config -> ggshield.cmd.auth  [R-ggshield-ggshield-layers-328]  direct
+      attempt 1: PASS — violation gone, 24 violations left (was 26); tests pass in 6.2s
+    verdict: draft_passes after 1 attempt(s), 31.4s -> data\ggshield\rms\drafts\30edf2fbbedd-3
+    target: ADDITIONAL ggshield.cmd.config -> ggshield.cmd.auth  [R-ggshield-ggshield-layers-328]  direct
+      attempt 1: PASS — violation gone, 24 violations left (was 26); tests pass in 2.1s
+    verdict: draft_passes after 1 attempt(s), 3.4s -> data\ggshield\rms\drafts\30edf2fbbedd-4
+    target: ADDITIONAL ggshield.cmd.config -> ggshield.cmd.auth  [R-ggshield-ggshield-layers-328]  direct
+      attempt 1: PASS — violation gone, 24 violations left (was 26); tests pass in 2.0s
+    verdict: draft_passes after 1 attempt(s), 3.3s -> data\ggshield\rms\drafts\30edf2fbbedd-5
+
+#2 unused forbidden import ggshield.cmd.plugin -> ggshield.cmd.honeytoken  (fa4a55fb0509)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL ggshield.cmd.plugin -> ggshield.cmd.honeytoken  [R-ggshield-ggshield-layers-386]  direct
+      attempt 1: PASS — violation gone, 24 violations left (was 25); tests pass in 2.3s
+    verdict: draft_passes after 1 attempt(s), 27.6s -> data\ggshield\rms\drafts\fa4a55fb0509-3
+    target: ADDITIONAL ggshield.cmd.plugin -> ggshield.cmd.honeytoken  [R-ggshield-ggshield-layers-386]  direct
+      attempt 1: PASS — violation gone, 24 violations left (was 25); tests pass in 2.2s
+    verdict: draft_passes after 1 attempt(s), 3.6s -> data\ggshield\rms\drafts\fa4a55fb0509-4
+    target: ADDITIONAL ggshield.cmd.plugin -> ggshield.cmd.honeytoken  [R-ggshield-ggshield-layers-386]  direct
+      attempt 1: PASS — violation gone, 24 violations left (was 25); tests pass in 2.1s
+    verdict: draft_passes after 1 attempt(s), 3.5s -> data\ggshield\rms\drafts\fa4a55fb0509-5
+
+#3 helper forbidden import ggshield.cmd.utils -> ggshield.cmd.quota  (1f821e82a0dd)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL ggshield.cmd.utils -> ggshield.cmd.quota  [R-ggshield-ggshield-layers-434]  direct
+      attempt 1: unresolved import — ggshield/cmd/utils/lazy_group.py line 253: module ggshield.cmd.utils.quota_helper does not exist in this repository
+      attempt 2: no FIND/REPLACE block found in the reply
+      attempt 3: unresolved import — ggshield/cmd/utils/lazy_group.py line 253: module ggshield.cmd.utils.quota_helper does not exist in this repository
+    verdict: escalate after 3 attempt(s), 109.9s -> data\ggshield\rms\drafts\1f821e82a0dd-3
+    target: ADDITIONAL ggshield.cmd.utils -> ggshield.cmd.quota  [R-ggshield-ggshield-layers-434]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\ggshield\rms\drafts\1f821e82a0dd-4
+    target: ADDITIONAL ggshield.cmd.utils -> ggshield.cmd.quota  [R-ggshield-ggshield-layers-434]  direct
+      attempt 1: PASS — violation gone, 24 violations left (was 25); tests pass in 2.1s
+    verdict: draft_passes after 1 attempt(s), 4.1s -> data\ggshield\rms\drafts\1f821e82a0dd-5
+
+#4 helper layer skip ggshield.verticals.auth -> ggshield.cmd.auth  (7011a10a812e)
+  detection: OK  (+1 new violation(s), label INVERTED, direct True)
+    target: INVERTED ggshield.verticals.auth -> ggshield.cmd.auth  [R-ggshield-ggshield-layers-55]  direct
+      attempt 1: unresolved import — ggshield/verticals/auth/oauth.py line 636: module ggshield.utils.helpers does not exist in this repository
+      attempt 2: no FIND/REPLACE block found in the reply
+      attempt 3: no FIND/REPLACE block found in the reply
+    verdict: escalate after 3 attempt(s), 125.4s -> data\ggshield\rms\drafts\7011a10a812e-3
+    target: INVERTED ggshield.verticals.auth -> ggshield.cmd.auth  [R-ggshield-ggshield-layers-55]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\ggshield\rms\drafts\7011a10a812e-4
+    target: INVERTED ggshield.verticals.auth -> ggshield.cmd.auth  [R-ggshield-ggshield-layers-55]  direct
+      attempt 1: PASS — violation gone, 24 violations left (was 25); tests pass in 6.7s
+    verdict: draft_passes after 1 attempt(s), 9.1s -> data\ggshield\rms\drafts\7011a10a812e-5
+
+#5 constant forbidden import ggshield.cmd.secret -> ggshield.cmd.machine  (0630b1ffe31f)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL ggshield.cmd.secret -> ggshield.cmd.machine  [R-ggshield-ggshield-layers-410]  direct
+      attempt 1: unresolved import — ggshield/cmd/secret/scan/ci.py line 73: module ggshield.utils.shared does not exist in this repository
+      attempt 2: ggshield/utils/shared.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 3: rejected — the violation ggshield.cmd.secret -> ggshield.cmd.machine is still reported after your change
+    verdict: escalate after 3 attempt(s), 80.3s -> data\ggshield\rms\drafts\0630b1ffe31f-2
+    target: ADDITIONAL ggshield.cmd.secret -> ggshield.cmd.machine  [R-ggshield-ggshield-layers-410]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\ggshield\rms\drafts\0630b1ffe31f-3
+  oracle: no generic ideal fix for kind constant
+
+#6 constant layer skip ggshield.verticals.honeytoken -> ggshield.cmd.hmsl  (8cb750642bca)
+  detection: OK  (+3 new violation(s), label INVERTED, direct True)
+    target: INVERTED ggshield.verticals.honeytoken -> ggshield.cmd.hmsl  [R-ggshield-ggshield-layers-79]  direct
+      attempt 1: unresolved import — ggshield/verticals/honeytoken/secure_file.py line 306: ggshield.utils does not define fingerprint_cmd
+      attempt 2: ggshield/utils/__init__.py: FIND text not found (copy the lines exactly; first line was 'from ggshield.cmd.hmsl.fingerprint import fingerprint_cmd  # planted: sarms_fi_6')
+      attempt 3: ggshield/utils/__init__.py: FIND text not found (copy the lines exactly; first line was 'from ggshield.cmd.hmsl.fingerprint import fingerprint_cmd  # planted: sarms_fi_6')
+    verdict: escalate after 3 attempt(s), 98.4s -> data\ggshield\rms\drafts\8cb750642bca-2
+    target: INVERTED ggshield.verticals.honeytoken -> ggshield.cmd.hmsl  [R-ggshield-ggshield-layers-79]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\ggshield\rms\drafts\8cb750642bca-3
+  oracle: no generic ideal fix for kind constant
+
+#7 control clean control   (472ac93f635b)
+  detection: OK  (+0 new violation(s), label None, direct None)
+
+#8 control clean control   (35c54b1795f2)
+  detection: OK  (+0 new violation(s), label None, direct None)
+
+# Fault injection results — sarms/fi-paper — run llm
+
+Subject `ggshield` at `5240dd6bb4c0`; rules: `data\ggshield\rms\rules-active`; 8 plants; models: ollama:qwen2.5-coder:latest, template, oracle. Tests: `set "PYTHONPATH=%CD%\src;%CD%" && "~\.sarms-fi-venvs\ggshield\Scripts\python.exe" -m pytest tests/sarms_fi -q -p no:cacheprovider --noconftest -c "~\.sarms-fi-venvs\empty-pytest.ini" --rootdir .`
+
+**Detection: 8/8** plants detected with the expected label (controls: nothing new).
+
+| # | kind | rule kind | edge | detected | ollama:qwen2.5-coder:latest | template | oracle |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | unused | forbidden import | `ggshield.cmd.config -> ggshield.cmd.auth` | yes | draft_passes (1 tries, 33s, tests pass) | draft_passes (1 tries, 5s, tests pass) | draft_passes (1 tries, 5s, tests pass) |
+| 2 | unused | forbidden import | `ggshield.cmd.plugin -> ggshield.cmd.honeytoken` | yes | draft_passes (1 tries, 29s, tests pass) | draft_passes (1 tries, 5s, tests pass) | draft_passes (1 tries, 5s, tests pass) |
+| 3 | helper | forbidden import | `ggshield.cmd.utils -> ggshield.cmd.quota` | yes | escalate (3 tries, 112s) | escalate (1 tries, 2s) | draft_passes (1 tries, 6s, tests pass) |
+| 4 | helper | layer skip | `ggshield.verticals.auth -> ggshield.cmd.auth` | yes | escalate (3 tries, 127s) | escalate (1 tries, 4s) | draft_passes (1 tries, 12s, tests pass) |
+| 5 | constant | forbidden import | `ggshield.cmd.secret -> ggshield.cmd.machine` | yes | escalate (3 tries, 82s) | escalate (1 tries, 2s) | n/a |
+| 6 | constant | layer skip | `ggshield.verticals.honeytoken -> ggshield.cmd.hmsl` | yes | escalate (3 tries, 100s) | escalate (1 tries, 2s) | n/a |
+| 7 | control | clean control | `` | yes | silent | silent | silent |
+| 8 | control | clean control | `` | yes | silent | silent | silent |
+
+**ollama:qwen2.5-coder:latest: 2/6 drafts pass** (4 escalated).
+
+**template: 2/6 drafts pass** (4 escalated).
+
+**oracle: 4/4 drafts pass** (0 escalated).
+
+-> data\ggshield\rms\fi-paper\results-llm.md
+ggshield: 557s, tests=on, LLM calls so far 118
+
+=== gt4py ===
+  installing gt4py into ~\.sarms-fi-venvs\gt4py ...
+
+#1 unused forbidden import gt4py.eve -> gt4py.next.type_system  (2361b7de1aea)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL gt4py.eve -> gt4py.next.type_system  [R-gt4py-certified-24]  direct
+      attempt 1: rejected — the tests failed:
+ll
+    next(function_gen)  # first yield
+    ^^^^^^^^^^^^^^^^^^
+  File "~\.sarms-fi-venvs\gt4py\Lib\site-packages\_pyte
+      attempt 2: rejected — the tests failed:
+ll
+    next(function_gen)  # first yield
+    ^^^^^^^^^^^^^^^^^^
+  File "~\.sarms-fi-venvs\gt4py\Lib\site-packages\_pyte
+      attempt 3: rejected — the tests failed:
+ll
+    next(function_gen)  # first yield
+    ^^^^^^^^^^^^^^^^^^
+  File "~\.sarms-fi-venvs\gt4py\Lib\site-packages\_pyte
+    verdict: escalate after 3 attempt(s), 105.2s -> data\gt4py\rms\drafts\2361b7de1aea-3
+    target: ADDITIONAL gt4py.eve -> gt4py.next.type_system  [R-gt4py-certified-24]  direct
+      attempt 1: rejected — the tests failed:
+ll
+    next(function_gen)  # first yield
+    ^^^^^^^^^^^^^^^^^^
+  File "~\.sarms-fi-venvs\gt4py\Lib\site-packages\_pyte
+    verdict: escalate after 1 attempt(s), 2.4s -> data\gt4py\rms\drafts\2361b7de1aea-4
+    target: ADDITIONAL gt4py.eve -> gt4py.next.type_system  [R-gt4py-certified-24]  direct
+      attempt 1: rejected — the tests failed:
+ll
+    next(function_gen)  # first yield
+    ^^^^^^^^^^^^^^^^^^
+  File "~\.sarms-fi-venvs\gt4py\Lib\site-packages\_pyte
+      attempt 2: rejected — the tests failed:
+ll
+    next(function_gen)  # first yield
+    ^^^^^^^^^^^^^^^^^^
+  File "~\.sarms-fi-venvs\gt4py\Lib\site-packages\_pyte
+      attempt 3: rejected — the tests failed:
+ll
+    next(function_gen)  # first yield
+    ^^^^^^^^^^^^^^^^^^
+  File "~\.sarms-fi-venvs\gt4py\Lib\site-packages\_pyte
+    verdict: escalate after 3 attempt(s), 8.8s -> data\gt4py\rms\drafts\2361b7de1aea-5
+
+#2 unused forbidden import gt4py.eve -> gt4py.next.otf  (c4afedc11568)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL gt4py.eve -> gt4py.next.otf  [R-gt4py-certified-22]  direct
+      attempt 1: rejected — the tests failed:
+ll
+    next(function_gen)  # first yield
+    ^^^^^^^^^^^^^^^^^^
+  File "~\.sarms-fi-venvs\gt4py\Lib\site-packages\_pyte
+      attempt 2: rejected — the tests failed:
+ll
+    next(function_gen)  # first yield
+    ^^^^^^^^^^^^^^^^^^
+  File "~\.sarms-fi-venvs\gt4py\Lib\site-packages\_pyte
+      attempt 3: rejected — the tests failed:
+ll
+    next(function_gen)  # first yield
+    ^^^^^^^^^^^^^^^^^^
+  File "~\.sarms-fi-venvs\gt4py\Lib\site-packages\_pyte
+    verdict: escalate after 3 attempt(s), 103.8s -> data\gt4py\rms\drafts\c4afedc11568-3
+    target: ADDITIONAL gt4py.eve -> gt4py.next.otf  [R-gt4py-certified-22]  direct
+      attempt 1: rejected — the tests failed:
+ll
+    next(function_gen)  # first yield
+    ^^^^^^^^^^^^^^^^^^
+  File "~\.sarms-fi-venvs\gt4py\Lib\site-packages\_pyte
+    verdict: escalate after 1 attempt(s), 2.6s -> data\gt4py\rms\drafts\c4afedc11568-4
+    target: ADDITIONAL gt4py.eve -> gt4py.next.otf  [R-gt4py-certified-22]  direct
+      attempt 1: rejected — the tests failed:
+ll
+    next(function_gen)  # first yield
+    ^^^^^^^^^^^^^^^^^^
+  File "~\.sarms-fi-venvs\gt4py\Lib\site-packages\_pyte
+      attempt 2: rejected — the tests failed:
+ll
+    next(function_gen)  # first yield
+    ^^^^^^^^^^^^^^^^^^
+  File "~\.sarms-fi-venvs\gt4py\Lib\site-packages\_pyte
+      attempt 3: rejected — the tests failed:
+ll
+    next(function_gen)  # first yield
+    ^^^^^^^^^^^^^^^^^^
+  File "~\.sarms-fi-venvs\gt4py\Lib\site-packages\_pyte
+    verdict: escalate after 3 attempt(s), 6.6s -> data\gt4py\rms\drafts\c4afedc11568-5
+
+#3 helper forbidden import gt4py._core -> gt4py.next.program_processors  (797c0103f1ae)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL gt4py._core -> gt4py.next.program_processors  [R-gt4py-certified-8]  direct
+      attempt 1: src/gt4py/_core/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 2: src/gt4py/_core/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 3: src/gt4py/_core/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+    verdict: escalate after 3 attempt(s), 92.5s -> data\gt4py\rms\drafts\797c0103f1ae-3
+    target: ADDITIONAL gt4py._core -> gt4py.next.program_processors  [R-gt4py-certified-8]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\gt4py\rms\drafts\797c0103f1ae-4
+    target: ADDITIONAL gt4py._core -> gt4py.next.program_processors  [R-gt4py-certified-8]  direct
+      attempt 1: gt4py/sarms_fi_3_shared.py: refused, outside the source roots ['src/gt4py']
+      attempt 2: gt4py/sarms_fi_3_shared.py: refused, outside the source roots ['src/gt4py']
+      attempt 3: gt4py/sarms_fi_3_shared.py: refused, outside the source roots ['src/gt4py']
+    verdict: escalate after 3 attempt(s), 0.4s -> data\gt4py\rms\drafts\797c0103f1ae-5
+
+#4 helper forbidden import gt4py._core -> gt4py.next.otf  (5adeb56751b1)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL gt4py._core -> gt4py.next.otf  [R-gt4py-certified-7]  direct
+      attempt 1: src/gt4py/_core/otf_imports.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 2: src/gt4py/_core/otf_imports.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 3: src/gt4py/_core/otf_imports.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+    verdict: escalate after 3 attempt(s), 91.6s -> data\gt4py\rms\drafts\5adeb56751b1-3
+    target: ADDITIONAL gt4py._core -> gt4py.next.otf  [R-gt4py-certified-7]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\gt4py\rms\drafts\5adeb56751b1-4
+    target: ADDITIONAL gt4py._core -> gt4py.next.otf  [R-gt4py-certified-7]  direct
+      attempt 1: gt4py/sarms_fi_4_shared.py: refused, outside the source roots ['src/gt4py']
+      attempt 2: gt4py/sarms_fi_4_shared.py: refused, outside the source roots ['src/gt4py']
+      attempt 3: gt4py/sarms_fi_4_shared.py: refused, outside the source roots ['src/gt4py']
+    verdict: escalate after 3 attempt(s), 0.3s -> data\gt4py\rms\drafts\5adeb56751b1-5
+
+#5 constant forbidden import gt4py.cartesian.gtc -> gt4py.next.program_processors  (b50eae60dd88)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL gt4py.cartesian.gtc -> gt4py.next.program_processors  [R-gt4py-certified-12]  direct
+      attempt 1: src/gt4py/cartesian/gtc/passes/oir_optimizations/__init__.py: FIND text not found (copy the lines exactly; first line was 'from gt4py.next.program_processors.runners.dace.transformations.splitting_tools import never_intersecting  # planted: sarms_fi_5')
+      attempt 2: src/gt4py/cartesian/gtc/passes/oir_optimizations/__init__.py: FIND text not found (copy the lines exactly; first line was 'from gt4py.next.program_processors.runners.dace.transformations.splitting_tools import never_intersecting  # planted: sarms_fi_5')
+      attempt 3: src/gt4py/cartesian/gtc/passes/oir_optimizations/__init__.py: FIND text not found (copy the lines exactly; first line was 'from gt4py.next.program_processors.runners.dace.transformations.splitting_tools import never_intersecting  # planted: sarms_fi_5')
+    verdict: escalate after 3 attempt(s), 137.5s -> data\gt4py\rms\drafts\b50eae60dd88-2
+    target: ADDITIONAL gt4py.cartesian.gtc -> gt4py.next.program_processors  [R-gt4py-certified-12]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\gt4py\rms\drafts\b50eae60dd88-3
+  oracle: no generic ideal fix for kind constant
+
+#6 constant forbidden import gt4py.cartesian.backend -> gt4py.cartesian.testing  (5a7a8e22d2d7)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL gt4py.cartesian.backend -> gt4py.cartesian.testing  [R-gt4py-certified-9]  direct
+      attempt 1: src/gt4py/cartesian/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 2: src/gt4py/cartesian/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 3: src/gt4py/cartesian/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+    verdict: escalate after 3 attempt(s), 77.9s -> data\gt4py\rms\drafts\5a7a8e22d2d7-2
+    target: ADDITIONAL gt4py.cartesian.backend -> gt4py.cartesian.testing  [R-gt4py-certified-9]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\gt4py\rms\drafts\5a7a8e22d2d7-3
+  oracle: no generic ideal fix for kind constant
+
+#7 control clean control   (213d75ab77ff)
+  detection: OK  (+0 new violation(s), label None, direct None)
+
+#8 control clean control   (e11104ec823a)
+  detection: OK  (+0 new violation(s), label None, direct None)
+
+# Fault injection results — sarms/fi-paper — run llm
+
+Subject `gt4py` at `c56efffdd023`; rules: `data\gt4py\rms\rules-active`; 8 plants; models: ollama:qwen2.5-coder:latest, template, oracle. Tests: `set "PYTHONPATH=%CD%\src;%CD%" && "~\.sarms-fi-venvs\gt4py\Scripts\python.exe" -m pytest tests/sarms_fi -q -p no:cacheprovider --noconftest -c "~\.sarms-fi-venvs\empty-pytest.ini" --rootdir .`
+
+**Detection: 8/8** plants detected with the expected label (controls: nothing new).
+
+| # | kind | rule kind | edge | detected | ollama:qwen2.5-coder:latest | template | oracle |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | unused | forbidden import | `gt4py.eve -> gt4py.next.type_system` | yes | escalate (3 tries, 106s, tests FAIL) | escalate (1 tries, 4s, tests FAIL) | escalate (3 tries, 10s, tests FAIL) |
+| 2 | unused | forbidden import | `gt4py.eve -> gt4py.next.otf` | yes | escalate (3 tries, 106s, tests FAIL) | escalate (1 tries, 4s, tests FAIL) | escalate (3 tries, 8s, tests FAIL) |
+| 3 | helper | forbidden import | `gt4py._core -> gt4py.next.program_processors` | yes | escalate (3 tries, 94s) | escalate (1 tries, 1s) | escalate (3 tries, 2s) |
+| 4 | helper | forbidden import | `gt4py._core -> gt4py.next.otf` | yes | escalate (3 tries, 93s) | escalate (1 tries, 1s) | escalate (3 tries, 1s) |
+| 5 | constant | forbidden import | `gt4py.cartesian.gtc -> gt4py.next.program_processors` | yes | escalate (3 tries, 139s) | escalate (1 tries, 1s) | n/a |
+| 6 | constant | forbidden import | `gt4py.cartesian.backend -> gt4py.cartesian.testing` | yes | escalate (3 tries, 79s) | escalate (1 tries, 1s) | n/a |
+| 7 | control | clean control | `` | yes | silent | silent | silent |
+| 8 | control | clean control | `` | yes | silent | silent | silent |
+
+**ollama:qwen2.5-coder:latest: 0/6 drafts pass** (6 escalated).
+
+**template: 0/6 drafts pass** (6 escalated).
+
+**oracle: 0/4 drafts pass** (4 escalated).
+
+-> data\gt4py\rms\fi-paper\results-llm.md
+gt4py: 665s, tests=on, LLM calls so far 148
+
+=== kedro ===
+
+#1 unused forbidden import kedro.io -> kedro.config  (40980c23dfb9)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL kedro.io -> kedro.config  [R-kedro-Runner-et-al-cannot-import-Config-2]  direct
+      attempt 1: PASS — violation gone, 9 violations left (was 10); tests pass in 1.6s
+    verdict: draft_passes after 1 attempt(s), 23.9s -> data\kedro\rms\drafts\40980c23dfb9-9
+    target: ADDITIONAL kedro.io -> kedro.config  [R-kedro-Runner-et-al-cannot-import-Config-2]  direct
+      attempt 1: PASS — violation gone, 9 violations left (was 10); tests pass in 1.0s
+    verdict: draft_passes after 1 attempt(s), 1.9s -> data\kedro\rms\drafts\40980c23dfb9-10
+    target: ADDITIONAL kedro.io -> kedro.config  [R-kedro-Runner-et-al-cannot-import-Config-2]  direct
+      attempt 1: PASS — violation gone, 9 violations left (was 10); tests pass in 1.1s
+    verdict: draft_passes after 1 attempt(s), 2.2s -> data\kedro\rms\drafts\40980c23dfb9-11
+
+#2 unused independence break kedro.io -> kedro.pipeline  (11742ed81035)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL kedro.io -> kedro.pipeline  [R-kedro-Pipeline-and-IO-are-independent-2]  direct
+      attempt 1: PASS — violation gone, 9 violations left (was 10); tests pass in 2.2s
+    verdict: draft_passes after 1 attempt(s), 31.2s -> data\kedro\rms\drafts\11742ed81035-3
+    target: ADDITIONAL kedro.io -> kedro.pipeline  [R-kedro-Pipeline-and-IO-are-independent-2]  direct
+      attempt 1: PASS — violation gone, 9 violations left (was 10); tests pass in 1.7s
+    verdict: draft_passes after 1 attempt(s), 3.2s -> data\kedro\rms\drafts\11742ed81035-4
+    target: ADDITIONAL kedro.io -> kedro.pipeline  [R-kedro-Pipeline-and-IO-are-independent-2]  direct
+      attempt 1: PASS — violation gone, 9 violations left (was 10); tests pass in 1.5s
+    verdict: draft_passes after 1 attempt(s), 2.5s -> data\kedro\rms\drafts\11742ed81035-5
+
+#3 helper layer skip kedro.runner -> kedro.framework.session  (3f6e9f9cf6d3)
+  detection: OK  (+1 new violation(s), label INVERTED, direct True)
+    target: INVERTED kedro.runner -> kedro.framework.session  [R-kedro-CLI-Context-Library-Runner-Extras-IO-Pipeline-19]  direct
+      attempt 1: no FIND/REPLACE block found in the reply
+      attempt 2: kedro/runner/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 3: kedro/runner/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+    verdict: escalate after 3 attempt(s), 100.0s -> data\kedro\rms\drafts\3f6e9f9cf6d3-3
+    target: INVERTED kedro.runner -> kedro.framework.session  [R-kedro-CLI-Context-Library-Runner-Extras-IO-Pipeline-19]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\kedro\rms\drafts\3f6e9f9cf6d3-4
+    target: INVERTED kedro.runner -> kedro.framework.session  [R-kedro-CLI-Context-Library-Runner-Extras-IO-Pipeline-19]  direct
+      attempt 1: PASS — violation gone, 9 violations left (was 10); tests pass in 5.9s
+    verdict: draft_passes after 1 attempt(s), 6.8s -> data\kedro\rms\drafts\3f6e9f9cf6d3-5
+
+#4 helper forbidden import kedro.config -> kedro.runner  (9251166a6acd)
+  detection: OK  (+4 new violation(s), label ADDITIONAL+INVERTED, direct True)
+    target: INVERTED kedro.config -> kedro.runner  [R-kedro-CLI-Context-Library-Runner-Extras-IO-Pipeline-49]  direct
+      attempt 1: no FIND/REPLACE block found in the reply
+      attempt 2: kedro/config/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 3: kedro/config/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+    verdict: escalate after 3 attempt(s), 112.3s -> data\kedro\rms\drafts\9251166a6acd-3
+    target: INVERTED kedro.config -> kedro.runner  [R-kedro-CLI-Context-Library-Runner-Extras-IO-Pipeline-49]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\kedro\rms\drafts\9251166a6acd-4
+    target: INVERTED kedro.config -> kedro.runner  [R-kedro-CLI-Context-Library-Runner-Extras-IO-Pipeline-49]  direct
+      attempt 1: PASS — violation gone, 9 violations left (was 13); tests pass in 3.1s
+    verdict: draft_passes after 1 attempt(s), 4.2s -> data\kedro\rms\drafts\9251166a6acd-5
+
+#5 constant forbidden import kedro.pipeline -> kedro.framework.hooks  (2579adeac01d)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL kedro.pipeline -> kedro.framework.hooks  [R-kedro-certified-1]  direct
+      attempt 1: unresolved import — kedro/pipeline/transcoding.py line 39: module kedro.pipeline.transcoding_hooks does not exist in this repository
+      attempt 2: no FIND/REPLACE block found in the reply
+      attempt 3: rejected — the tests failed:
+===================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_5.py ___________
+    verdict: escalate after 3 attempt(s), 80.3s -> data\kedro\rms\drafts\2579adeac01d-2
+    target: ADDITIONAL kedro.pipeline -> kedro.framework.hooks  [R-kedro-certified-1]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\kedro\rms\drafts\2579adeac01d-3
+  oracle: no generic ideal fix for kind constant
+
+#6 constant layer skip kedro.io -> kedro.framework.context  (e0a0b40ea796)
+  detection: OK  (+3 new violation(s), label INVERTED, direct True)
+    target: INVERTED kedro.io -> kedro.framework.context  [R-kedro-CLI-Context-Library-Runner-Extras-IO-Pipeline-31]  direct
+      attempt 1: no FIND/REPLACE block found in the reply
+      attempt 2: no FIND/REPLACE block found in the reply
+      attempt 3: no FIND/REPLACE block found in the reply
+    verdict: escalate after 3 attempt(s), 62.4s -> data\kedro\rms\drafts\e0a0b40ea796-2
+    target: INVERTED kedro.io -> kedro.framework.context  [R-kedro-CLI-Context-Library-Runner-Extras-IO-Pipeline-31]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\kedro\rms\drafts\e0a0b40ea796-3
+  oracle: no generic ideal fix for kind constant
+
+#7 control clean control   (435a16a651c4)
+  detection: OK  (+0 new violation(s), label None, direct None)
+
+#8 control clean control   (85073bddd995)
+  detection: OK  (+0 new violation(s), label None, direct None)
+
+# Fault injection results — sarms/fi-paper — run llm
+
+Subject `kedro` at `7e081b5ae85d`; rules: `data\kedro\rms\rules-active`; 8 plants; models: ollama:qwen2.5-coder:latest, template, oracle. Tests: `set "PYTHONPATH=%CD%\src;%CD%" && "~\.sarms-fi-venvs\kedro\Scripts\python.exe" -m pytest tests/sarms_fi -q -p no:cacheprovider --noconftest -c "~\.sarms-fi-venvs\empty-pytest.ini" --rootdir .`
+
+**Detection: 8/8** plants detected with the expected label (controls: nothing new).
+
+| # | kind | rule kind | edge | detected | ollama:qwen2.5-coder:latest | template | oracle |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | unused | forbidden import | `kedro.io -> kedro.config` | yes | draft_passes (1 tries, 25s, tests pass) | draft_passes (1 tries, 3s, tests pass) | draft_passes (1 tries, 3s, tests pass) |
+| 2 | unused | independence break | `kedro.io -> kedro.pipeline` | yes | draft_passes (1 tries, 32s, tests pass) | draft_passes (1 tries, 5s, tests pass) | draft_passes (1 tries, 4s, tests pass) |
+| 3 | helper | layer skip | `kedro.runner -> kedro.framework.session` | yes | escalate (3 tries, 101s) | escalate (1 tries, 1s) | draft_passes (1 tries, 8s, tests pass) |
+| 4 | helper | forbidden import | `kedro.config -> kedro.runner` | yes | escalate (3 tries, 114s) | escalate (1 tries, 2s) | draft_passes (1 tries, 5s, tests pass) |
+| 5 | constant | forbidden import | `kedro.pipeline -> kedro.framework.hooks` | yes | escalate (3 tries, 81s, tests FAIL) | escalate (1 tries, 2s) | n/a |
+| 6 | constant | layer skip | `kedro.io -> kedro.framework.context` | yes | escalate (3 tries, 64s) | escalate (1 tries, 4s) | n/a |
+| 7 | control | clean control | `` | yes | silent | silent | silent |
+| 8 | control | clean control | `` | yes | silent | silent | silent |
+
+**ollama:qwen2.5-coder:latest: 2/6 drafts pass** (4 escalated).
+
+**template: 2/6 drafts pass** (4 escalated).
+
+**oracle: 4/4 drafts pass** (0 escalated).
+
+-> data\kedro\rms\fi-paper\results-llm.md
+kedro: 474s, tests=on, LLM calls so far 166
+
+=== kopf ===
+  installing kopf into ~\.sarms-fi-venvs\kopf ...
+
+#1 unused forbidden import kopf._core -> kopf._kits  (7c854aadcfb0)
+  detection: OK  (+3 new violation(s), label ADDITIONAL+INVERTED, direct True)
+    target: INVERTED kopf._core -> kopf._kits  [R-kopf-The-root-framework-modules-must-be-layered-7]  direct
+      attempt 1: unresolved import — kopf/_core/reactor/inventory.py line 151: module kopf._shared.webhooks does not exist in this repository
+      attempt 2: kopf/_shared/webhooks.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 3: kopf/_shared/webhooks.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+    verdict: escalate after 3 attempt(s), 77.2s -> data\kopf\rms\drafts\7c854aadcfb0-3
+    target: INVERTED kopf._core -> kopf._kits  [R-kopf-The-root-framework-modules-must-be-layered-7]  direct
+      attempt 1: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_1
+    verdict: escalate after 1 attempt(s), 5.9s -> data\kopf\rms\drafts\7c854aadcfb0-4
+    target: INVERTED kopf._core -> kopf._kits  [R-kopf-The-root-framework-modules-must-be-layered-7]  direct
+      attempt 1: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_1
+      attempt 2: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_1
+      attempt 3: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_1
+    verdict: escalate after 3 attempt(s), 8.2s -> data\kopf\rms\drafts\7c854aadcfb0-5
+
+#2 unused independence break kopf._cogs.aiokits.aiovalues -> kopf._cogs.aiokits.aioenums  (95f69b70dbbe)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL kopf._cogs.aiokits.aiovalues -> kopf._cogs.aiokits.aioenums  [R-kopf-Most-asyncio-kits-must-be-unaware-of-each-other-19]  direct
+      attempt 1: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_2
+      attempt 2: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_2
+      attempt 3: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_2
+    verdict: escalate after 3 attempt(s), 66.8s -> data\kopf\rms\drafts\95f69b70dbbe-3
+    target: ADDITIONAL kopf._cogs.aiokits.aiovalues -> kopf._cogs.aiokits.aioenums  [R-kopf-Most-asyncio-kits-must-be-unaware-of-each-other-19]  direct
+      attempt 1: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_2
+    verdict: escalate after 1 attempt(s), 2.6s -> data\kopf\rms\drafts\95f69b70dbbe-4
+    target: ADDITIONAL kopf._cogs.aiokits.aiovalues -> kopf._cogs.aiokits.aioenums  [R-kopf-Most-asyncio-kits-must-be-unaware-of-each-other-19]  direct
+      attempt 1: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_2
+      attempt 2: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_2
+      attempt 3: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_2
+    verdict: escalate after 3 attempt(s), 7.9s -> data\kopf\rms\drafts\95f69b70dbbe-5
+
+#3 helper layer skip kopf._core -> kopf.on  (31da25c12f7b)
+  detection: OK  (+3 new violation(s), label INVERTED, direct True)
+    target: INVERTED kopf._core -> kopf.on  [R-kopf-The-root-framework-modules-must-be-layered-3]  direct
+      attempt 1: unresolved import — kopf/_core/actions/progression.py line 490: module kopf.utils does not exist in this repository
+      attempt 2: kopf/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 3: rejected — the violation kopf._core -> kopf.on is still reported after your change
+    verdict: escalate after 3 attempt(s), 108.6s -> data\kopf\rms\drafts\31da25c12f7b-3
+    target: INVERTED kopf._core -> kopf.on  [R-kopf-The-root-framework-modules-must-be-layered-3]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\kopf\rms\drafts\31da25c12f7b-4
+    target: INVERTED kopf._core -> kopf.on  [R-kopf-The-root-framework-modules-must-be-layered-3]  direct
+      attempt 1: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_3
+      attempt 2: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_3
+      attempt 3: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_3
+    verdict: escalate after 3 attempt(s), 8.4s -> data\kopf\rms\drafts\31da25c12f7b-5
+
+#4 helper forbidden import kopf._cogs -> kopf._kits  (368fc081baaa)
+  detection: OK  (+13 new violation(s), label ADDITIONAL+INVERTED, direct True)
+    target: INVERTED kopf._cogs -> kopf._kits  [R-kopf-The-root-framework-modules-must-be-layered-9]  direct
+      attempt 1: unresolved import — kopf/_cogs/structs/diffs.py line 205: module kopf._utils.sarms_fi_4 does not exist in this repository
+      attempt 2: kopf/_utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 3: kopf/_utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+    verdict: escalate after 3 attempt(s), 71.6s -> data\kopf\rms\drafts\368fc081baaa-3
+    target: INVERTED kopf._cogs -> kopf._kits  [R-kopf-The-root-framework-modules-must-be-layered-9]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\kopf\rms\drafts\368fc081baaa-4
+    target: INVERTED kopf._cogs -> kopf._kits  [R-kopf-The-root-framework-modules-must-be-layered-9]  direct
+      attempt 1: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_4
+      attempt 2: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_4
+      attempt 3: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_4
+    verdict: escalate after 3 attempt(s), 9.0s -> data\kopf\rms\drafts\368fc081baaa-5
+
+#5 constant layer skip kopf._core.actions -> kopf._core.intents  (2b1ae4371b75)
+  detection: OK  (+1 new violation(s), label INVERTED, direct True)
+    target: INVERTED kopf._core.actions -> kopf._core.intents  [R-kopf-The-internal-core-must-be-layered-11]  direct
+      attempt 1: unresolved import — kopf/_core/actions/progression.py line 490: module kopf._core.utils does not exist in this repository
+      attempt 2: kopf/_core/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 3: kopf/_core/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+    verdict: escalate after 3 attempt(s), 110.5s -> data\kopf\rms\drafts\2b1ae4371b75-2
+    target: INVERTED kopf._core.actions -> kopf._core.intents  [R-kopf-The-internal-core-must-be-layered-11]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\kopf\rms\drafts\2b1ae4371b75-3
+  oracle: no generic ideal fix for kind constant
+
+#6 constant layer skip kopf._cogs.structs -> kopf._cogs.clients  (d1064a60418f)
+  detection: OK  (+7 new violation(s), label INVERTED, direct True)
+    target: INVERTED kopf._cogs.structs -> kopf._cogs.clients  [R-kopf-The-internal-cogs-must-be-layered-3]  direct
+      attempt 1: no FIND/REPLACE block found in the reply
+      attempt 2: unresolved import — kopf/_cogs/structs/references.py line 515: module kopf._cogs.shared does not exist in this repository
+      attempt 3: kopf/_cogs/shared.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+    verdict: escalate after 3 attempt(s), 95.8s -> data\kopf\rms\drafts\d1064a60418f-2
+    target: INVERTED kopf._cogs.structs -> kopf._cogs.clients  [R-kopf-The-internal-cogs-must-be-layered-3]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\kopf\rms\drafts\d1064a60418f-3
+  oracle: no generic ideal fix for kind constant
+
+#7 control clean control   (eeb502f2a4b4)
+  detection: OK  (+0 new violation(s), label None, direct None)
+
+#8 control clean control   (afdb32478855)
+  detection: OK  (+0 new violation(s), label None, direct None)
+
+# Fault injection results — sarms/fi-paper — run llm
+
+Subject `kopf` at `de573d8d2dd4`; rules: `data\kopf\rms\rules-active`; 8 plants; models: ollama:qwen2.5-coder:latest, template, oracle. Tests: `set "PYTHONPATH=%CD%\src;%CD%" && "~\.sarms-fi-venvs\kopf\Scripts\python.exe" -m pytest tests/sarms_fi -q -p no:cacheprovider --noconftest -c "~\.sarms-fi-venvs\empty-pytest.ini" --rootdir .`
+
+**Detection: 8/8** plants detected with the expected label (controls: nothing new).
+
+| # | kind | rule kind | edge | detected | ollama:qwen2.5-coder:latest | template | oracle |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | unused | forbidden import | `kopf._core -> kopf._kits` | yes | escalate (3 tries, 78s) | escalate (1 tries, 7s, tests FAIL) | escalate (3 tries, 9s, tests FAIL) |
+| 2 | unused | independence break | `kopf._cogs.aiokits.aiovalues -> kopf._cogs.aiokits.aioenums` | yes | escalate (3 tries, 68s, tests FAIL) | escalate (1 tries, 4s, tests FAIL) | escalate (3 tries, 9s, tests FAIL) |
+| 3 | helper | layer skip | `kopf._core -> kopf.on` | yes | escalate (3 tries, 110s) | escalate (1 tries, 1s) | escalate (3 tries, 9s, tests FAIL) |
+| 4 | helper | forbidden import | `kopf._cogs -> kopf._kits` | yes | escalate (3 tries, 73s) | escalate (1 tries, 1s) | escalate (3 tries, 10s, tests FAIL) |
+| 5 | constant | layer skip | `kopf._core.actions -> kopf._core.intents` | yes | escalate (3 tries, 112s) | escalate (1 tries, 2s) | n/a |
+| 6 | constant | layer skip | `kopf._cogs.structs -> kopf._cogs.clients` | yes | escalate (3 tries, 97s) | escalate (1 tries, 1s) | n/a |
+| 7 | control | clean control | `` | yes | silent | silent | silent |
+| 8 | control | clean control | `` | yes | silent | silent | silent |
+
+**ollama:qwen2.5-coder:latest: 0/6 drafts pass** (6 escalated).
+
+**template: 0/6 drafts pass** (6 escalated).
+
+**oracle: 0/4 drafts pass** (4 escalated).
+
+-> data\kopf\rms\fi-paper\results-llm.md
+kopf: 605s, tests=on, LLM calls so far 196
+
+=== langextract ===
+  installing langextract into ~\.sarms-fi-venvs\langextract ...
+
+#1 unused forbidden import langextract.core -> langextract.providers  (145ed5e13237)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL langextract.core -> langextract.providers  [R-langextract-Core-must-not-import-providers-1]  direct
+      attempt 1: PASS — violation gone, 0 violations left (was 1); tests pass in 13.3s
+    verdict: draft_passes after 1 attempt(s), 32.1s -> data\langextract\rms\drafts\145ed5e13237-3
+    target: ADDITIONAL langextract.core -> langextract.providers  [R-langextract-Core-must-not-import-providers-1]  direct
+      attempt 1: PASS — violation gone, 0 violations left (was 1); tests pass in 1.8s
+    verdict: draft_passes after 1 attempt(s), 2.3s -> data\langextract\rms\drafts\145ed5e13237-4
+    target: ADDITIONAL langextract.core -> langextract.providers  [R-langextract-Core-must-not-import-providers-1]  direct
+      attempt 1: PASS — violation gone, 0 violations left (was 1); tests pass in 1.7s
+    verdict: draft_passes after 1 attempt(s), 2.2s -> data\langextract\rms\drafts\145ed5e13237-5
+
+#2 unused forbidden import langextract.core -> langextract.resolver  (ea3099180b0a)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL langextract.core -> langextract.resolver  [R-langextract-Core-must-not-import-high-level-modules-4]  direct
+      attempt 1: PASS — violation gone, 0 violations left (was 1); tests pass in 2.9s
+    verdict: draft_passes after 1 attempt(s), 26.0s -> data\langextract\rms\drafts\ea3099180b0a-3
+    target: ADDITIONAL langextract.core -> langextract.resolver  [R-langextract-Core-must-not-import-high-level-modules-4]  direct
+      attempt 1: PASS — violation gone, 0 violations left (was 1); tests pass in 2.7s
+    verdict: draft_passes after 1 attempt(s), 3.4s -> data\langextract\rms\drafts\ea3099180b0a-4
+    target: ADDITIONAL langextract.core -> langextract.resolver  [R-langextract-Core-must-not-import-high-level-modules-4]  direct
+      attempt 1: PASS — violation gone, 0 violations left (was 1); tests pass in 2.8s
+    verdict: draft_passes after 1 attempt(s), 3.5s -> data\langextract\rms\drafts\ea3099180b0a-5
+
+#3 helper forbidden import langextract.providers -> langextract.inference  (097ad749b2e5)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL langextract.providers -> langextract.inference  [R-langextract-Providers-must-not-import-inference-1]  direct
+      attempt 1: rejected — the tests failed:
+F                                                                        [100%]
+================================== FAILURES ==================
+      attempt 2: rejected — the tests failed:
+F                                                                        [100%]
+================================== FAILURES ==================
+      attempt 3: rejected — the tests failed:
+F                                                                        [100%]
+================================== FAILURES ==================
+    verdict: escalate after 3 attempt(s), 92.2s -> data\langextract\rms\drafts\097ad749b2e5-3
+    target: ADDITIONAL langextract.providers -> langextract.inference  [R-langextract-Providers-must-not-import-inference-1]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\langextract\rms\drafts\097ad749b2e5-4
+    target: ADDITIONAL langextract.providers -> langextract.inference  [R-langextract-Providers-must-not-import-inference-1]  direct
+      attempt 1: PASS — violation gone, 0 violations left (was 1); tests pass in 2.2s
+    verdict: draft_passes after 1 attempt(s), 2.8s -> data\langextract\rms\drafts\097ad749b2e5-5
+
+#4 helper forbidden import langextract.core -> langextract.prompting  (81d3b4bf2ba3)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL langextract.core -> langextract.prompting  [R-langextract-Core-must-not-import-high-level-modules-3]  direct
+      attempt 1: langextract/core/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 2: rejected — the violation langextract.core -> langextract.prompting is still reported after your change
+      attempt 3: unresolved import — langextract/core/debug_utils.py line 188: module langextract.utils does not exist in this repository
+    verdict: escalate after 3 attempt(s), 67.2s -> data\langextract\rms\drafts\81d3b4bf2ba3-3
+    target: ADDITIONAL langextract.core -> langextract.prompting  [R-langextract-Core-must-not-import-high-level-modules-3]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\langextract\rms\drafts\81d3b4bf2ba3-4
+    target: ADDITIONAL langextract.core -> langextract.prompting  [R-langextract-Core-must-not-import-high-level-modules-3]  direct
+      attempt 1: PASS — violation gone, 0 violations left (was 1); tests pass in 3.0s
+    verdict: draft_passes after 1 attempt(s), 3.6s -> data\langextract\rms\drafts\81d3b4bf2ba3-5
+
+#5 constant forbidden import langextract.core -> langextract.chunking  (81a43ff248f0)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL langextract.core -> langextract.chunking  [R-langextract-Core-must-not-import-high-level-modules-2]  direct
+      attempt 1: langextract/core/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 2: rejected — the violation langextract.core -> langextract.chunking is still reported after your change
+      attempt 3: langextract/core/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+    verdict: escalate after 3 attempt(s), 68.5s -> data\langextract\rms\drafts\81a43ff248f0-2
+    target: ADDITIONAL langextract.core -> langextract.chunking  [R-langextract-Core-must-not-import-high-level-modules-2]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\langextract\rms\drafts\81a43ff248f0-3
+  oracle: no generic ideal fix for kind constant
+
+#7 control clean control   (ceae58351fb5)
+  detection: OK  (+0 new violation(s), label None, direct None)
+
+#8 control clean control   (406105895a22)
+  detection: OK  (+0 new violation(s), label None, direct None)
+
+# Fault injection results — sarms/fi-paper — run llm
+
+Subject `langextract` at `b3499195e5ee`; rules: `data\langextract\rms\rules-active`; 7 plants; models: ollama:qwen2.5-coder:latest, template, oracle. Tests: `set "PYTHONPATH=%CD%\src;%CD%" && "~\.sarms-fi-venvs\langextract\Scripts\python.exe" -m pytest tests/sarms_fi -q -p no:cacheprovider --noconftest -c "~\.sarms-fi-venvs\empty-pytest.ini" --rootdir .`
+
+**Detection: 7/7** plants detected with the expected label (controls: nothing new).
+
+| # | kind | rule kind | edge | detected | ollama:qwen2.5-coder:latest | template | oracle |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | unused | forbidden import | `langextract.core -> langextract.providers` | yes | draft_passes (1 tries, 33s, tests pass) | draft_passes (1 tries, 3s, tests pass) | draft_passes (1 tries, 3s, tests pass) |
+| 2 | unused | forbidden import | `langextract.core -> langextract.resolver` | yes | draft_passes (1 tries, 27s, tests pass) | draft_passes (1 tries, 4s, tests pass) | draft_passes (1 tries, 4s, tests pass) |
+| 3 | helper | forbidden import | `langextract.providers -> langextract.inference` | yes | escalate (3 tries, 93s, tests FAIL) | escalate (1 tries, 1s) | draft_passes (1 tries, 3s, tests pass) |
+| 4 | helper | forbidden import | `langextract.core -> langextract.prompting` | yes | escalate (3 tries, 68s) | escalate (1 tries, 1s) | draft_passes (1 tries, 4s, tests pass) |
+| 5 | constant | forbidden import | `langextract.core -> langextract.chunking` | yes | escalate (3 tries, 69s) | escalate (1 tries, 1s) | n/a |
+| 7 | control | clean control | `` | yes | silent | silent | silent |
+| 8 | control | clean control | `` | yes | silent | silent | silent |
+
+**ollama:qwen2.5-coder:latest: 2/5 drafts pass** (3 escalated).
+
+**template: 2/5 drafts pass** (3 escalated).
+
+**oracle: 4/4 drafts pass** (0 escalated).
+
+-> data\langextract\rms\fi-paper\results-llm.md
+langextract: 322s, tests=on, LLM calls so far 211
+
+=== mlrun ===
+  installing mlrun into ~\.sarms-fi-venvs\mlrun ...
+  install failed: ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           File "C:\Projects\sarms\data\raw\mlrun\packages.py", line 37, in _get_package_dict
+             sub_package_dict = sub_package_dict[sub_package]
+                                ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+         KeyError: '\\alerts'
+
+
+#1 unused forbidden import mlrun.datastore -> mlrun.frameworks.pytorch  (3b21593948f8)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL mlrun.datastore -> mlrun.frameworks.pytorch  [R-mlrun-certified-9]  direct
+      attempt 1: PASS — violation gone, 24 violations left (was 25)
+    verdict: draft_passes after 1 attempt(s), 20.1s -> data\mlrun\rms\drafts\3b21593948f8-3
+    target: ADDITIONAL mlrun.datastore -> mlrun.frameworks.pytorch  [R-mlrun-certified-9]  direct
+      attempt 1: PASS — violation gone, 24 violations left (was 25)
+    verdict: draft_passes after 1 attempt(s), 1.5s -> data\mlrun\rms\drafts\3b21593948f8-4
+    target: ADDITIONAL mlrun.datastore -> mlrun.frameworks.pytorch  [R-mlrun-certified-9]  direct
+      attempt 1: PASS — violation gone, 24 violations left (was 25)
+    verdict: draft_passes after 1 attempt(s), 1.3s -> data\mlrun\rms\drafts\3b21593948f8-5
+
+#2 unused forbidden import mlrun.frameworks.onnx -> mlrun.frameworks.tf_keras  (8b534c9eeff2)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL mlrun.frameworks.onnx -> mlrun.frameworks.tf_keras  [R-mlrun-certified-14]  direct
+      attempt 1: PASS — violation gone, 24 violations left (was 25)
+    verdict: draft_passes after 1 attempt(s), 20.0s -> data\mlrun\rms\drafts\8b534c9eeff2-3
+    target: ADDITIONAL mlrun.frameworks.onnx -> mlrun.frameworks.tf_keras  [R-mlrun-certified-14]  direct
+      attempt 1: PASS — violation gone, 24 violations left (was 25)
+    verdict: draft_passes after 1 attempt(s), 1.6s -> data\mlrun\rms\drafts\8b534c9eeff2-4
+    target: ADDITIONAL mlrun.frameworks.onnx -> mlrun.frameworks.tf_keras  [R-mlrun-certified-14]  direct
+      attempt 1: PASS — violation gone, 24 violations left (was 25)
+    verdict: draft_passes after 1 attempt(s), 1.8s -> data\mlrun\rms\drafts\8b534c9eeff2-5
+
+#3 helper forbidden import mlrun.datastore -> mlrun.frameworks.tf_keras  (71d8a0110cde)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL mlrun.datastore -> mlrun.frameworks.tf_keras  [R-mlrun-certified-10]  direct
+      attempt 1: mlrun/datastore/utils.py: FIND text not found (copy the lines exactly; first line was 'from mlrun.frameworks.tf_keras.model_handler import sarms_fi_3_helper  # planted: sarms_fi_3')
+      attempt 2: mlrun/datastore/utils.py: FIND text not found (copy the lines exactly; first line was 'from mlrun.frameworks.tf_keras.model_handler import sarms_fi_3_helper  # planted: sarms_fi_3')
+      attempt 3: mlrun/datastore/utils.py: FIND text not found (copy the lines exactly; first line was 'from mlrun.frameworks.tf_keras.model_handler import sarms_fi_3_helper  # planted: sarms_fi_3')
+    verdict: escalate after 3 attempt(s), 78.1s -> data\mlrun\rms\drafts\71d8a0110cde-3
+    target: ADDITIONAL mlrun.datastore -> mlrun.frameworks.tf_keras  [R-mlrun-certified-10]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\mlrun\rms\drafts\71d8a0110cde-4
+    target: ADDITIONAL mlrun.datastore -> mlrun.frameworks.tf_keras  [R-mlrun-certified-10]  direct
+      attempt 1: PASS — violation gone, 24 violations left (was 25)
+    verdict: draft_passes after 1 attempt(s), 1.4s -> data\mlrun\rms\drafts\71d8a0110cde-5
+
+#4 helper layer skip mlrun -> server.py.services  (2cea56a4d758)
+  detection: OK  (+3 new violation(s), label INVERTED, direct True)
+    target: INVERTED mlrun -> server.py.services  [R-mlrun-MLRun-server-may-import-mlrun-but-not-the-way-ar-5]  direct
+      attempt 1: unresolved import — mlrun/utils/orca_projects.py line 292: module mlrun.utils.orca_helpers does not exist in this repository
+      attempt 2: unresolved import — mlrun/utils/orca_projects.py line 292: module mlrun.utils.orca_helpers does not exist in this repository
+      attempt 3: unresolved import — mlrun/utils/orca_projects.py line 292: module mlrun.utils.orca_helpers does not exist in this repository
+    verdict: escalate after 3 attempt(s), 99.0s -> data\mlrun\rms\drafts\2cea56a4d758-3
+    target: INVERTED mlrun -> server.py.services  [R-mlrun-MLRun-server-may-import-mlrun-but-not-the-way-ar-5]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\mlrun\rms\drafts\2cea56a4d758-4
+    target: INVERTED mlrun -> server.py.services  [R-mlrun-MLRun-server-may-import-mlrun-but-not-the-way-ar-5]  direct
+      attempt 1: PASS — violation gone, 24 violations left (was 27)
+    verdict: draft_passes after 1 attempt(s), 1.6s -> data\mlrun\rms\drafts\2cea56a4d758-5
+
+#5 constant forbidden import mlrun.frameworks._common -> mlrun.frameworks.tf_keras  (62732fa12c28)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL mlrun.frameworks._common -> mlrun.frameworks.tf_keras  [R-mlrun-certified-11]  direct
+      attempt 1: unresolved import — mlrun/frameworks/_common/model_handler.py line 1297: module mlrun.frameworks.tf_keras_utils does not exist in this repos
+      attempt 2: mlrun/frameworks/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 3: mlrun/frameworks/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+    verdict: escalate after 3 attempt(s), 113.8s -> data\mlrun\rms\drafts\62732fa12c28-2
+    target: ADDITIONAL mlrun.frameworks._common -> mlrun.frameworks.tf_keras  [R-mlrun-certified-11]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\mlrun\rms\drafts\62732fa12c28-3
+  oracle: no generic ideal fix for kind constant
+
+#6 constant forbidden import mlrun.serving -> mlrun.frameworks.tf_keras  (ce4233a27c72)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL mlrun.serving -> mlrun.frameworks.tf_keras  [R-mlrun-certified-15]  direct
+      attempt 1: mlrun/serving/utils.py: FIND text not found (copy the lines exactly; first line was 'from mlrun.frameworks.tf_keras.utils import is_keras_3  # planted: sarms_fi_6')
+      attempt 2: mlrun/serving/utils.py: FIND text not found (copy the lines exactly; first line was 'from mlrun.frameworks.tf_keras.utils import is_keras_3  # planted: sarms_fi_6')
+      attempt 3: mlrun/serving/utils.py: FIND text not found (copy the lines exactly; first line was 'from mlrun.frameworks.tf_keras.utils import is_keras_3  # planted: sarms_fi_6')
+    verdict: escalate after 3 attempt(s), 129.9s -> data\mlrun\rms\drafts\ce4233a27c72-2
+    target: ADDITIONAL mlrun.serving -> mlrun.frameworks.tf_keras  [R-mlrun-certified-15]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\mlrun\rms\drafts\ce4233a27c72-3
+  oracle: no generic ideal fix for kind constant
+
+#7 control clean control   (c5187a523e7a)
+  detection: OK  (+0 new violation(s), label None, direct None)
+
+#8 control clean control   (d32783ce2cf2)
+  detection: OK  (+0 new violation(s), label None, direct None)
+
+# Fault injection results — sarms/fi-paper — run llm
+
+Subject `mlrun` at `aa2c740fc931`; rules: `data\mlrun\rms\rules-active`; 8 plants; models: ollama:qwen2.5-coder:latest, template, oracle. No tests run (G1 only).
+
+**Detection: 8/8** plants detected with the expected label (controls: nothing new).
+
+| # | kind | rule kind | edge | detected | ollama:qwen2.5-coder:latest | template | oracle |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | unused | forbidden import | `mlrun.datastore -> mlrun.frameworks.pytorch` | yes | draft_passes (1 tries, 22s) | draft_passes (1 tries, 3s) | draft_passes (1 tries, 3s) |
+| 2 | unused | forbidden import | `mlrun.frameworks.onnx -> mlrun.frameworks.tf_keras` | yes | draft_passes (1 tries, 22s) | draft_passes (1 tries, 3s) | draft_passes (1 tries, 4s) |
+| 3 | helper | forbidden import | `mlrun.datastore -> mlrun.frameworks.tf_keras` | yes | escalate (3 tries, 80s) | escalate (1 tries, 2s) | draft_passes (1 tries, 3s) |
+| 4 | helper | layer skip | `mlrun -> server.py.services` | yes | escalate (3 tries, 101s) | escalate (1 tries, 2s) | draft_passes (1 tries, 3s) |
+| 5 | constant | forbidden import | `mlrun.frameworks._common -> mlrun.frameworks.tf_keras` | yes | escalate (3 tries, 116s) | escalate (1 tries, 3s) | n/a |
+| 6 | constant | forbidden import | `mlrun.serving -> mlrun.frameworks.tf_keras` | yes | escalate (3 tries, 131s) | escalate (1 tries, 2s) | n/a |
+| 7 | control | clean control | `` | yes | silent | silent | silent |
+| 8 | control | clean control | `` | yes | silent | silent | silent |
+
+**ollama:qwen2.5-coder:latest: 2/6 drafts pass** (4 escalated).
+
+**template: 2/6 drafts pass** (4 escalated).
+
+**oracle: 4/4 drafts pass** (0 escalated).
+
+-> data\mlrun\rms\fi-paper\results-llm.md
+mlrun: 527s, tests=unavailable, LLM calls so far 229
+
+=== MSS ===
+  installing MSS into ~\.sarms-fi-venvs\MSS ...
+
+#1 unused forbidden import mslib.msidp -> mslib.msui  (7e8629764021)
+  detection: OK  (+5 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL mslib.msidp -> mslib.msui  [R-MSS-Only-the-GUI-package-may-import-mslib-msui-5]  direct
+      attempt 1: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_1
+      attempt 2: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_1
+      attempt 3: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_1
+    verdict: escalate after 3 attempt(s), 124.0s -> data\MSS\rms\drafts\7e8629764021-3
+    target: ADDITIONAL mslib.msidp -> mslib.msui  [R-MSS-Only-the-GUI-package-may-import-mslib-msui-5]  direct
+      attempt 1: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_1
+    verdict: escalate after 1 attempt(s), 4.5s -> data\MSS\rms\drafts\7e8629764021-4
+    target: ADDITIONAL mslib.msidp -> mslib.msui  [R-MSS-Only-the-GUI-package-may-import-mslib-msui-5]  direct
+      attempt 1: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_1
+      attempt 2: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_1
+      attempt 3: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_1
+    verdict: escalate after 3 attempt(s), 8.5s -> data\MSS\rms\drafts\7e8629764021-5
+
+#2 unused forbidden import mslib.mscolab.api -> mslib.mscolab.seed  (1276ba48abf7)
+  detection: OK  (+30 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL mslib.mscolab.api -> mslib.mscolab.seed  [R-MSS-mslib-mscolab-api-the-mss-mscolab-api-package-ne-14]  direct
+      attempt 1: PASS — violation gone, 2 violations left (was 32); tests pass in 3.3s
+    verdict: draft_passes after 1 attempt(s), 47.9s -> data\MSS\rms\drafts\1276ba48abf7-3
+    target: ADDITIONAL mslib.mscolab.api -> mslib.mscolab.seed  [R-MSS-mslib-mscolab-api-the-mss-mscolab-api-package-ne-14]  direct
+      attempt 1: PASS — violation gone, 2 violations left (was 32); tests pass in 2.5s
+    verdict: draft_passes after 1 attempt(s), 4.7s -> data\MSS\rms\drafts\1276ba48abf7-4
+    target: ADDITIONAL mslib.mscolab.api -> mslib.mscolab.seed  [R-MSS-mslib-mscolab-api-the-mss-mscolab-api-package-ne-14]  direct
+      attempt 1: PASS — violation gone, 2 violations left (was 32); tests pass in 2.1s
+    verdict: draft_passes after 1 attempt(s), 5.7s -> data\MSS\rms\drafts\1276ba48abf7-5
+
+#3 helper forbidden import mslib.mscolab -> mslib.msui  (551914b905ca)
+  detection: OK  (+2 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL mslib.mscolab -> mslib.msui  [R-MSS-Only-the-GUI-package-may-import-mslib-msui-1]  direct
+      attempt 1: mslib/mscolab/utils.py: FIND text not found (copy the lines exactly; first line was 'from mslib.msui.qt5.ui_mscolab_connect_dialog import sarms_fi_3_helper  # planted: sarms_fi_3')
+      attempt 2: mslib/mscolab/utils.py: FIND text not found (copy the lines exactly; first line was 'from mslib.msui.qt5.ui_mscolab_connect_dialog import sarms_fi_3_helper  # planted: sarms_fi_3')
+      attempt 3: mslib/mscolab/utils.py: FIND text not found (copy the lines exactly; first line was 'from mslib.msui.qt5.ui_mscolab_connect_dialog import sarms_fi_3_helper  # planted: sarms_fi_3')
+    verdict: escalate after 3 attempt(s), 170.0s -> data\MSS\rms\drafts\551914b905ca-3
+    target: ADDITIONAL mslib.mscolab -> mslib.msui  [R-MSS-Only-the-GUI-package-may-import-mslib-msui-1]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\MSS\rms\drafts\551914b905ca-4
+    target: ADDITIONAL mslib.mscolab -> mslib.msui  [R-MSS-Only-the-GUI-package-may-import-mslib-msui-1]  direct
+      attempt 1: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_3
+      attempt 2: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_3
+      attempt 3: rejected — the tests failed:
+
+=================================== ERRORS ====================================
+_____________ ERROR collecting tests/sarms_fi/test_sarms_fi_3
+    verdict: escalate after 3 attempt(s), 14.3s -> data\MSS\rms\drafts\551914b905ca-5
+
+#4 helper forbidden import mslib.mscolab.api -> mslib.mscolab.conf  (9b10ce94e4d5)
+  detection: OK  (+3 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL mslib.mscolab.api -> mslib.mscolab.conf  [R-MSS-mslib-mscolab-api-the-mss-mscolab-api-package-ne-6]  direct
+      attempt 1: no FIND/REPLACE block found in the reply
+      attempt 2: unresolved import — mslib/mscolab/api/events.py line 79: mslib.mscolab.utils does not define sarms_fi_4_helper
+      attempt 3: mslib/mscolab/utils.py: FIND text not found (copy the lines exactly; first line was 'from mslib.mscolab.conf import sarms_fi_4_helper  # planted: sarms_fi_4')
+    verdict: escalate after 3 attempt(s), 210.5s -> data\MSS\rms\drafts\9b10ce94e4d5-3
+    target: ADDITIONAL mslib.mscolab.api -> mslib.mscolab.conf  [R-MSS-mslib-mscolab-api-the-mss-mscolab-api-package-ne-6]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\MSS\rms\drafts\9b10ce94e4d5-4
+    target: ADDITIONAL mslib.mscolab.api -> mslib.mscolab.conf  [R-MSS-mslib-mscolab-api-the-mss-mscolab-api-package-ne-6]  direct
+      attempt 1: PASS — violation gone, 2 violations left (was 5); tests pass in 2.0s
+    verdict: draft_passes after 1 attempt(s), 3.9s -> data\MSS\rms\drafts\9b10ce94e4d5-5
+
+#5 constant forbidden import mslib.mswms -> mslib.msidp  (53969d8ae7b8)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL mslib.mswms -> mslib.msidp  [R-MSS-No-other-mslib-package-imports-mslib-msidp-mss-m-3]  direct
+      attempt 1: unresolved import — mslib/mswms/mpl_lsec_styles.py line 134: module mslib.utils.constants does not exist in this repository
+      attempt 2: no FIND/REPLACE block found in the reply
+      attempt 3: unresolved import — mslib/mswms/mpl_lsec_styles.py line 134: mslib.utils does not define NON_AUTHN_URLS
+    verdict: escalate after 3 attempt(s), 144.1s -> data\MSS\rms\drafts\53969d8ae7b8-2
+    target: ADDITIONAL mslib.mswms -> mslib.msidp  [R-MSS-No-other-mslib-package-imports-mslib-msidp-mss-m-3]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\MSS\rms\drafts\53969d8ae7b8-3
+  oracle: no generic ideal fix for kind constant
+
+#6 constant forbidden import mslib.mscolab.api -> mslib.plugins  (92f93da7815a)
+  detection: OK  (+8 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL mslib.mscolab.api -> mslib.plugins  [R-MSS-mslib-mscolab-api-the-mss-mscolab-api-package-ne-22]  direct
+      attempt 1: no FIND/REPLACE block found in the reply
+      attempt 2: mslib/mscolab/api/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 3: mslib/mscolab/api/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+    verdict: escalate after 3 attempt(s), 110.2s -> data\MSS\rms\drafts\92f93da7815a-2
+    target: ADDITIONAL mslib.mscolab.api -> mslib.plugins  [R-MSS-mslib-mscolab-api-the-mss-mscolab-api-package-ne-22]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\MSS\rms\drafts\92f93da7815a-3
+  oracle: no generic ideal fix for kind constant
+
+#7 control clean control   (9371aeb7d7c0)
+  detection: OK  (+0 new violation(s), label None, direct None)
+
+#8 control clean control   (5a9549c98065)
+  detection: OK  (+0 new violation(s), label None, direct None)
+
+# Fault injection results — sarms/fi-paper — run llm
+
+Subject `MSS` at `8a909770e109`; rules: `data\MSS\rms\rules-active`; 8 plants; models: ollama:qwen2.5-coder:latest, template, oracle. Tests: `set "PYTHONPATH=%CD%\src;%CD%" && "~\.sarms-fi-venvs\MSS\Scripts\python.exe" -m pytest tests/sarms_fi -q -p no:cacheprovider --noconftest -c "~\.sarms-fi-venvs\empty-pytest.ini" --rootdir .`
+
+**Detection: 8/8** plants detected with the expected label (controls: nothing new).
+
+| # | kind | rule kind | edge | detected | ollama:qwen2.5-coder:latest | template | oracle |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | unused | forbidden import | `mslib.msidp -> mslib.msui` | yes | escalate (3 tries, 125s, tests FAIL) | escalate (1 tries, 7s, tests FAIL) | escalate (3 tries, 10s, tests FAIL) |
+| 2 | unused | forbidden import | `mslib.mscolab.api -> mslib.mscolab.seed` | yes | draft_passes (1 tries, 49s, tests pass) | draft_passes (1 tries, 7s, tests pass) | draft_passes (1 tries, 9s, tests pass) |
+| 3 | helper | forbidden import | `mslib.mscolab -> mslib.msui` | yes | escalate (3 tries, 172s) | escalate (1 tries, 3s) | escalate (3 tries, 17s, tests FAIL) |
+| 4 | helper | forbidden import | `mslib.mscolab.api -> mslib.mscolab.conf` | yes | escalate (3 tries, 213s) | escalate (1 tries, 4s) | draft_passes (1 tries, 6s, tests pass) |
+| 5 | constant | forbidden import | `mslib.mswms -> mslib.msidp` | yes | escalate (3 tries, 146s) | escalate (1 tries, 2s) | n/a |
+| 6 | constant | forbidden import | `mslib.mscolab.api -> mslib.plugins` | yes | escalate (3 tries, 112s) | escalate (1 tries, 4s) | n/a |
+| 7 | control | clean control | `` | yes | silent | silent | silent |
+| 8 | control | clean control | `` | yes | silent | silent | silent |
+
+**ollama:qwen2.5-coder:latest: 1/6 drafts pass** (5 escalated).
+
+**template: 1/6 drafts pass** (5 escalated).
+
+**oracle: 2/4 drafts pass** (2 escalated).
+
+-> data\MSS\rms\fi-paper\results-llm.md
+MSS: 924s, tests=on, LLM calls so far 253
+
+=== nilearn ===
+  installing nilearn into ~\.sarms-fi-venvs\nilearn ...
+
+#1 unused forbidden import nilearn.connectome -> nilearn.decoding  (0f74118446d4)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL nilearn.connectome -> nilearn.decoding  [R-nilearn-main-architecture-276]  direct
+      attempt 1: nilearn/connectome/tests/test_group_sparse_cov.py: refused, tests and rule files may not be edited (G0/G5)
+      attempt 2: nilearn/connectome/tests/test_group_sparse_cov.py: refused, tests and rule files may not be edited (G0/G5)
+      attempt 3: nilearn/connectome/tests/test_group_sparse_cov.py: refused, tests and rule files may not be edited (G0/G5)
+    verdict: escalate after 3 attempt(s), 126.8s -> data\nilearn\rms\drafts\0f74118446d4-3
+    target: ADDITIONAL nilearn.connectome -> nilearn.decoding  [R-nilearn-main-architecture-276]  direct
+      attempt 1: nilearn/connectome/tests/test_group_sparse_cov.py: refused, tests and rule files may not be edited (G0/G5)
+    verdict: escalate after 1 attempt(s), 0.0s -> data\nilearn\rms\drafts\0f74118446d4-4
+    target: ADDITIONAL nilearn.connectome -> nilearn.decoding  [R-nilearn-main-architecture-276]  direct
+      attempt 1: nilearn/connectome/tests/test_group_sparse_cov.py: refused, tests and rule files may not be edited (G0/G5)
+      attempt 2: nilearn/connectome/tests/test_group_sparse_cov.py: refused, tests and rule files may not be edited (G0/G5)
+      attempt 3: nilearn/connectome/tests/test_group_sparse_cov.py: refused, tests and rule files may not be edited (G0/G5)
+    verdict: escalate after 3 attempt(s), 0.4s -> data\nilearn\rms\drafts\0f74118446d4-5
+
+#2 unused layer skip nilearn._utils.versions -> nilearn.datasets  (eb28b322fb66)
+  detection: OK  (+1 new violation(s), label INVERTED, direct True)
+    target: INVERTED nilearn._utils.versions -> nilearn.datasets  [R-nilearn-main-architecture-247]  direct
+      attempt 1: unresolved import — nilearn/_utils/versions.py line 15: module nilearn._version does not exist in this repository
+      attempt 2: unresolved import — nilearn/_utils/versions.py line 15: module nilearn._version does not exist in this repository
+      attempt 3: unresolved import — nilearn/_utils/versions.py line 15: module nilearn._version does not exist in this repository
+    verdict: escalate after 3 attempt(s), 115.2s -> data\nilearn\rms\drafts\eb28b322fb66-3
+    target: INVERTED nilearn._utils.versions -> nilearn.datasets  [R-nilearn-main-architecture-247]  direct
+      attempt 1: unresolved import — nilearn/_utils/versions.py line 15: module nilearn._version does not exist in this repository
+    verdict: escalate after 1 attempt(s), 0.2s -> data\nilearn\rms\drafts\eb28b322fb66-4
+    target: INVERTED nilearn._utils.versions -> nilearn.datasets  [R-nilearn-main-architecture-247]  direct
+      attempt 1: unresolved import — nilearn/_utils/versions.py line 15: module nilearn._version does not exist in this repository
+      attempt 2: unresolved import — nilearn/_utils/versions.py line 15: module nilearn._version does not exist in this repository
+      attempt 3: unresolved import — nilearn/_utils/versions.py line 15: module nilearn._version does not exist in this repository
+    verdict: escalate after 3 attempt(s), 1.0s -> data\nilearn\rms\drafts\eb28b322fb66-5
+
+#3 helper forbidden import nilearn.glm -> nilearn.decomposition  (5eef83ef7844)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL nilearn.glm -> nilearn.decomposition  [R-nilearn-main-architecture-271]  direct
+      attempt 1: nilearn/utils/decomposition.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 2: nilearn/utils/decomposition.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 3: nilearn/utils/decomposition.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+    verdict: escalate after 3 attempt(s), 158.6s -> data\nilearn\rms\drafts\5eef83ef7844-3
+    target: ADDITIONAL nilearn.glm -> nilearn.decomposition  [R-nilearn-main-architecture-271]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\nilearn\rms\drafts\5eef83ef7844-4
+    target: ADDITIONAL nilearn.glm -> nilearn.decomposition  [R-nilearn-main-architecture-271]  direct
+      attempt 1: unresolved import — nilearn/glm/first_level/hemodynamic_models.py line 18: nilearn.nilearn_typing does not define HrfModel
+      attempt 2: unresolved import — nilearn/glm/first_level/hemodynamic_models.py line 18: nilearn.nilearn_typing does not define HrfModel
+      attempt 3: unresolved import — nilearn/glm/first_level/hemodynamic_models.py line 18: nilearn.nilearn_typing does not define HrfModel
+    verdict: escalate after 3 attempt(s), 2.1s -> data\nilearn\rms\drafts\5eef83ef7844-5
+
+#4 helper layer skip nilearn.plotting -> nilearn.decoding  (ea251d18a74f)
+  detection: OK  (+1 new violation(s), label INVERTED, direct True)
+    target: INVERTED nilearn.plotting -> nilearn.decoding  [R-nilearn-main-architecture-67]  direct
+      attempt 1: nilearn/plotting/image/tests/test_plot_anat.py: refused, tests and rule files may not be edited (G0/G5)
+      attempt 2: nilearn/plotting/image/tests/test_plot_anat.py: refused, tests and rule files may not be edited (G0/G5)
+      attempt 3: nilearn/plotting/image/tests/test_plot_anat.py: refused, tests and rule files may not be edited (G0/G5)
+    verdict: escalate after 3 attempt(s), 169.5s -> data\nilearn\rms\drafts\ea251d18a74f-3
+    target: INVERTED nilearn.plotting -> nilearn.decoding  [R-nilearn-main-architecture-67]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\nilearn\rms\drafts\ea251d18a74f-4
+    target: INVERTED nilearn.plotting -> nilearn.decoding  [R-nilearn-main-architecture-67]  direct
+      attempt 1: nilearn/plotting/image/tests/test_plot_anat.py: refused, tests and rule files may not be edited (G0/G5)
+      attempt 2: nilearn/plotting/image/tests/test_plot_anat.py: refused, tests and rule files may not be edited (G0/G5)
+      attempt 3: nilearn/plotting/image/tests/test_plot_anat.py: refused, tests and rule files may not be edited (G0/G5)
+    verdict: escalate after 3 attempt(s), 0.3s -> data\nilearn\rms\drafts\ea251d18a74f-5
+
+#5 constant forbidden import nilearn.connectome -> nilearn.mass_univariate  (5d46015a7d52)
+  detection: OK  (+2 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL nilearn.connectome -> nilearn.mass_univariate  [R-nilearn-nilearn-connectome-only-imports-from-nilearn-sig-1]  direct
+      attempt 1: rejected — the violation nilearn.connectome -> nilearn.mass_univariate is still reported after your change
+      attempt 2: rejected — the violation nilearn.connectome -> nilearn.mass_univariate is still reported after your change
+      attempt 3: rejected — the violation nilearn.connectome -> nilearn.mass_univariate is still reported after your change
+    verdict: escalate after 3 attempt(s), 190.0s -> data\nilearn\rms\drafts\5d46015a7d52-2
+    target: ADDITIONAL nilearn.connectome -> nilearn.mass_univariate  [R-nilearn-nilearn-connectome-only-imports-from-nilearn-sig-1]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\nilearn\rms\drafts\5d46015a7d52-3
+  oracle: no generic ideal fix for kind constant
+
+#6 constant layer skip nilearn.interfaces -> nilearn.connectome  (33af2ff807da)
+  detection: OK  (+1 new violation(s), label INVERTED, direct True)
+    target: INVERTED nilearn.interfaces -> nilearn.connectome  [R-nilearn-main-architecture-91]  direct
+      attempt 1: nilearn/interfaces/tests/test_fsl.py: refused, tests and rule files may not be edited (G0/G5)
+      attempt 2: nilearn/interfaces/tests/test_fsl.py: refused, tests and rule files may not be edited (G0/G5)
+      attempt 3: nilearn/interfaces/tests/test_fsl.py: refused, tests and rule files may not be edited (G0/G5)
+    verdict: escalate after 3 attempt(s), 162.5s -> data\nilearn\rms\drafts\33af2ff807da-2
+    target: INVERTED nilearn.interfaces -> nilearn.connectome  [R-nilearn-main-architecture-91]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\nilearn\rms\drafts\33af2ff807da-3
+  oracle: no generic ideal fix for kind constant
+
+#7 control clean control   (26d7f2c8c5d5)
+  detection: OK  (+0 new violation(s), label None, direct None)
+
+#8 control clean control   (d065d68d59e5)
+  detection: OK  (+0 new violation(s), label None, direct None)
+
+# Fault injection results — sarms/fi-paper — run llm
+
+Subject `nilearn` at `c6506ea56f5d`; rules: `data\nilearn\rms\rules-active`; 8 plants; models: ollama:qwen2.5-coder:latest, template, oracle. Tests: `set "PYTHONPATH=%CD%\src;%CD%" && "~\.sarms-fi-venvs\nilearn\Scripts\python.exe" -m pytest tests/sarms_fi -q -p no:cacheprovider --noconftest -c "~\.sarms-fi-venvs\empty-pytest.ini" --rootdir .`
+
+**Detection: 8/8** plants detected with the expected label (controls: nothing new).
+
+| # | kind | rule kind | edge | detected | ollama:qwen2.5-coder:latest | template | oracle |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | unused | forbidden import | `nilearn.connectome -> nilearn.decoding` | yes | escalate (3 tries, 129s) | escalate (1 tries, 3s) | escalate (3 tries, 3s) |
+| 2 | unused | layer skip | `nilearn._utils.versions -> nilearn.datasets` | yes | escalate (3 tries, 118s) | escalate (1 tries, 4s) | escalate (3 tries, 4s) |
+| 3 | helper | forbidden import | `nilearn.glm -> nilearn.decomposition` | yes | escalate (3 tries, 161s) | escalate (1 tries, 3s) | escalate (3 tries, 5s) |
+| 4 | helper | layer skip | `nilearn.plotting -> nilearn.decoding` | yes | escalate (3 tries, 172s) | escalate (1 tries, 2s) | escalate (3 tries, 2s) |
+| 5 | constant | forbidden import | `nilearn.connectome -> nilearn.mass_univariate` | yes | escalate (3 tries, 191s) | escalate (1 tries, 2s) | n/a |
+| 6 | constant | layer skip | `nilearn.interfaces -> nilearn.connectome` | yes | escalate (3 tries, 164s) | escalate (1 tries, 2s) | n/a |
+| 7 | control | clean control | `` | yes | silent | silent | silent |
+| 8 | control | clean control | `` | yes | silent | silent | silent |
+
+**ollama:qwen2.5-coder:latest: 0/6 drafts pass** (6 escalated).
+
+**template: 0/6 drafts pass** (6 escalated).
+
+**oracle: 0/4 drafts pass** (4 escalated).
+
+-> data\nilearn\rms\fi-paper\results-llm.md
+nilearn: 991s, tests=on, LLM calls so far 283
+
+=== ramses_rf ===
+  installing ramses_rf into ~\.sarms-fi-venvs\ramses_rf ...
+  install failed:  Python version (3.12.15) does not satisfy Python>=3.13 and ramses-rf==0.61.4 depends on Python>=3.13, we can conclude that ramses-rf==0.61.4 cannot be used.
+         And because only ramses-rf==0.61.4 is available and you require ramses-rf, we can conclude that your requirements are unsatisfiable.
+
+
+#1 unused layer skip ramses_rf.protocol -> ramses_rf.state  (35676c8ee4a8)
+  detection: OK  (+1 new violation(s), label INVERTED, direct True)
+    target: INVERTED ramses_rf.protocol -> ramses_rf.state  [R-ramses-rf-ramses-rf-CQRS-Architecture-Layers-67]  direct
+      attempt 1: unresolved import — src/ramses_rf/protocol/opentherm.py line 10: ramses_rf.typing does not define SchemaT
+      attempt 2: unresolved import — src/ramses_rf/protocol/opentherm.py line 10: ramses_rf.typing does not define SchemaT
+      attempt 3: unresolved import — src/ramses_rf/protocol/opentherm.py line 10: ramses_rf.typing does not define SchemaT
+    verdict: escalate after 3 attempt(s), 74.4s -> data\ramses_rf\rms\drafts\35676c8ee4a8-3
+    target: INVERTED ramses_rf.protocol -> ramses_rf.state  [R-ramses-rf-ramses-rf-CQRS-Architecture-Layers-67]  direct
+      attempt 1: unresolved import — src/ramses_rf/protocol/opentherm.py line 10: ramses_rf.typing does not define SchemaT
+    verdict: escalate after 1 attempt(s), 0.1s -> data\ramses_rf\rms\drafts\35676c8ee4a8-4
+    target: INVERTED ramses_rf.protocol -> ramses_rf.state  [R-ramses-rf-ramses-rf-CQRS-Architecture-Layers-67]  direct
+      attempt 1: unresolved import — src/ramses_rf/protocol/opentherm.py line 10: ramses_rf.typing does not define SchemaT
+      attempt 2: unresolved import — src/ramses_rf/protocol/opentherm.py line 10: ramses_rf.typing does not define SchemaT
+      attempt 3: unresolved import — src/ramses_rf/protocol/opentherm.py line 10: ramses_rf.typing does not define SchemaT
+    verdict: escalate after 3 attempt(s), 0.7s -> data\ramses_rf\rms\drafts\35676c8ee4a8-5
+
+#2 unused layer skip ramses_rf.protocol -> ramses_rf.schemas  (b4af2276c7fa)
+  detection: OK  (+1 new violation(s), label INVERTED, direct True)
+    target: INVERTED ramses_rf.protocol -> ramses_rf.schemas  [R-ramses-rf-ramses-rf-CQRS-Architecture-Layers-75]  direct
+      attempt 1: PASS — violation gone, 15 violations left (was 16)
+    verdict: draft_passes after 1 attempt(s), 24.7s -> data\ramses_rf\rms\drafts\b4af2276c7fa-3
+    target: INVERTED ramses_rf.protocol -> ramses_rf.schemas  [R-ramses-rf-ramses-rf-CQRS-Architecture-Layers-75]  direct
+      attempt 1: PASS — violation gone, 15 violations left (was 16)
+    verdict: draft_passes after 1 attempt(s), 0.8s -> data\ramses_rf\rms\drafts\b4af2276c7fa-4
+    target: INVERTED ramses_rf.protocol -> ramses_rf.schemas  [R-ramses-rf-ramses-rf-CQRS-Architecture-Layers-75]  direct
+      attempt 1: PASS — violation gone, 15 violations left (was 16)
+    verdict: draft_passes after 1 attempt(s), 0.8s -> data\ramses_rf\rms\drafts\b4af2276c7fa-5
+
+#3 helper layer skip ramses_tx.transport -> ramses_tx.protocol  (11150f778c40)
+  detection: OK  (+1 new violation(s), label INVERTED, direct True)
+    target: INVERTED ramses_tx.transport -> ramses_tx.protocol  [R-ramses-rf-ramses-tx-Internal-Stack-Separation-7]  direct
+      attempt 1: PASS — violation gone, 15 violations left (was 16)
+    verdict: draft_passes after 1 attempt(s), 38.6s -> data\ramses_rf\rms\drafts\11150f778c40-3
+    target: INVERTED ramses_tx.transport -> ramses_tx.protocol  [R-ramses-rf-ramses-tx-Internal-Stack-Separation-7]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\ramses_rf\rms\drafts\11150f778c40-4
+    target: INVERTED ramses_tx.transport -> ramses_tx.protocol  [R-ramses-rf-ramses-tx-Internal-Stack-Separation-7]  direct
+      attempt 1: ramses_rf/sarms_fi_3_shared.py: refused, outside the source roots ['src/ramses_cli', 'src/ramses_rf', 'src/ramses_tx']
+      attempt 2: ramses_rf/sarms_fi_3_shared.py: refused, outside the source roots ['src/ramses_cli', 'src/ramses_rf', 'src/ramses_tx']
+      attempt 3: ramses_rf/sarms_fi_3_shared.py: refused, outside the source roots ['src/ramses_cli', 'src/ramses_rf', 'src/ramses_tx']
+    verdict: escalate after 3 attempt(s), 0.3s -> data\ramses_rf\rms\drafts\11150f778c40-5
+
+#4 helper layer skip ramses_rf.models -> ramses_rf.pipeline  (49489923219b)
+  detection: OK  (+1 new violation(s), label INVERTED, direct True)
+    target: INVERTED ramses_rf.models -> ramses_rf.pipeline  [R-ramses-rf-ramses-rf-CQRS-Architecture-Layers-33]  direct
+      attempt 1: no FIND/REPLACE block found in the reply
+      attempt 2: no FIND/REPLACE block found in the reply
+      attempt 3: no FIND/REPLACE block found in the reply
+    verdict: escalate after 3 attempt(s), 59.6s -> data\ramses_rf\rms\drafts\49489923219b-3
+    target: INVERTED ramses_rf.models -> ramses_rf.pipeline  [R-ramses-rf-ramses-rf-CQRS-Architecture-Layers-33]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\ramses_rf\rms\drafts\49489923219b-4
+    target: INVERTED ramses_rf.models -> ramses_rf.pipeline  [R-ramses-rf-ramses-rf-CQRS-Architecture-Layers-33]  direct
+      attempt 1: ramses_rf/sarms_fi_4_shared.py: refused, outside the source roots ['src/ramses_cli', 'src/ramses_rf', 'src/ramses_tx']
+      attempt 2: ramses_rf/sarms_fi_4_shared.py: refused, outside the source roots ['src/ramses_cli', 'src/ramses_rf', 'src/ramses_tx']
+      attempt 3: ramses_rf/sarms_fi_4_shared.py: refused, outside the source roots ['src/ramses_cli', 'src/ramses_rf', 'src/ramses_tx']
+    verdict: escalate after 3 attempt(s), 0.3s -> data\ramses_rf\rms\drafts\49489923219b-5
+
+#5 constant layer skip ramses_rf.routing -> ramses_rf.systems  (5acaaec186e3)
+  detection: OK  (+1 new violation(s), label INVERTED, direct True)
+    target: INVERTED ramses_rf.routing -> ramses_rf.systems  [R-ramses-rf-ramses-rf-CQRS-Architecture-Layers-43]  direct
+      attempt 1: unresolved import — src/ramses_rf/routing.py line 288: module ramses_rf.utils does not exist in this repository
+      attempt 2: no FIND/REPLACE block found in the reply
+      attempt 3: unresolved import — src/ramses_rf/routing.py line 288: module ramses_rf.utils does not exist in this repository
+    verdict: escalate after 3 attempt(s), 79.2s -> data\ramses_rf\rms\drafts\5acaaec186e3-2
+    target: INVERTED ramses_rf.routing -> ramses_rf.systems  [R-ramses-rf-ramses-rf-CQRS-Architecture-Layers-43]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\ramses_rf\rms\drafts\5acaaec186e3-3
+  oracle: no generic ideal fix for kind constant
+
+#6 constant layer skip ramses_rf.messages -> ramses_rf.schemas  (b0edd3e0b7cc)
+  detection: OK  (+1 new violation(s), label INVERTED, direct True)
+    target: INVERTED ramses_rf.messages -> ramses_rf.schemas  [R-ramses-rf-ramses-rf-CQRS-Architecture-Layers-71]  direct
+      attempt 1: no FIND/REPLACE block found in the reply
+      attempt 2: src/ramses_rf/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 3: rejected — the violation ramses_rf.messages -> ramses_rf.schemas is still reported after your change
+    verdict: escalate after 3 attempt(s), 86.3s -> data\ramses_rf\rms\drafts\b0edd3e0b7cc-2
+    target: INVERTED ramses_rf.messages -> ramses_rf.schemas  [R-ramses-rf-ramses-rf-CQRS-Architecture-Layers-71]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\ramses_rf\rms\drafts\b0edd3e0b7cc-3
+  oracle: no generic ideal fix for kind constant
+
+#7 control clean control   (361fd334e7c8)
+  detection: OK  (+0 new violation(s), label None, direct None)
+
+#8 control clean control   (e911fcf0cd8c)
+  detection: OK  (+0 new violation(s), label None, direct None)
+
+# Fault injection results — sarms/fi-paper — run llm
+
+Subject `ramses_rf` at `a886932ebcaf`; rules: `data\ramses_rf\rms\rules-active`; 8 plants; models: ollama:qwen2.5-coder:latest, template, oracle. No tests run (G1 only).
+
+**Detection: 8/8** plants detected with the expected label (controls: nothing new).
+
+| # | kind | rule kind | edge | detected | ollama:qwen2.5-coder:latest | template | oracle |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | unused | layer skip | `ramses_rf.protocol -> ramses_rf.state` | yes | escalate (3 tries, 75s) | escalate (1 tries, 1s) | escalate (3 tries, 2s) |
+| 2 | unused | layer skip | `ramses_rf.protocol -> ramses_rf.schemas` | yes | draft_passes (1 tries, 26s) | draft_passes (1 tries, 2s) | draft_passes (1 tries, 2s) |
+| 3 | helper | layer skip | `ramses_tx.transport -> ramses_tx.protocol` | yes | draft_passes (1 tries, 40s) | escalate (1 tries, 1s) | escalate (3 tries, 1s) |
+| 4 | helper | layer skip | `ramses_rf.models -> ramses_rf.pipeline` | yes | escalate (3 tries, 61s) | escalate (1 tries, 1s) | escalate (3 tries, 1s) |
+| 5 | constant | layer skip | `ramses_rf.routing -> ramses_rf.systems` | yes | escalate (3 tries, 80s) | escalate (1 tries, 1s) | n/a |
+| 6 | constant | layer skip | `ramses_rf.messages -> ramses_rf.schemas` | yes | escalate (3 tries, 87s) | escalate (1 tries, 1s) | n/a |
+| 7 | control | clean control | `` | yes | silent | silent | silent |
+| 8 | control | clean control | `` | yes | silent | silent | silent |
+
+**ollama:qwen2.5-coder:latest: 2/6 drafts pass** (4 escalated).
+
+**template: 1/6 drafts pass** (5 escalated).
+
+**oracle: 1/4 drafts pass** (3 escalated).
+
+-> data\ramses_rf\rms\fi-paper\results-llm.md
+ramses_rf: 394s, tests=unavailable, LLM calls so far 307
+
+=== SolarWindPy ===
+  installing SolarWindPy into ~\.sarms-fi-venvs\SolarWindPy ...
+
+#1 unused forbidden import solarwindpy.instabilities -> solarwindpy.solar_activity  (04dbeafb7c1d)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL solarwindpy.instabilities -> solarwindpy.solar_activity  [R-SolarWindPy-Subpackage-layers-top-to-bottom-examples-fitfunc-39]  direct
+      attempt 1: PASS — violation gone, 0 violations left (was 1); tests pass in 38.3s
+    verdict: draft_passes after 1 attempt(s), 55.4s -> data\SolarWindPy\rms\drafts\04dbeafb7c1d-3
+    target: ADDITIONAL solarwindpy.instabilities -> solarwindpy.solar_activity  [R-SolarWindPy-Subpackage-layers-top-to-bottom-examples-fitfunc-39]  direct
+      attempt 1: PASS — violation gone, 0 violations left (was 1); tests pass in 7.4s
+    verdict: draft_passes after 1 attempt(s), 8.1s -> data\SolarWindPy\rms\drafts\04dbeafb7c1d-4
+    target: ADDITIONAL solarwindpy.instabilities -> solarwindpy.solar_activity  [R-SolarWindPy-Subpackage-layers-top-to-bottom-examples-fitfunc-39]  direct
+      attempt 1: PASS — violation gone, 0 violations left (was 1); tests pass in 6.9s
+    verdict: draft_passes after 1 attempt(s), 7.6s -> data\SolarWindPy\rms\drafts\04dbeafb7c1d-5
+
+#2 unused layer skip solarwindpy.core -> solarwindpy.solar_activity  (1d709b4b7e2f)
+  detection: OK  (+2 new violation(s), label INVERTED, direct True)
+    target: INVERTED solarwindpy.core -> solarwindpy.solar_activity  [R-SolarWindPy-Subpackage-layers-top-to-bottom-examples-fitfunc-15]  direct
+      attempt 1: rejected — the violation solarwindpy.core -> solarwindpy.solar_activity is still reported after your change
+      attempt 2: rejected — the violation solarwindpy.core -> solarwindpy.solar_activity is still reported after your change
+      attempt 3: rejected — the violation solarwindpy.core -> solarwindpy.solar_activity is still reported after your change
+    verdict: escalate after 3 attempt(s), 81.4s -> data\SolarWindPy\rms\drafts\1d709b4b7e2f-3
+    target: INVERTED solarwindpy.core -> solarwindpy.solar_activity  [R-SolarWindPy-Subpackage-layers-top-to-bottom-examples-fitfunc-15]  direct
+      attempt 1: PASS — violation gone, 0 violations left (was 2); tests pass in 7.7s
+    verdict: draft_passes after 1 attempt(s), 8.4s -> data\SolarWindPy\rms\drafts\1d709b4b7e2f-4
+    target: INVERTED solarwindpy.core -> solarwindpy.solar_activity  [R-SolarWindPy-Subpackage-layers-top-to-bottom-examples-fitfunc-15]  direct
+      attempt 1: PASS — violation gone, 0 violations left (was 2); tests pass in 6.6s
+    verdict: draft_passes after 1 attempt(s), 7.3s -> data\SolarWindPy\rms\drafts\1d709b4b7e2f-5
+
+#3 helper forbidden import solarwindpy.solar_activity -> solarwindpy.fitfunctions  (46d99fffe06f)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL solarwindpy.solar_activity -> solarwindpy.fitfunctions  [R-SolarWindPy-Subpackage-layers-top-to-bottom-examples-fitfunc-41]  direct
+      attempt 1: no FIND/REPLACE block found in the reply
+      attempt 2: src/solarwindpy/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 3: src/solarwindpy/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+    verdict: escalate after 3 attempt(s), 65.1s -> data\SolarWindPy\rms\drafts\46d99fffe06f-3
+    target: ADDITIONAL solarwindpy.solar_activity -> solarwindpy.fitfunctions  [R-SolarWindPy-Subpackage-layers-top-to-bottom-examples-fitfunc-41]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\SolarWindPy\rms\drafts\46d99fffe06f-4
+    target: ADDITIONAL solarwindpy.solar_activity -> solarwindpy.fitfunctions  [R-SolarWindPy-Subpackage-layers-top-to-bottom-examples-fitfunc-41]  direct
+      attempt 1: solarwindpy/sarms_fi_3_shared.py: refused, outside the source roots ['src/solarwindpy']
+      attempt 2: solarwindpy/sarms_fi_3_shared.py: refused, outside the source roots ['src/solarwindpy']
+      attempt 3: solarwindpy/sarms_fi_3_shared.py: refused, outside the source roots ['src/solarwindpy']
+    verdict: escalate after 3 attempt(s), 0.3s -> data\SolarWindPy\rms\drafts\46d99fffe06f-5
+
+#4 helper layer skip solarwindpy.core -> solarwindpy.plotting  (2f72c9788f56)
+  detection: OK  (+2 new violation(s), label INVERTED, direct True)
+    target: INVERTED solarwindpy.core -> solarwindpy.plotting  [R-SolarWindPy-Subpackage-layers-top-to-bottom-examples-fitfunc-25]  direct
+      attempt 1: no FIND/REPLACE block found in the reply
+      attempt 2: src/solarwindpy/core/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 3: src/solarwindpy/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+    verdict: escalate after 3 attempt(s), 64.8s -> data\SolarWindPy\rms\drafts\2f72c9788f56-3
+    target: INVERTED solarwindpy.core -> solarwindpy.plotting  [R-SolarWindPy-Subpackage-layers-top-to-bottom-examples-fitfunc-25]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\SolarWindPy\rms\drafts\2f72c9788f56-4
+    target: INVERTED solarwindpy.core -> solarwindpy.plotting  [R-SolarWindPy-Subpackage-layers-top-to-bottom-examples-fitfunc-25]  direct
+      attempt 1: solarwindpy/sarms_fi_4_shared.py: refused, outside the source roots ['src/solarwindpy']
+      attempt 2: solarwindpy/sarms_fi_4_shared.py: refused, outside the source roots ['src/solarwindpy']
+      attempt 3: solarwindpy/sarms_fi_4_shared.py: refused, outside the source roots ['src/solarwindpy']
+    verdict: escalate after 3 attempt(s), 0.4s -> data\SolarWindPy\rms\drafts\2f72c9788f56-5
+
+#5 constant layer skip solarwindpy.core -> solarwindpy.fitfunctions  (38aa1e73d0ac)
+  detection: OK  (+2 new violation(s), label INVERTED, direct True)
+    target: INVERTED solarwindpy.core -> solarwindpy.fitfunctions  [R-SolarWindPy-Subpackage-layers-top-to-bottom-examples-fitfunc-11]  direct
+      attempt 1: unresolved import — src/solarwindpy/core/ions.py line 274: module solarwindpy.utils.constants does not exist in this repository
+      attempt 2: no FIND/REPLACE block found in the reply
+      attempt 3: src/solarwindpy/utils/constants.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+    verdict: escalate after 3 attempt(s), 95.3s -> data\SolarWindPy\rms\drafts\38aa1e73d0ac-2
+    target: INVERTED solarwindpy.core -> solarwindpy.fitfunctions  [R-SolarWindPy-Subpackage-layers-top-to-bottom-examples-fitfunc-11]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\SolarWindPy\rms\drafts\38aa1e73d0ac-3
+  oracle: no generic ideal fix for kind constant
+
+#6 constant forbidden import solarwindpy.solar_activity -> solarwindpy.instabilities  (d8bf2a453288)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL solarwindpy.solar_activity -> solarwindpy.instabilities  [R-SolarWindPy-Subpackage-layers-top-to-bottom-examples-fitfunc-42]  direct
+      attempt 1: src/solarwindpy/instabilities/verscharen2016.py: FIND text not found (copy the lines exactly; first line was 'from solarwindpy.instabilities.verscharen2016 import beta_ani_inst  # planted: sarms_fi_6')
+      attempt 2: src/solarwindpy/instabilities/verscharen2016.py: FIND text not found (copy the lines exactly; first line was 'from solarwindpy.instabilities.verscharen2016 import beta_ani_inst  # planted: sarms_fi_6')
+      attempt 3: src/solarwindpy/instabilities/verscharen2016.py: FIND text not found (copy the lines exactly; first line was 'from solarwindpy.instabilities.verscharen2016 import beta_ani_inst  # planted: sarms_fi_6')
+    verdict: escalate after 3 attempt(s), 95.0s -> data\SolarWindPy\rms\drafts\d8bf2a453288-2
+    target: ADDITIONAL solarwindpy.solar_activity -> solarwindpy.instabilities  [R-SolarWindPy-Subpackage-layers-top-to-bottom-examples-fitfunc-42]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\SolarWindPy\rms\drafts\d8bf2a453288-3
+  oracle: no generic ideal fix for kind constant
+
+#7 control clean control   (89b9c91236d1)
+  detection: OK  (+0 new violation(s), label None, direct None)
+
+#8 control clean control   (023d1f828513)
+  detection: OK  (+0 new violation(s), label None, direct None)
+
+# Fault injection results — sarms/fi-paper — run llm
+
+Subject `SolarWindPy` at `abd9da875d9f`; rules: `data\SolarWindPy\rms\rules-active`; 8 plants; models: ollama:qwen2.5-coder:latest, template, oracle. Tests: `set "PYTHONPATH=%CD%\src;%CD%" && "~\.sarms-fi-venvs\SolarWindPy\Scripts\python.exe" -m pytest tests/sarms_fi -q -p no:cacheprovider --noconftest -c "~\.sarms-fi-venvs\empty-pytest.ini" --rootdir .`
+
+**Detection: 8/8** plants detected with the expected label (controls: nothing new).
+
+| # | kind | rule kind | edge | detected | ollama:qwen2.5-coder:latest | template | oracle |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | unused | forbidden import | `solarwindpy.instabilities -> solarwindpy.solar_activity` | yes | draft_passes (1 tries, 56s, tests pass) | draft_passes (1 tries, 9s, tests pass) | draft_passes (1 tries, 8s, tests pass) |
+| 2 | unused | layer skip | `solarwindpy.core -> solarwindpy.solar_activity` | yes | escalate (3 tries, 82s) | draft_passes (1 tries, 9s, tests pass) | draft_passes (1 tries, 8s, tests pass) |
+| 3 | helper | forbidden import | `solarwindpy.solar_activity -> solarwindpy.fitfunctions` | yes | escalate (3 tries, 66s) | escalate (1 tries, 1s) | escalate (3 tries, 1s) |
+| 4 | helper | layer skip | `solarwindpy.core -> solarwindpy.plotting` | yes | escalate (3 tries, 66s) | escalate (1 tries, 1s) | escalate (3 tries, 1s) |
+| 5 | constant | layer skip | `solarwindpy.core -> solarwindpy.fitfunctions` | yes | escalate (3 tries, 96s) | escalate (1 tries, 1s) | n/a |
+| 6 | constant | forbidden import | `solarwindpy.solar_activity -> solarwindpy.instabilities` | yes | escalate (3 tries, 96s) | escalate (1 tries, 1s) | n/a |
+| 7 | control | clean control | `` | yes | silent | silent | silent |
+| 8 | control | clean control | `` | yes | silent | silent | silent |
+
+**ollama:qwen2.5-coder:latest: 1/6 drafts pass** (5 escalated).
+
+**template: 2/6 drafts pass** (4 escalated).
+
+**oracle: 2/4 drafts pass** (2 escalated).
+
+-> data\SolarWindPy\rms\fi-paper\results-llm.md
+SolarWindPy: 514s, tests=on, LLM calls so far 331
+
+=== sqlfluff ===
+  installing sqlfluff into ~\.sarms-fi-venvs\sqlfluff ...
+
+#1 unused forbidden import sqlfluff.core -> sqlfluff.utils  (dc36c18f2e52)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL sqlfluff.core -> sqlfluff.utils  [R-sqlfluff-Forbid-dependencies-outside-core-5]  direct
+      attempt 1: PASS — violation gone, 5 violations left (was 6); tests pass in 6.7s
+    verdict: draft_passes after 1 attempt(s), 26.2s -> data\sqlfluff\rms\drafts\dc36c18f2e52-3
+    target: ADDITIONAL sqlfluff.core -> sqlfluff.utils  [R-sqlfluff-Forbid-dependencies-outside-core-5]  direct
+      attempt 1: PASS — violation gone, 5 violations left (was 6); tests pass in 1.3s
+    verdict: draft_passes after 1 attempt(s), 2.2s -> data\sqlfluff\rms\drafts\dc36c18f2e52-4
+    target: ADDITIONAL sqlfluff.core -> sqlfluff.utils  [R-sqlfluff-Forbid-dependencies-outside-core-5]  direct
+      attempt 1: PASS — violation gone, 5 violations left (was 6); tests pass in 1.3s
+    verdict: draft_passes after 1 attempt(s), 2.2s -> data\sqlfluff\rms\drafts\dc36c18f2e52-5
+
+#2 unused independence break sqlfluff.core.helpers.slice -> sqlfluff.core.helpers.string  (580203213e0b)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL sqlfluff.core.helpers.slice -> sqlfluff.core.helpers.string  [R-sqlfluff-Helper-methods-must-be-internally-independent-3]  direct
+      attempt 1: PASS — violation gone, 5 violations left (was 6); tests pass in 1.3s
+    verdict: draft_passes after 1 attempt(s), 20.1s -> data\sqlfluff\rms\drafts\580203213e0b-3
+    target: ADDITIONAL sqlfluff.core.helpers.slice -> sqlfluff.core.helpers.string  [R-sqlfluff-Helper-methods-must-be-internally-independent-3]  direct
+      attempt 1: PASS — violation gone, 5 violations left (was 6); tests pass in 1.2s
+    verdict: draft_passes after 1 attempt(s), 2.0s -> data\sqlfluff\rms\drafts\580203213e0b-4
+    target: ADDITIONAL sqlfluff.core.helpers.slice -> sqlfluff.core.helpers.string  [R-sqlfluff-Helper-methods-must-be-internally-independent-3]  direct
+      attempt 1: PASS — violation gone, 5 violations left (was 6); tests pass in 1.3s
+    verdict: draft_passes after 1 attempt(s), 2.0s -> data\sqlfluff\rms\drafts\580203213e0b-5
+
+#3 helper layer skip sqlfluff.core.types -> sqlfluff.core.errors  (1d29734a71d2)
+  detection: OK  (+1 new violation(s), label INVERTED, direct True)
+    target: INVERTED sqlfluff.core.types -> sqlfluff.core.errors  [R-sqlfluff-Dependency-layers-within-core-25]  direct
+      attempt 1: unresolved import — src/sqlfluff/core/types.py line 42: module sqlfluff.core.utils does not exist in this repository
+      attempt 2: src/sqlfluff/core/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 3: rejected — the violation sqlfluff.core.types -> sqlfluff.core.errors is still reported after your change
+    verdict: escalate after 3 attempt(s), 69.8s -> data\sqlfluff\rms\drafts\1d29734a71d2-3
+    target: INVERTED sqlfluff.core.types -> sqlfluff.core.errors  [R-sqlfluff-Dependency-layers-within-core-25]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\sqlfluff\rms\drafts\1d29734a71d2-4
+    target: INVERTED sqlfluff.core.types -> sqlfluff.core.errors  [R-sqlfluff-Dependency-layers-within-core-25]  direct
+      attempt 1: sqlfluff/sarms_fi_3_shared.py: refused, outside the source roots ['src/sqlfluff']
+      attempt 2: sqlfluff/sarms_fi_3_shared.py: refused, outside the source roots ['src/sqlfluff']
+      attempt 3: sqlfluff/sarms_fi_3_shared.py: refused, outside the source roots ['src/sqlfluff']
+    verdict: escalate after 3 attempt(s), 0.4s -> data\sqlfluff\rms\drafts\1d29734a71d2-5
+
+#4 helper forbidden import sqlfluff.core.helpers -> sqlfluff.core.templaters  (95657cd0da87)
+  detection: OK  (+8 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL sqlfluff.core.helpers -> sqlfluff.core.templaters  [R-sqlfluff-certified-2]  direct
+      attempt 1: no FIND/REPLACE block found in the reply
+      attempt 2: src/sqlfluff/core/helpers/__init__.py: FIND text not found (copy the lines exactly; first line was 'from sqlfluff.core.templaters.jinja import sarms_fi_4_helper  # planted: sarms_fi_4')
+      attempt 3: src/sqlfluff/core/helpers/__init__.py: FIND text not found (copy the lines exactly; first line was 'from sqlfluff.core.templaters.jinja import sarms_fi_4_helper  # planted: sarms_fi_4')
+    verdict: escalate after 3 attempt(s), 76.9s -> data\sqlfluff\rms\drafts\95657cd0da87-3
+    target: ADDITIONAL sqlfluff.core.helpers -> sqlfluff.core.templaters  [R-sqlfluff-certified-2]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\sqlfluff\rms\drafts\95657cd0da87-4
+    target: ADDITIONAL sqlfluff.core.helpers -> sqlfluff.core.templaters  [R-sqlfluff-certified-2]  direct
+      attempt 1: sqlfluff/sarms_fi_4_shared.py: refused, outside the source roots ['src/sqlfluff']
+      attempt 2: sqlfluff/sarms_fi_4_shared.py: refused, outside the source roots ['src/sqlfluff']
+      attempt 3: sqlfluff/sarms_fi_4_shared.py: refused, outside the source roots ['src/sqlfluff']
+    verdict: escalate after 3 attempt(s), 0.4s -> data\sqlfluff\rms\drafts\95657cd0da87-5
+
+#5 constant independence break sqlfluff.core.helpers.string -> sqlfluff.core.helpers.slice  (fe86aa4e622b)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL sqlfluff.core.helpers.string -> sqlfluff.core.helpers.slice  [R-sqlfluff-Helper-methods-must-be-internally-independent-1]  direct
+      attempt 1: no FIND/REPLACE block found in the reply
+      attempt 2: no FIND/REPLACE block found in the reply
+      attempt 3: no FIND/REPLACE block found in the reply
+    verdict: escalate after 3 attempt(s), 68.4s -> data\sqlfluff\rms\drafts\fe86aa4e622b-2
+    target: ADDITIONAL sqlfluff.core.helpers.string -> sqlfluff.core.helpers.slice  [R-sqlfluff-Helper-methods-must-be-internally-independent-1]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\sqlfluff\rms\drafts\fe86aa4e622b-3
+  oracle: no generic ideal fix for kind constant
+
+#6 constant layer skip sqlfluff.core.types -> sqlfluff.core.parser  (60f5492e5c8c)
+  detection: OK  (+1 new violation(s), label INVERTED, direct True)
+    target: INVERTED sqlfluff.core.types -> sqlfluff.core.parser  [R-sqlfluff-Dependency-layers-within-core-21]  direct
+      attempt 1: unresolved import — src/sqlfluff/core/types.py line 42: module sqlfluff.core.shared does not exist in this repository
+      attempt 2: src/sqlfluff/core/shared.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 3: rejected — the violation sqlfluff.core.types -> sqlfluff.core.parser is still reported after your change
+    verdict: escalate after 3 attempt(s), 84.6s -> data\sqlfluff\rms\drafts\60f5492e5c8c-2
+    target: INVERTED sqlfluff.core.types -> sqlfluff.core.parser  [R-sqlfluff-Dependency-layers-within-core-21]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\sqlfluff\rms\drafts\60f5492e5c8c-3
+  oracle: no generic ideal fix for kind constant
+
+#7 control clean control   (b902b1f423dc)
+  detection: OK  (+0 new violation(s), label None, direct None)
+
+#8 control clean control   (3c984e873a74)
+  detection: OK  (+0 new violation(s), label None, direct None)
+
+# Fault injection results — sarms/fi-paper — run llm
+
+Subject `sqlfluff` at `63fd396b5c0a`; rules: `data\sqlfluff\rms\rules-active`; 8 plants; models: ollama:qwen2.5-coder:latest, template, oracle. Tests: `set "PYTHONPATH=%CD%\src;%CD%" && "~\.sarms-fi-venvs\sqlfluff\Scripts\python.exe" -m pytest tests/sarms_fi -q -p no:cacheprovider --noconftest -c "~\.sarms-fi-venvs\empty-pytest.ini" --rootdir .`
+
+**Detection: 8/8** plants detected with the expected label (controls: nothing new).
+
+| # | kind | rule kind | edge | detected | ollama:qwen2.5-coder:latest | template | oracle |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | unused | forbidden import | `sqlfluff.core -> sqlfluff.utils` | yes | draft_passes (1 tries, 27s, tests pass) | draft_passes (1 tries, 3s, tests pass) | draft_passes (1 tries, 3s, tests pass) |
+| 2 | unused | independence break | `sqlfluff.core.helpers.slice -> sqlfluff.core.helpers.string` | yes | draft_passes (1 tries, 21s, tests pass) | draft_passes (1 tries, 3s, tests pass) | draft_passes (1 tries, 3s, tests pass) |
+| 3 | helper | layer skip | `sqlfluff.core.types -> sqlfluff.core.errors` | yes | escalate (3 tries, 71s) | escalate (1 tries, 1s) | escalate (3 tries, 1s) |
+| 4 | helper | forbidden import | `sqlfluff.core.helpers -> sqlfluff.core.templaters` | yes | escalate (3 tries, 78s) | escalate (1 tries, 1s) | escalate (3 tries, 1s) |
+| 5 | constant | independence break | `sqlfluff.core.helpers.string -> sqlfluff.core.helpers.slice` | yes | escalate (3 tries, 69s) | escalate (1 tries, 1s) | n/a |
+| 6 | constant | layer skip | `sqlfluff.core.types -> sqlfluff.core.parser` | yes | escalate (3 tries, 86s) | escalate (1 tries, 1s) | n/a |
+| 7 | control | clean control | `` | yes | silent | silent | silent |
+| 8 | control | clean control | `` | yes | silent | silent | silent |
+
+**ollama:qwen2.5-coder:latest: 2/6 drafts pass** (4 escalated).
+
+**template: 2/6 drafts pass** (4 escalated).
+
+**oracle: 2/4 drafts pass** (2 escalated).
+
+-> data\sqlfluff\rms\fi-paper\results-llm.md
+sqlfluff: 384s, tests=on, LLM calls so far 353
+
+=== usethis-python ===
+  installing usethis-python into ~\.sarms-fi-venvs\usethis-python ...
+
+#1 unused forbidden import usethis._ui.interface.show -> usethis._ui.interface.hook  (138a4d8f604d)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL usethis._ui.interface.show -> usethis._ui.interface.hook  [R-usethis-python-usethis-ui-interface-255]  direct
+      attempt 1: PASS — violation gone, 0 violations left (was 1); tests pass in 3.0s
+    verdict: draft_passes after 1 attempt(s), 24.8s -> data\usethis-python\rms\drafts\138a4d8f604d-3
+    target: ADDITIONAL usethis._ui.interface.show -> usethis._ui.interface.hook  [R-usethis-python-usethis-ui-interface-255]  direct
+      attempt 1: PASS — violation gone, 0 violations left (was 1); tests pass in 0.8s
+    verdict: draft_passes after 1 attempt(s), 2.7s -> data\usethis-python\rms\drafts\138a4d8f604d-4
+    target: ADDITIONAL usethis._ui.interface.show -> usethis._ui.interface.hook  [R-usethis-python-usethis-ui-interface-255]  direct
+      attempt 1: PASS — violation gone, 0 violations left (was 1); tests pass in 0.9s
+    verdict: draft_passes after 1 attempt(s), 2.9s -> data\usethis-python\rms\drafts\138a4d8f604d-5
+
+#2 unused layer skip usethis._tool.config -> usethis._tool.spec  (9712b45272b6)
+  detection: OK  (+2 new violation(s), label INVERTED, direct True)
+    target: INVERTED usethis._tool.config -> usethis._tool.spec  [R-usethis-python-usethis-tool-45]  direct
+      attempt 1: src/usethis/_tool/shared.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 2: rejected — the violation usethis._tool.config -> usethis._tool.spec is still reported after your change
+      attempt 3: src/usethis/_tool/shared.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+    verdict: escalate after 3 attempt(s), 63.1s -> data\usethis-python\rms\drafts\9712b45272b6-3
+    target: INVERTED usethis._tool.config -> usethis._tool.spec  [R-usethis-python-usethis-tool-45]  direct
+      attempt 1: PASS — violation gone, 0 violations left (was 2); tests pass in 3.0s
+    verdict: draft_passes after 1 attempt(s), 5.1s -> data\usethis-python\rms\drafts\9712b45272b6-4
+    target: INVERTED usethis._tool.config -> usethis._tool.spec  [R-usethis-python-usethis-tool-45]  direct
+      attempt 1: PASS — violation gone, 0 violations left (was 2); tests pass in 1.1s
+    verdict: draft_passes after 1 attempt(s), 3.2s -> data\usethis-python\rms\drafts\9712b45272b6-5
+
+#3 helper forbidden import usethis._ui.interface.show -> usethis._ui.interface.format_  (9276b29b682d)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL usethis._ui.interface.show -> usethis._ui.interface.format_  [R-usethis-python-usethis-ui-interface-254]  direct
+      attempt 1: no FIND/REPLACE block found in the reply
+      attempt 2: no FIND/REPLACE block found in the reply
+      attempt 3: rejected — the violation usethis._ui.interface.show -> usethis._ui.interface.format_ is still reported after your change
+    verdict: escalate after 3 attempt(s), 67.1s -> data\usethis-python\rms\drafts\9276b29b682d-3
+    target: ADDITIONAL usethis._ui.interface.show -> usethis._ui.interface.format_  [R-usethis-python-usethis-ui-interface-254]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\usethis-python\rms\drafts\9276b29b682d-4
+    target: ADDITIONAL usethis._ui.interface.show -> usethis._ui.interface.format_  [R-usethis-python-usethis-ui-interface-254]  direct
+      attempt 1: usethis/sarms_fi_3_shared.py: refused, outside the source roots ['src/usethis']
+      attempt 2: usethis/sarms_fi_3_shared.py: refused, outside the source roots ['src/usethis']
+      attempt 3: usethis/sarms_fi_3_shared.py: refused, outside the source roots ['src/usethis']
+    verdict: escalate after 3 attempt(s), 0.2s -> data\usethis-python\rms\drafts\9276b29b682d-5
+
+#4 helper layer skip usethis._tool.impl.spec.coverage_py -> usethis._tool.impl.spec.ruff  (2c2c92f655a8)
+  detection: OK  (+1 new violation(s), label INVERTED, direct True)
+    target: INVERTED usethis._tool.impl.spec.coverage_py -> usethis._tool.impl.spec.ruff  [R-usethis-python-usethis-tool-impl-spec-117]  direct
+      attempt 1: unresolved import — src/usethis/_tool/impl/spec/coverage_py.py line 270: module usethis._tool.impl.spec.shared does not exist in this reposi
+      attempt 2: src/usethis/_tool/impl/spec/shared.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 3: src/usethis/_tool/impl/spec/shared.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+    verdict: escalate after 3 attempt(s), 77.6s -> data\usethis-python\rms\drafts\2c2c92f655a8-3
+    target: INVERTED usethis._tool.impl.spec.coverage_py -> usethis._tool.impl.spec.ruff  [R-usethis-python-usethis-tool-impl-spec-117]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\usethis-python\rms\drafts\2c2c92f655a8-4
+    target: INVERTED usethis._tool.impl.spec.coverage_py -> usethis._tool.impl.spec.ruff  [R-usethis-python-usethis-tool-impl-spec-117]  direct
+      attempt 1: usethis/sarms_fi_4_shared.py: refused, outside the source roots ['src/usethis']
+      attempt 2: usethis/sarms_fi_4_shared.py: refused, outside the source roots ['src/usethis']
+      attempt 3: usethis/sarms_fi_4_shared.py: refused, outside the source roots ['src/usethis']
+    verdict: escalate after 3 attempt(s), 0.3s -> data\usethis-python\rms\drafts\2c2c92f655a8-5
+
+#5 constant forbidden import usethis._ui.interface.rule -> usethis._ui.interface.spellcheck  (163a93001869)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL usethis._ui.interface.rule -> usethis._ui.interface.spellcheck  [R-usethis-python-usethis-ui-interface-242]  direct
+      attempt 1: unresolved import — src/usethis/_ui/interface/rule.py line 54: module usethis._ui.interface.shared does not exist in this repository
+      attempt 2: unresolved import — src/usethis/_ui/interface/rule.py line 54: module usethis._ui.interface.shared does not exist in this repository
+      attempt 3: unresolved import — src/usethis/_ui/interface/rule.py line 54: module usethis._ui.interface.shared does not exist in this repository
+    verdict: escalate after 3 attempt(s), 77.4s -> data\usethis-python\rms\drafts\163a93001869-2
+    target: ADDITIONAL usethis._ui.interface.rule -> usethis._ui.interface.spellcheck  [R-usethis-python-usethis-ui-interface-242]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\usethis-python\rms\drafts\163a93001869-3
+  oracle: no generic ideal fix for kind constant
+
+#6 constant layer skip usethis._fallback -> usethis._backend  (206fc8586b36)
+  detection: OK  (+1 new violation(s), label INVERTED, direct True)
+    target: INVERTED usethis._fallback -> usethis._backend  [R-usethis-python-usethis-305]  direct
+      attempt 1: no FIND/REPLACE block found in the reply
+      attempt 2: src/usethis/_shared.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 3: rejected — the violation usethis._fallback -> usethis._backend is still reported after your change
+    verdict: escalate after 3 attempt(s), 46.7s -> data\usethis-python\rms\drafts\206fc8586b36-2
+    target: INVERTED usethis._fallback -> usethis._backend  [R-usethis-python-usethis-305]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\usethis-python\rms\drafts\206fc8586b36-3
+  oracle: no generic ideal fix for kind constant
+
+#7 control clean control   (a9cff639a584)
+  detection: OK  (+0 new violation(s), label None, direct None)
+
+#8 control clean control   (ed550abbd0de)
+  detection: OK  (+0 new violation(s), label None, direct None)
+
+# Fault injection results — sarms/fi-paper — run llm
+
+Subject `usethis-python` at `ec8773c41bca`; rules: `data\usethis-python\rms\rules-active`; 8 plants; models: ollama:qwen2.5-coder:latest, template, oracle. Tests: `set "PYTHONPATH=%CD%\src;%CD%" && "~\.sarms-fi-venvs\usethis-python\Scripts\python.exe" -m pytest tests/sarms_fi -q -p no:cacheprovider --noconftest -c "~\.sarms-fi-venvs\empty-pytest.ini" --rootdir .`
+
+**Detection: 8/8** plants detected with the expected label (controls: nothing new).
+
+| # | kind | rule kind | edge | detected | ollama:qwen2.5-coder:latest | template | oracle |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | unused | forbidden import | `usethis._ui.interface.show -> usethis._ui.interface.hook` | yes | draft_passes (1 tries, 28s, tests pass) | draft_passes (1 tries, 6s, tests pass) | draft_passes (1 tries, 6s, tests pass) |
+| 2 | unused | layer skip | `usethis._tool.config -> usethis._tool.spec` | yes | escalate (3 tries, 67s) | draft_passes (1 tries, 8s, tests pass) | draft_passes (1 tries, 6s, tests pass) |
+| 3 | helper | forbidden import | `usethis._ui.interface.show -> usethis._ui.interface.format_` | yes | escalate (3 tries, 71s) | escalate (1 tries, 3s) | escalate (3 tries, 4s) |
+| 4 | helper | layer skip | `usethis._tool.impl.spec.coverage_py -> usethis._tool.impl.spec.ruff` | yes | escalate (3 tries, 81s) | escalate (1 tries, 4s) | escalate (3 tries, 3s) |
+| 5 | constant | forbidden import | `usethis._ui.interface.rule -> usethis._ui.interface.spellcheck` | yes | escalate (3 tries, 80s) | escalate (1 tries, 3s) | n/a |
+| 6 | constant | layer skip | `usethis._fallback -> usethis._backend` | yes | escalate (3 tries, 50s) | escalate (1 tries, 3s) | n/a |
+| 7 | control | clean control | `` | yes | silent | silent | silent |
+| 8 | control | clean control | `` | yes | silent | silent | silent |
+
+**ollama:qwen2.5-coder:latest: 1/6 drafts pass** (5 escalated).
+
+**template: 2/6 drafts pass** (4 escalated).
+
+**oracle: 2/4 drafts pass** (2 escalated).
+
+-> data\usethis-python\rms\fi-paper\results-llm.md
+usethis-python: 454s, tests=on, LLM calls so far 377
+
+=== wemake-python-styleguide ===
+  installing wemake-python-styleguide into ~\.sarms-fi-venvs\wemake-python-styleguide ...
+
+#1 unused forbidden import wemake_python_styleguide.violations -> wemake_python_styleguide.options.config  (cd5bdcc464f9)
+  detection: OK  (+2 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL wemake_python_styleguide.violations -> wemake_python_styleguide.options.config  [R-wemake-python-styleguide-Forbids-to-import-anything-from-our-sub-API-pack-4]  direct
+      attempt 1: PASS — violation gone, 2 violations left (was 4); tests pass in 1.6s
+    verdict: draft_passes after 1 attempt(s), 26.5s -> data\wemake-python-styleguide\rms\drafts\cd5bdcc464f9-3
+    target: ADDITIONAL wemake_python_styleguide.violations -> wemake_python_styleguide.options.config  [R-wemake-python-styleguide-Forbids-to-import-anything-from-our-sub-API-pack-4]  direct
+      attempt 1: PASS — violation gone, 2 violations left (was 4); tests pass in 0.7s
+    verdict: draft_passes after 1 attempt(s), 1.5s -> data\wemake-python-styleguide\rms\drafts\cd5bdcc464f9-4
+    target: ADDITIONAL wemake_python_styleguide.violations -> wemake_python_styleguide.options.config  [R-wemake-python-styleguide-Forbids-to-import-anything-from-our-sub-API-pack-4]  direct
+      attempt 1: PASS — violation gone, 2 violations left (was 4); tests pass in 0.7s
+    verdict: draft_passes after 1 attempt(s), 1.5s -> data\wemake-python-styleguide\rms\drafts\cd5bdcc464f9-5
+
+#2 unused independence break wemake_python_styleguide.checker -> wemake_python_styleguide.formatter  (6d28c90b9737)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL wemake_python_styleguide.checker -> wemake_python_styleguide.formatter  [R-wemake-python-styleguide-Independence-contract-for-flake8-API-all-shall-b-1]  direct
+      attempt 1: PASS — violation gone, 2 violations left (was 3); tests pass in 2.9s
+    verdict: draft_passes after 1 attempt(s), 27.6s -> data\wemake-python-styleguide\rms\drafts\6d28c90b9737-3
+    target: ADDITIONAL wemake_python_styleguide.checker -> wemake_python_styleguide.formatter  [R-wemake-python-styleguide-Independence-contract-for-flake8-API-all-shall-b-1]  direct
+      attempt 1: PASS — violation gone, 2 violations left (was 3); tests pass in 1.0s
+    verdict: draft_passes after 1 attempt(s), 1.8s -> data\wemake-python-styleguide\rms\drafts\6d28c90b9737-4
+    target: ADDITIONAL wemake_python_styleguide.checker -> wemake_python_styleguide.formatter  [R-wemake-python-styleguide-Independence-contract-for-flake8-API-all-shall-b-1]  direct
+      attempt 1: PASS — violation gone, 2 violations left (was 3); tests pass in 1.0s
+    verdict: draft_passes after 1 attempt(s), 1.8s -> data\wemake-python-styleguide\rms\drafts\6d28c90b9737-5
+
+#3 helper layer skip wemake_python_styleguide.compat -> wemake_python_styleguide.transformations  (aef29b32e8c4)
+  detection: OK  (+4 new violation(s), label ADDITIONAL+INVERTED, direct True)
+    target: INVERTED wemake_python_styleguide.compat -> wemake_python_styleguide.transformations  [R-wemake-python-styleguide-Layered-architecture-of-our-linter-47]  direct
+      attempt 1: no FIND/REPLACE block found in the reply
+      attempt 2: wemake_python_styleguide/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 3: rejected — the tests failed:
+F                                                                        [100%]
+================================== FAILURES ==================
+    verdict: escalate after 3 attempt(s), 100.2s -> data\wemake-python-styleguide\rms\drafts\aef29b32e8c4-3
+    target: INVERTED wemake_python_styleguide.compat -> wemake_python_styleguide.transformations  [R-wemake-python-styleguide-Layered-architecture-of-our-linter-47]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\wemake-python-styleguide\rms\drafts\aef29b32e8c4-4
+    target: INVERTED wemake_python_styleguide.compat -> wemake_python_styleguide.transformations  [R-wemake-python-styleguide-Layered-architecture-of-our-linter-47]  direct
+      attempt 1: PASS — violation gone, 2 violations left (was 6); tests pass in 0.7s
+    verdict: draft_passes after 1 attempt(s), 1.7s -> data\wemake-python-styleguide\rms\drafts\aef29b32e8c4-5
+
+#4 helper forbidden import wemake_python_styleguide.logic -> wemake_python_styleguide.presets  (0e71427869d4)
+  detection: OK  (+3 new violation(s), label ADDITIONAL+INVERTED, direct True)
+    target: INVERTED wemake_python_styleguide.logic -> wemake_python_styleguide.presets  [R-wemake-python-styleguide-Layered-architecture-of-our-linter-59]  direct
+      attempt 1: no FIND/REPLACE block found in the reply
+      attempt 2: no FIND/REPLACE block found in the reply
+      attempt 3: no FIND/REPLACE block found in the reply
+    verdict: escalate after 3 attempt(s), 63.8s -> data\wemake-python-styleguide\rms\drafts\0e71427869d4-3
+    target: INVERTED wemake_python_styleguide.logic -> wemake_python_styleguide.presets  [R-wemake-python-styleguide-Layered-architecture-of-our-linter-59]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\wemake-python-styleguide\rms\drafts\0e71427869d4-4
+    target: INVERTED wemake_python_styleguide.logic -> wemake_python_styleguide.presets  [R-wemake-python-styleguide-Layered-architecture-of-our-linter-59]  direct
+      attempt 1: PASS — violation gone, 2 violations left (was 5); tests pass in 0.8s
+    verdict: draft_passes after 1 attempt(s), 1.7s -> data\wemake-python-styleguide\rms\drafts\0e71427869d4-5
+
+#5 constant layer skip wemake_python_styleguide.types -> wemake_python_styleguide.options  (666d1c14e0e1)
+  detection: OK  (+1 new violation(s), label INVERTED, direct True)
+    target: INVERTED wemake_python_styleguide.types -> wemake_python_styleguide.options  [R-wemake-python-styleguide-Layered-architecture-of-our-linter-107]  direct
+      attempt 1: unresolved import — wemake_python_styleguide/types.py line 96: module wemake_python_styleguide.options_validation does not exist in this rep
+      attempt 2: wemake_python_styleguide/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 3: unresolved import — wemake_python_styleguide/types.py line 96: module wemake_python_styleguide.utils does not exist in this repository
+    verdict: escalate after 3 attempt(s), 73.4s -> data\wemake-python-styleguide\rms\drafts\666d1c14e0e1-2
+    target: INVERTED wemake_python_styleguide.types -> wemake_python_styleguide.options  [R-wemake-python-styleguide-Layered-architecture-of-our-linter-107]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\wemake-python-styleguide\rms\drafts\666d1c14e0e1-3
+  oracle: no generic ideal fix for kind constant
+
+#6 constant forbidden import wemake_python_styleguide.visitors -> wemake_python_styleguide.transformations  (606b6e629da7)
+  detection: OK  (+2 new violation(s), label ADDITIONAL+INVERTED, direct True)
+    target: INVERTED wemake_python_styleguide.visitors -> wemake_python_styleguide.transformations  [R-wemake-python-styleguide-Layered-architecture-of-our-linter-41]  direct
+      attempt 1: wemake_python_styleguide/transformations/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 2: wemake_python_styleguide/transformations/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+      attempt 3: wemake_python_styleguide/transformations/utils.py: file does not exist, so there is nothing to FIND in it; edit one of the files you were shown, or create a new file with an EMPTY FIND block
+    verdict: escalate after 3 attempt(s), 78.8s -> data\wemake-python-styleguide\rms\drafts\606b6e629da7-2
+    target: INVERTED wemake_python_styleguide.visitors -> wemake_python_styleguide.transformations  [R-wemake-python-styleguide-Layered-architecture-of-our-linter-41]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\wemake-python-styleguide\rms\drafts\606b6e629da7-3
+  oracle: no generic ideal fix for kind constant
+
+#7 control clean control   (c753aba6ef51)
+  detection: OK  (+0 new violation(s), label None, direct None)
+
+#8 control clean control   (58c41d3445f1)
+  detection: OK  (+0 new violation(s), label None, direct None)
+
+# Fault injection results — sarms/fi-paper — run llm
+
+Subject `wemake-python-styleguide` at `41fdd0081a1c`; rules: `data\wemake-python-styleguide\rms\rules-active`; 8 plants; models: ollama:qwen2.5-coder:latest, template, oracle. Tests: `set "PYTHONPATH=%CD%\src;%CD%" && "~\.sarms-fi-venvs\wemake-python-styleguide\Scripts\python.exe" -m pytest tests/sarms_fi -q -p no:cacheprovider --noconftest -c "~\.sarms-fi-venvs\empty-pytest.ini" --rootdir .`
+
+**Detection: 8/8** plants detected with the expected label (controls: nothing new).
+
+| # | kind | rule kind | edge | detected | ollama:qwen2.5-coder:latest | template | oracle |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | unused | forbidden import | `wemake_python_styleguide.violations -> wemake_python_styleguide.options.config` | yes | draft_passes (1 tries, 28s, tests pass) | draft_passes (1 tries, 2s, tests pass) | draft_passes (1 tries, 2s, tests pass) |
+| 2 | unused | independence break | `wemake_python_styleguide.checker -> wemake_python_styleguide.formatter` | yes | draft_passes (1 tries, 29s, tests pass) | draft_passes (1 tries, 3s, tests pass) | draft_passes (1 tries, 3s, tests pass) |
+| 3 | helper | layer skip | `wemake_python_styleguide.compat -> wemake_python_styleguide.transformations` | yes | escalate (3 tries, 101s, tests FAIL) | escalate (1 tries, 1s) | draft_passes (1 tries, 3s, tests pass) |
+| 4 | helper | forbidden import | `wemake_python_styleguide.logic -> wemake_python_styleguide.presets` | yes | escalate (3 tries, 65s) | escalate (1 tries, 1s) | draft_passes (1 tries, 3s, tests pass) |
+| 5 | constant | layer skip | `wemake_python_styleguide.types -> wemake_python_styleguide.options` | yes | escalate (3 tries, 75s) | escalate (1 tries, 1s) | n/a |
+| 6 | constant | forbidden import | `wemake_python_styleguide.visitors -> wemake_python_styleguide.transformations` | yes | escalate (3 tries, 80s) | escalate (1 tries, 1s) | n/a |
+| 7 | control | clean control | `` | yes | silent | silent | silent |
+| 8 | control | clean control | `` | yes | silent | silent | silent |
+
+**ollama:qwen2.5-coder:latest: 2/6 drafts pass** (4 escalated).
+
+**template: 2/6 drafts pass** (4 escalated).
+
+**oracle: 4/4 drafts pass** (0 escalated).
+
+-> data\wemake-python-styleguide\rms\fi-paper\results-llm.md
+wemake-python-styleguide: 411s, tests=on, LLM calls so far 395
+
+=== werkzeug ===
+  installing werkzeug into ~\.sarms-fi-venvs\werkzeug ...
+
+#1 unused forbidden import werkzeug.wrappers -> werkzeug.routing  (9b444705e13e)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL werkzeug.wrappers -> werkzeug.routing  [R-werkzeug-certified-5]  direct
+      attempt 1: PASS — violation gone, 0 violations left (was 1); tests pass in 3.2s
+    verdict: draft_passes after 1 attempt(s), 23.1s -> data\werkzeug\rms\drafts\9b444705e13e-3
+    target: ADDITIONAL werkzeug.wrappers -> werkzeug.routing  [R-werkzeug-certified-5]  direct
+      attempt 1: PASS — violation gone, 0 violations left (was 1); tests pass in 0.9s
+    verdict: draft_passes after 1 attempt(s), 1.5s -> data\werkzeug\rms\drafts\9b444705e13e-4
+    target: ADDITIONAL werkzeug.wrappers -> werkzeug.routing  [R-werkzeug-certified-5]  direct
+      attempt 1: PASS — violation gone, 0 violations left (was 1); tests pass in 0.8s
+    verdict: draft_passes after 1 attempt(s), 1.4s -> data\werkzeug\rms\drafts\9b444705e13e-5
+
+#2 unused forbidden import werkzeug.sansio -> werkzeug.debug  (382eed2e26af)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL werkzeug.sansio -> werkzeug.debug  [R-werkzeug-certified-2]  direct
+      attempt 1: PASS — violation gone, 0 violations left (was 1); tests pass in 1.1s
+    verdict: draft_passes after 1 attempt(s), 21.6s -> data\werkzeug\rms\drafts\382eed2e26af-3
+    target: ADDITIONAL werkzeug.sansio -> werkzeug.debug  [R-werkzeug-certified-2]  direct
+      attempt 1: PASS — violation gone, 0 violations left (was 1); tests pass in 0.8s
+    verdict: draft_passes after 1 attempt(s), 1.4s -> data\werkzeug\rms\drafts\382eed2e26af-4
+    target: ADDITIONAL werkzeug.sansio -> werkzeug.debug  [R-werkzeug-certified-2]  direct
+      attempt 1: PASS — violation gone, 0 violations left (was 1); tests pass in 0.9s
+    verdict: draft_passes after 1 attempt(s), 1.4s -> data\werkzeug\rms\drafts\382eed2e26af-5
+
+#3 helper forbidden import werkzeug.sansio -> werkzeug.middleware  (b45baa0c7bcf)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL werkzeug.sansio -> werkzeug.middleware  [R-werkzeug-certified-3]  direct
+      attempt 1: src/werkzeug/utils.py: FIND text not found (copy the lines exactly; first line was 'from werkzeug.middleware.http_proxy import sarms_fi_3_helper  # planted: sarms_fi_3')
+      attempt 2: src/werkzeug/utils.py: FIND text not found (copy the lines exactly; first line was 'from werkzeug.middleware.http_proxy import sarms_fi_3_helper  # planted: sarms_fi_3')
+      attempt 3: src/werkzeug/utils.py: FIND text not found (copy the lines exactly; first line was 'from werkzeug.middleware.http_proxy import sarms_fi_3_helper  # planted: sarms_fi_3')
+    verdict: escalate after 3 attempt(s), 83.3s -> data\werkzeug\rms\drafts\b45baa0c7bcf-3
+    target: ADDITIONAL werkzeug.sansio -> werkzeug.middleware  [R-werkzeug-certified-3]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\werkzeug\rms\drafts\b45baa0c7bcf-4
+    target: ADDITIONAL werkzeug.sansio -> werkzeug.middleware  [R-werkzeug-certified-3]  direct
+      attempt 1: werkzeug/sarms_fi_3_shared.py: refused, outside the source roots ['src/werkzeug']
+      attempt 2: werkzeug/sarms_fi_3_shared.py: refused, outside the source roots ['src/werkzeug']
+      attempt 3: werkzeug/sarms_fi_3_shared.py: refused, outside the source roots ['src/werkzeug']
+    verdict: escalate after 3 attempt(s), 0.2s -> data\werkzeug\rms\drafts\b45baa0c7bcf-5
+
+#4 helper forbidden import werkzeug.sansio -> werkzeug.routing  (8894f495fc8e)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL werkzeug.sansio -> werkzeug.routing  [R-werkzeug-certified-4]  direct
+      attempt 1: src/werkzeug/sansio/__init__.py: FIND text not found (copy the lines exactly; first line was 'from .response import sarms_fi_4_helper')
+      attempt 2: src/werkzeug/utils.py: FIND text not found (copy the lines exactly; first line was 'from werkzeug.routing.rules import sarms_fi_4_helper  # planted: sarms_fi_4')
+      attempt 3: src/werkzeug/utils.py: FIND text not found (copy the lines exactly; first line was 'from werkzeug.routing.rules import sarms_fi_4_helper  # planted: sarms_fi_4')
+    verdict: escalate after 3 attempt(s), 53.9s -> data\werkzeug\rms\drafts\8894f495fc8e-3
+    target: ADDITIONAL werkzeug.sansio -> werkzeug.routing  [R-werkzeug-certified-4]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\werkzeug\rms\drafts\8894f495fc8e-4
+    target: ADDITIONAL werkzeug.sansio -> werkzeug.routing  [R-werkzeug-certified-4]  direct
+      attempt 1: werkzeug/sarms_fi_4_shared.py: refused, outside the source roots ['src/werkzeug']
+      attempt 2: werkzeug/sarms_fi_4_shared.py: refused, outside the source roots ['src/werkzeug']
+      attempt 3: werkzeug/sarms_fi_4_shared.py: refused, outside the source roots ['src/werkzeug']
+    verdict: escalate after 3 attempt(s), 0.3s -> data\werkzeug\rms\drafts\8894f495fc8e-5
+
+#5 constant forbidden import werkzeug.datastructures -> werkzeug.routing  (22287df339e5)
+  detection: OK  (+1 new violation(s), label ADDITIONAL, direct True)
+    target: ADDITIONAL werkzeug.datastructures -> werkzeug.routing  [R-werkzeug-certified-1]  direct
+      attempt 1: src/werkzeug/utils.py: FIND text not found (copy the lines exactly; first line was 'from werkzeug.routing.rules import _IF_KWARGS_URL_ENCODE_CODE  # planted: sarms_fi_5')
+      attempt 2: src/werkzeug/utils.py: FIND text not found (copy the lines exactly; first line was 'from werkzeug.routing.rules import _IF_KWARGS_URL_ENCODE_CODE  # planted: sarms_fi_5')
+      attempt 3: src/werkzeug/utils.py: FIND text not found (copy the lines exactly; first line was 'from werkzeug.routing.rules import _IF_KWARGS_URL_ENCODE_CODE  # planted: sarms_fi_5')
+    verdict: escalate after 3 attempt(s), 75.2s -> data\werkzeug\rms\drafts\22287df339e5-2
+    target: ADDITIONAL werkzeug.datastructures -> werkzeug.routing  [R-werkzeug-certified-1]  direct
+    verdict: escalate after 1 attempt(s), 0.0s -> data\werkzeug\rms\drafts\22287df339e5-3
+  oracle: no generic ideal fix for kind constant
+
+#7 control clean control   (a6a295c3498c)
+  detection: OK  (+0 new violation(s), label None, direct None)
+
+#8 control clean control   (2f4ccf81c7f4)
+  detection: OK  (+0 new violation(s), label None, direct None)
+
+# Fault injection results — sarms/fi-paper — run llm
+
+Subject `werkzeug` at `0f43c6ebd426`; rules: `data\werkzeug\rms\rules-active`; 7 plants; models: ollama:qwen2.5-coder:latest, template, oracle. Tests: `set "PYTHONPATH=%CD%\src;%CD%" && "~\.sarms-fi-venvs\werkzeug\Scripts\python.exe" -m pytest tests/sarms_fi -q -p no:cacheprovider --noconftest -c "~\.sarms-fi-venvs\empty-pytest.ini" --rootdir .`
+
+**Detection: 7/7** plants detected with the expected label (controls: nothing new).
+
+| # | kind | rule kind | edge | detected | ollama:qwen2.5-coder:latest | template | oracle |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | unused | forbidden import | `werkzeug.wrappers -> werkzeug.routing` | yes | draft_passes (1 tries, 24s, tests pass) | draft_passes (1 tries, 2s, tests pass) | draft_passes (1 tries, 2s, tests pass) |
+| 2 | unused | forbidden import | `werkzeug.sansio -> werkzeug.debug` | yes | draft_passes (1 tries, 22s, tests pass) | draft_passes (1 tries, 2s, tests pass) | draft_passes (1 tries, 2s, tests pass) |
+| 3 | helper | forbidden import | `werkzeug.sansio -> werkzeug.middleware` | yes | escalate (3 tries, 84s) | escalate (1 tries, 1s) | escalate (3 tries, 1s) |
+| 4 | helper | forbidden import | `werkzeug.sansio -> werkzeug.routing` | yes | escalate (3 tries, 55s) | escalate (1 tries, 1s) | escalate (3 tries, 1s) |
+| 5 | constant | forbidden import | `werkzeug.datastructures -> werkzeug.routing` | yes | escalate (3 tries, 76s) | escalate (1 tries, 1s) | n/a |
+| 7 | control | clean control | `` | yes | silent | silent | silent |
+| 8 | control | clean control | `` | yes | silent | silent | silent |
+
+**ollama:qwen2.5-coder:latest: 2/5 drafts pass** (3 escalated).
+
+**template: 2/5 drafts pass** (3 escalated).
+
+**oracle: 2/4 drafts pass** (2 escalated).
+
+-> data\werkzeug\rms\fi-paper\results-llm.md
+werkzeug: 281s, tests=on, LLM calls so far 414
+wrote 142 rows to <paper-repo>/experiments/llm-fi-batch.csv

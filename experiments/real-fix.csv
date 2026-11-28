@@ -1,0 +1,20 @@
+repo,tests,edge,rule,outcome,why,decision,seconds
+faststream,on,faststream.specification->faststream.rabbit,R-faststream-The-core-does-not-import-a-broker-package-51,left_standing,no passing draft,,258
+wemake-python-styleguide,on,wemake_python_styleguide->pygments,R-wemake-python-styleguide-Forbids-to-import-anything-from-dependencies-5,left_standing,no passing draft,,94
+ggshield,on,ggshield.cmd.machine->ggshield.cmd.honeytoken,R-ggshield-ggshield-layers-375,left_standing,no passing draft,,451
+ggshield,on,ggshield.cmd.install->ggshield.verticals.ai,R-ggshield-verticals-cmd-transversals-26,left_standing,no passing draft,,451
+ggshield,on,ggshield.cmd.secret->ggshield.verticals.ai,R-ggshield-verticals-cmd-transversals-46,left_standing,no passing draft,,451
+ggshield,on,ggshield.cmd.auth->ggshield.verticals.auth,R-ggshield-verticals-cmd-transversals-7,left_standing,no passing draft,,451
+ggshield,on,ggshield.cmd.auth->ggshield.verticals.hmsl,R-ggshield-verticals-cmd-transversals-8,left_standing,no passing draft,,451
+kedro,on,kedro.runner->kedro.framework.project,R-kedro-CLI-Context-Library-Runner-Extras-IO-Pipeline-37,left_standing,no passing draft,,131
+checkov,on,checkov.common->checkov.sast,R-checkov-common-forbidden-to-import-other-modules-23,left_standing,no passing draft,,1005
+checkov,on,checkov.common->checkov.sca_image,R-checkov-common-forbidden-to-import-other-modules-24,left_standing,no passing draft,,1005
+mlrun,on,tests->framework,R-mlrun-MLRun-tests-shouldn-t-import-server-code-2,left_standing,no passing draft,,176
+ramses_rf,unavailable,ramses_rf.schemas->ramses_rf.gateway,R-ramses-rf-ramses-rf-CQRS-Architecture-Layers-9,left_standing,no passing draft,,139
+ramses_rf,unavailable,ramses_rf.schemas->ramses_rf.devices,R-ramses-rf-ramses-rf-CQRS-Architecture-Layers-51,left_standing,no passing draft,,139
+ramses_rf,unavailable,ramses_rf.schemas->ramses_rf.systems,R-ramses-rf-ramses-rf-CQRS-Architecture-Layers-39,left_standing,no passing draft,,139
+sqlfluff,on,sqlfluff.core.errors->sqlfluff.core.parser,R-sqlfluff-Dependency-layers-within-core-19,left_standing,no passing draft,,107
+sqlfluff,on,sqlfluff.core.errors->sqlfluff.core.rules,R-sqlfluff-Dependency-layers-within-core-13,left_standing,no passing draft,,107
+nilearn,on,nilearn.decomposition->nilearn.utils,R-nilearn-main-architecture-7,left_standing,no passing draft,,219
+nilearn,on,nilearn.glm->nilearn.utils,R-nilearn-main-architecture-1,left_standing,no passing draft,,219
+nilearn,on,nilearn._base->nilearn.utils,R-nilearn-main-architecture-29,left_standing,no passing draft,,219

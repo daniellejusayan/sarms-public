@@ -1,0 +1,36 @@
+{
+ "repo": "faststream",
+ "head": "a46872724456bf7492c14daafa97fd19b49c6c3a",
+ "rules": {
+  "written": 134,
+  "certified": 0,
+  "changes": {
+   "new": 0,
+   "kept": 0,
+   "retired": 0
+  },
+  "verified": true
+ },
+ "violations": 20,
+ "enforceable": 1,
+ "demoted": [],
+ "outcomes": [
+  {
+   "edge": "faststream.specification->faststream.rabbit",
+   "rule": "R-faststream-The-core-does-not-import-a-broker-package-51",
+   "outcome": "left_standing",
+   "why": "no passing draft"
+  }
+ ],
+ "ledger": {
+  "hyperedges": 764,
+  "bulk": 18,
+  "files": 908,
+  "components": 144,
+  "graph_snapshots": 57,
+  "graph_edges_now": 1034,
+  "labels": 40,
+  "actions": 7,
+  "certificates": 0
+ }
+}

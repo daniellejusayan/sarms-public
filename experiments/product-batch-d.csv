@@ -1,0 +1,7 @@
+repo,status,commits,every,head,written_rules,certified_rules,verified,violations,enforceable,applied,left_standing,seconds,note
+https://github.com/pallets/click.git,run_failed,1392,25,,,,,,,,,123,fatal: could not fetch 533151a8afe3bb52b0ff0e85466777f2f8f24526 from promisor remote
+https://github.com/pallets/jinja.git,error,,,,,,,,,,,1,"RuntimeError: git clone -q --filter=blob:none https://github.com/pallets/jinja.git data\raw\jinja
+fatal: unable to access 'https://github.com/pallets/jinja.git/': Empty reply from server"
+https://github.com/pallets/werkzeug.git,ok,3156,50,0f43c6ebd426,0,5,True,0,0,0,0,265,
+https://github.com/encode/starlette.git,ok,1657,25,63d868e1b890,0,0,True,0,0,0,0,122,
+https://github.com/fastapi/typer.git,ok,1756,25,6d6383fca42f,0,0,True,0,0,0,0,142,

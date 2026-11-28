@@ -1,0 +1,36 @@
+{
+ "repo": "wemake-python-styleguide",
+ "head": "41fdd0081a1c7d2c554a8293aab1dda1eb48063b",
+ "rules": {
+  "written": 175,
+  "certified": 1,
+  "changes": {
+   "new": 0,
+   "kept": 1,
+   "retired": 0
+  },
+  "verified": true
+ },
+ "violations": 2,
+ "enforceable": 1,
+ "demoted": [],
+ "outcomes": [
+  {
+   "edge": "wemake_python_styleguide->pygments",
+   "rule": "R-wemake-python-styleguide-Forbids-to-import-anything-from-dependencies-5",
+   "outcome": "left_standing",
+   "why": "no passing draft"
+  }
+ ],
+ "ledger": {
+  "hyperedges": 930,
+  "bulk": 7,
+  "files": 305,
+  "components": 30,
+  "graph_snapshots": 64,
+  "graph_edges_now": 81,
+  "labels": 4,
+  "actions": 9,
+  "certificates": 1
+ }
+}

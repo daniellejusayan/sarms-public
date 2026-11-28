@@ -1,0 +1,16 @@
+repo,status,commits,every,head,written_rules,certified_rules,verified,violations,enforceable,applied,left_standing,seconds,note
+https://github.com/gpkit/gpkit-core.git,error,,,,,,,,,,,1,"RuntimeError: git clone -q --filter=blob:none https://github.com/gpkit/gpkit-core.git data\raw\gpkit-core
+remote: Repository not found.
+fatal: repository 'https://github.com/gpkit/gpkit-core.git/' not"
+https://github.com/seddonym/grimp.git,run_failed,341,25,,,,,,,,,37,no commit could be read
+https://github.com/seddonym/import-linter.git,run_failed,444,25,,,,,,,,,45,no commit could be read
+https://github.com/bridgecrewio/checkov.git,run_failed,13970,100,,,,,,,,,2002,"subprocess.CalledProcessError: Command '['git', '-C', 'C:\\Projects\\sarms\\data\\raw\\checkov', 'log', '--numstat', '--format=@%H%x09%at%x09%an', '--no-renames', '--first-parent']' returned non-zero "
+https://github.com/mlrun/mlrun.git,timeout,7981,50,,,,,,,,,6293,
+https://github.com/google/langextract.git,ok,208,25,b3499195e5ee,6,0,True,0,0,0,0,173,
+https://github.com/napari/napari.git,timeout,4850,50,,,,,,,,,4121,
+https://github.com/TencentBlueKing/bk-user.git,run_failed,660,25,,,,,,,,,8,no importable top-level package found
+https://github.com/project-codeflare/codeflare-sdk.git,ok,952,25,b62213567ba2,28,0,True,2,0,0,0,64,
+https://github.com/modelscope/evalscope.git,run_failed,1284,25,,,,,,,,,7,~\AppData\Roaming\uv\python\cpython-3.13.16-windows-x86_64-none\python.exe (PID 40980)
+https://github.com/UKGovernmentBEIS/inspect_evals.git,ok,1684,25,4ac793725d7d,0,0,True,0,0,0,0,730,
+https://github.com/xorq-labs/xorq.git,run_failed,1866,25,,,,,,,,,6,no importable top-level package found
+https://github.com/kedro-org/kedro.git,ok,1972,25,7e081b5ae85d,64,1,True,9,1,0,1,11,

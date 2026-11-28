@@ -1,0 +1,9 @@
+repo,status,commits,every,head,written_rules,certified_rules,verified,violations,enforceable,applied,left_standing,seconds,note
+https://github.com/pallets/click.git,ok,1392,25,08b803cf32ce,0,0,True,0,0,0,0,68,
+https://github.com/pallets/jinja.git,run_failed,1690,25,,,,,,,,,14,error: invalid path 'ext/Jinja.tmbundle/Preferences/Symbol List: Blocks.tmPreferences'
+https://github.com/kedro-org/kedro.git,ok,1972,25,7e081b5ae85d,64,1,True,9,1,0,1,181,
+https://github.com/ramses-rf/ramses_rf.git,ok,4744,50,a886932ebcaf,112,0,True,15,3,0,3,133,
+https://github.com/wemake-services/wemake-python-styleguide.git,ok,3178,50,41fdd0081a1c,175,1,True,2,1,0,1,134,
+https://github.com/sqlfluff/sqlfluff.git,ok,4911,50,63fd396b5c0a,42,27,True,5,2,0,2,280,
+https://github.com/bridgecrewio/checkov.git,ok,13970,100,a8ee1c49faec,59,8,True,5,2,0,2,1842,
+https://github.com/mlrun/mlrun.git,ok,7981,50,aa2c740fc931,44,22,True,24,1,0,1,704,

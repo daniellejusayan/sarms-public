@@ -1,0 +1,28 @@
+repo,status,commits,every,head,written_rules,certified_rules,verified,violations,enforceable,applied,left_standing,seconds,note
+https://github.com/usethis-python/usethis-python.git,ok,866,25,ec8773c41bca,1393,0,True,0,0,0,0,9,
+https://github.com/kedro-org/kedro.git,run_failed,1972,25,,,,,,,,,4,remove the file manually to continue.
+https://github.com/wemake-services/wemake-python-styleguide.git,timeout,3178,50,,,,,,,,,2659,
+https://github.com/sqlfluff/sqlfluff.git,timeout,4911,50,,,,,,,,,3721,
+https://github.com/ag2ai/faststream.git,ok,1693,25,a46872724456,134,0,True,20,1,0,1,1636,
+https://github.com/ramses-rf/ramses_rf.git,run_failed,4744,50,,,,,,,,,1390,"subprocess.CalledProcessError: Command '['git', '-C', 'C:\\Projects\\sarms\\data\\raw\\ramses_rf', 'log', '--numstat', '--format=@%H%x09%at%x09%an', '--no-renames', '--first-parent']' returned non-zer"
+https://github.com/Qiskit/qiskit-serverless.git,run_failed,1937,25,,,,,,,,,14,no importable top-level package found
+https://github.com/GridTools/gt4py.git,ok,1869,25,c56efffdd023,0,25,True,0,0,0,0,1638,
+https://github.com/GitGuardian/ggshield.git,ok,1449,25,5240dd6bb4c0,522,0,True,24,5,0,5,155,
+https://github.com/nilearn/nilearn.git,ok,4928,50,c6506ea56f5d,309,1,True,16,3,0,3,279,
+https://github.com/NVIDIA/cloudai.git,ok,1042,25,a46b791f5cfd,13,0,True,0,0,0,0,112,
+https://github.com/nolar/kopf.git,ok,578,25,de573d8d2dd4,89,0,True,2,0,0,0,63,
+https://github.com/MaibornWolff/SecObserve.git,run_failed,4840,50,,,,,,,,,9,no importable top-level package found
+https://github.com/xorq-labs/xorq.git,run_failed,1866,25,,,,,,,,,7,no importable top-level package found
+https://github.com/UKGovernmentBEIS/inspect_evals.git,ok,1684,25,4ac793725d7d,0,0,True,0,0,0,0,1193,
+https://github.com/modelscope/evalscope.git,timeout,1284,25,,,,,,,,,4645,
+https://github.com/project-codeflare/codeflare-sdk.git,ok,952,25,b62213567ba2,28,0,True,2,0,0,0,10,
+https://github.com/TencentBlueKing/bk-user.git,run_failed,660,25,,,,,,,,,5,no importable top-level package found
+https://github.com/napari/napari.git,ok,4850,50,6766a0dfd138,8,0,True,2,0,0,0,357,
+https://github.com/google/langextract.git,ok,208,25,b3499195e5ee,6,0,True,0,0,0,0,7,
+https://github.com/mlrun/mlrun.git,ok,7982,50,1c1d2cbe801a,44,22,True,24,1,0,1,212,
+https://github.com/bridgecrewio/checkov.git,ok,13970,100,a8ee1c49faec,59,8,True,5,2,0,2,737,
+https://github.com/seddonym/import-linter.git,run_failed,444,25,,,,,,,,,21,no commit could be read
+https://github.com/seddonym/grimp.git,run_failed,341,25,,,,,,,,,18,no commit could be read
+https://github.com/gpkit/gpkit-core.git,error,,,,,,,,,,,1,"RuntimeError: git clone -q --filter=blob:none https://github.com/gpkit/gpkit-core.git data\raw\gpkit-core
+remote: Repository not found.
+fatal: repository 'https://github.com/gpkit/gpkit-core.git/' not"

@@ -1,0 +1,48 @@
+{
+ "repo": "nilearn",
+ "head": "c6506ea56f5dc123d8ff681ac90463233915db94",
+ "rules": {
+  "written": 309,
+  "certified": 1,
+  "changes": {
+   "new": 0,
+   "kept": 1,
+   "retired": 0
+  },
+  "verified": true
+ },
+ "violations": 16,
+ "enforceable": 3,
+ "demoted": [],
+ "outcomes": [
+  {
+   "edge": "nilearn.decomposition->nilearn.utils",
+   "rule": "R-nilearn-main-architecture-7",
+   "outcome": "left_standing",
+   "why": "no passing draft"
+  },
+  {
+   "edge": "nilearn.glm->nilearn.utils",
+   "rule": "R-nilearn-main-architecture-1",
+   "outcome": "left_standing",
+   "why": "no passing draft"
+  },
+  {
+   "edge": "nilearn._base->nilearn.utils",
+   "rule": "R-nilearn-main-architecture-29",
+   "outcome": "left_standing",
+   "why": "no passing draft"
+  }
+ ],
+ "ledger": {
+  "hyperedges": 3104,
+  "bulk": 12,
+  "files": 462,
+  "components": 49,
+  "graph_snapshots": 77,
+  "graph_edges_now": 339,
+  "labels": 48,
+  "actions": 25,
+  "certificates": 1
+ }
+}

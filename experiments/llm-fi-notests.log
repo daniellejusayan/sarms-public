@@ -1,0 +1,19 @@
+
+=== abis-mapping ===
+abis-mapping: 464s, tests=unavailable, LLM calls so far 28
+
+=== faststream ===
+faststream: 386s, tests=unavailable, LLM calls so far 50
+
+=== gt4py ===
+gt4py: 385s, tests=unavailable, LLM calls so far 72
+
+=== kopf ===
+kopf: 815s, tests=unavailable, LLM calls so far 92
+
+=== MSS ===
+MSS: 450s, tests=unavailable, LLM calls so far 110
+
+=== nilearn ===
+nilearn: 498s, tests=unavailable, LLM calls so far 140
+wrote 48 rows to <paper-repo>/experiments/llm-fi-notests.csv

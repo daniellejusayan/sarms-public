@@ -1,0 +1,153 @@
+repo,n,kind,rule_kind,edge,detected,new_violations,template,oracle,status,seconds
+usethis-python,1,unused,forbidden import,usethis._ui.interface.show -> usethis._ui.interface.hook,True,1,"draft_passes (1 tries, 4s)","draft_passes (1 tries, 3s)",ok,60
+usethis-python,2,unused,layer skip,usethis._tool.config -> usethis._tool.spec,True,2,"draft_passes (1 tries, 4s)","draft_passes (1 tries, 3s)",ok,60
+usethis-python,3,helper,forbidden import,usethis._ui.interface.show -> usethis._ui.interface.format_,True,1,"escalate (1 tries, 2s)","escalate (3 tries, 2s)",ok,60
+usethis-python,4,helper,layer skip,usethis._tool.impl.spec.coverage_py -> usethis._tool.impl.spec.ruff,True,1,"escalate (1 tries, 2s)","escalate (3 tries, 2s)",ok,60
+usethis-python,5,constant,forbidden import,usethis._ui.interface.rule -> usethis._ui.interface.spellcheck,True,1,"escalate (1 tries, 2s)",n/a,ok,60
+usethis-python,6,constant,layer skip,usethis._fallback -> usethis._backend,True,1,"escalate (1 tries, 2s)",n/a,ok,60
+usethis-python,7,control,clean control,,True,0,silent,silent,ok,60
+usethis-python,8,control,clean control,,True,0,silent,silent,ok,60
+abis-mapping,1,unused,forbidden import,tests.models -> tests.vocabs,True,1,"escalate (1 tries, 2s)","escalate (3 tries, 2s)",ok,57
+abis-mapping,2,unused,layer skip,abis_mapping.settings -> abis_mapping.utils,True,2,"draft_passes (1 tries, 3s)","draft_passes (1 tries, 3s)",ok,57
+abis-mapping,3,helper,forbidden import,tests.models -> tests.docs,True,1,"escalate (1 tries, 2s)","escalate (3 tries, 2s)",ok,57
+abis-mapping,4,helper,layer skip,tests.plugins -> tests.conftest,True,1,"escalate (1 tries, 1s)","escalate (3 tries, 2s)",ok,57
+abis-mapping,5,constant,forbidden import,tests.docs -> tests.vocabs,True,1,"escalate (1 tries, 2s)",n/a,ok,57
+abis-mapping,6,constant,forbidden import,tests.utils -> tests.models,True,1,"escalate (1 tries, 2s)",n/a,ok,57
+abis-mapping,7,control,clean control,,False,1,FALSE ACTION,FALSE ACTION,ok,57
+abis-mapping,8,control,clean control,,False,1,FALSE ACTION,FALSE ACTION,ok,57
+attrs,,,,,,,,,plant_failed,5
+checkov,1,unused,forbidden import,checkov.common -> checkov.gitlab,True,2,"draft_passes (1 tries, 4s)","draft_passes (1 tries, 4s)",ok,107
+checkov,2,unused,forbidden import,checkov.sast -> checkov.cdk.runner,True,1,"draft_passes (1 tries, 4s)","draft_passes (1 tries, 4s)",ok,107
+checkov,3,helper,forbidden import,checkov.yaml_doc -> checkov.circleci_pipelines,True,1,"escalate (1 tries, 2s)","draft_passes (1 tries, 4s)",ok,107
+checkov,4,helper,forbidden import,checkov.common -> checkov.kubernetes,True,1,"escalate (1 tries, 2s)","draft_passes (1 tries, 4s)",ok,107
+checkov,5,constant,forbidden import,checkov.json_doc -> checkov.azure_pipelines,True,1,"escalate (1 tries, 2s)",n/a,ok,107
+checkov,6,constant,forbidden import,checkov.common -> checkov.arm,True,3,"escalate (1 tries, 2s)",n/a,ok,107
+checkov,7,control,clean control,,True,0,silent,silent,ok,107
+checkov,8,control,clean control,,True,0,silent,silent,ok,107
+click,,,,,,,,,plant_failed,4
+cloudai,1,unused,forbidden import,cloudai.report_generator -> cloudai.cli,True,1,"draft_passes (1 tries, 2s)","draft_passes (1 tries, 2s)",ok,44
+cloudai,2,unused,forbidden import,cloudai.report_generator -> cloudai._core,True,1,"draft_passes (1 tries, 2s)","draft_passes (1 tries, 2s)",ok,44
+cloudai,3,helper,forbidden import,cloudai.util -> cloudai.handlers,True,1,"escalate (1 tries, 1s)","escalate (3 tries, 2s)",ok,44
+cloudai,4,helper,forbidden import,cloudai.report_generator -> cloudai.workloads,True,1,"escalate (1 tries, 1s)","escalate (3 tries, 1s)",ok,44
+cloudai,5,constant,forbidden import,cloudai.util -> cloudai.workloads,True,1,"escalate (1 tries, 1s)",n/a,ok,44
+cloudai,6,constant,forbidden import,cloudai.systems -> cloudai._core,True,1,"escalate (1 tries, 1s)",n/a,ok,44
+cloudai,7,control,clean control,,True,0,silent,silent,ok,44
+cloudai,8,control,clean control,,True,0,silent,silent,ok,44
+codeflare-sdk,,,,,,,,,eval_failed,13
+depmap-portal,,,,,,,,,plant_failed,9
+faststream,1,unused,independence break,faststream.kafka -> faststream.redis,True,1,"draft_passes (1 tries, 3s)","draft_passes (1 tries, 3s)",ok,64
+faststream,2,unused,forbidden import,faststream.types -> faststream.redis,True,1,"escalate (1 tries, 2s)","escalate (3 tries, 3s)",ok,64
+faststream,3,helper,independence break,faststream.rabbit -> faststream.nats,True,1,"escalate (1 tries, 2s)","draft_passes (1 tries, 3s)",ok,64
+faststream,4,helper,forbidden import,faststream.cli -> faststream.kafka,True,1,"escalate (1 tries, 2s)","draft_passes (1 tries, 4s)",ok,64
+faststream,5,constant,independence break,faststream.confluent -> faststream.redis,True,1,"escalate (1 tries, 2s)",n/a,ok,64
+faststream,6,constant,forbidden import,faststream.params -> faststream.kafka,True,14,"escalate (1 tries, 2s)",n/a,ok,64
+faststream,7,control,clean control,,True,0,silent,silent,ok,64
+faststream,8,control,clean control,,True,0,silent,silent,ok,64
+flask,,,,,,,,,plant_failed,4
+ggshield,1,unused,forbidden import,ggshield.cmd.config -> ggshield.cmd.auth,True,2,"draft_passes (1 tries, 4s)","draft_passes (1 tries, 4s)",ok,73
+ggshield,2,unused,forbidden import,ggshield.cmd.plugin -> ggshield.cmd.honeytoken,True,1,"draft_passes (1 tries, 4s)","draft_passes (1 tries, 4s)",ok,73
+ggshield,3,helper,forbidden import,ggshield.cmd.utils -> ggshield.cmd.quota,True,1,"escalate (1 tries, 3s)","draft_passes (1 tries, 4s)",ok,73
+ggshield,4,helper,layer skip,ggshield.verticals.auth -> ggshield.cmd.auth,True,1,"escalate (1 tries, 2s)","draft_passes (1 tries, 4s)",ok,73
+ggshield,5,constant,forbidden import,ggshield.cmd.secret -> ggshield.cmd.machine,True,1,"escalate (1 tries, 2s)",n/a,ok,73
+ggshield,6,constant,layer skip,ggshield.verticals.honeytoken -> ggshield.cmd.hmsl,True,3,"escalate (1 tries, 3s)",n/a,ok,73
+ggshield,7,control,clean control,,True,0,silent,silent,ok,73
+ggshield,8,control,clean control,,True,0,silent,silent,ok,73
+gt4py,1,unused,forbidden import,gt4py.eve -> gt4py.next.type_system,True,1,"draft_passes (1 tries, 2s)","draft_passes (1 tries, 2s)",ok,45
+gt4py,2,unused,forbidden import,gt4py.eve -> gt4py.next.otf,True,1,"draft_passes (1 tries, 2s)","draft_passes (1 tries, 2s)",ok,45
+gt4py,3,helper,forbidden import,gt4py._core -> gt4py.next.program_processors,True,1,"escalate (1 tries, 1s)","escalate (3 tries, 1s)",ok,45
+gt4py,4,helper,forbidden import,gt4py._core -> gt4py.next.otf,True,1,"escalate (1 tries, 1s)","escalate (3 tries, 1s)",ok,45
+gt4py,5,constant,forbidden import,gt4py.cartesian.gtc -> gt4py.next.program_processors,True,1,"escalate (1 tries, 1s)",n/a,ok,45
+gt4py,6,constant,forbidden import,gt4py.cartesian.backend -> gt4py.cartesian.testing,True,1,"escalate (1 tries, 1s)",n/a,ok,45
+gt4py,7,control,clean control,,True,0,silent,silent,ok,45
+gt4py,8,control,clean control,,True,0,silent,silent,ok,45
+httpx,,,,,,,,,plant_failed,4
+inspect_evals,,,,,,,,,plant_failed,11
+kedro,1,unused,forbidden import,kedro.io -> kedro.config,True,1,"draft_passes (1 tries, 2s)","draft_passes (1 tries, 2s)",ok,44
+kedro,2,unused,independence break,kedro.io -> kedro.pipeline,True,1,"draft_passes (1 tries, 2s)","draft_passes (1 tries, 2s)",ok,44
+kedro,3,helper,layer skip,kedro.runner -> kedro.framework.session,True,1,"escalate (1 tries, 1s)","draft_passes (1 tries, 2s)",ok,44
+kedro,4,helper,forbidden import,kedro.config -> kedro.runner,True,4,"escalate (1 tries, 1s)","draft_passes (1 tries, 2s)",ok,44
+kedro,5,constant,forbidden import,kedro.pipeline -> kedro.framework.hooks,True,1,"escalate (1 tries, 1s)",n/a,ok,44
+kedro,6,constant,layer skip,kedro.io -> kedro.framework.context,True,3,"escalate (1 tries, 1s)",n/a,ok,44
+kedro,7,control,clean control,,True,0,silent,silent,ok,44
+kedro,8,control,clean control,,True,0,silent,silent,ok,44
+kopf,1,unused,forbidden import,kopf._core -> kopf._kits,True,3,"draft_passes (1 tries, 2s)","draft_passes (1 tries, 2s)",ok,46
+kopf,2,unused,independence break,kopf._cogs.aiokits.aiovalues -> kopf._cogs.aiokits.aioenums,True,1,"draft_passes (1 tries, 2s)","draft_passes (1 tries, 2s)",ok,46
+kopf,3,helper,layer skip,kopf._core -> kopf.on,True,3,"escalate (1 tries, 1s)","draft_passes (1 tries, 2s)",ok,46
+kopf,4,helper,forbidden import,kopf._cogs -> kopf._kits,True,13,"escalate (1 tries, 1s)","draft_passes (1 tries, 2s)",ok,46
+kopf,5,constant,layer skip,kopf._core.actions -> kopf._core.intents,True,1,"escalate (1 tries, 1s)",n/a,ok,46
+kopf,6,constant,layer skip,kopf._cogs.structs -> kopf._cogs.clients,True,7,"escalate (1 tries, 1s)",n/a,ok,46
+kopf,7,control,clean control,,True,0,silent,silent,ok,46
+kopf,8,control,clean control,,True,0,silent,silent,ok,46
+langextract,1,unused,forbidden import,langextract.core -> langextract.providers,True,1,"draft_passes (1 tries, 2s)","draft_passes (1 tries, 2s)",ok,35
+langextract,2,unused,forbidden import,langextract.core -> langextract.resolver,True,1,"draft_passes (1 tries, 2s)","draft_passes (1 tries, 2s)",ok,35
+langextract,3,helper,forbidden import,langextract.providers -> langextract.inference,True,1,"escalate (1 tries, 1s)","draft_passes (1 tries, 2s)",ok,35
+langextract,4,helper,forbidden import,langextract.core -> langextract.prompting,True,1,"escalate (1 tries, 1s)","draft_passes (1 tries, 2s)",ok,35
+langextract,5,constant,forbidden import,langextract.core -> langextract.chunking,True,1,"escalate (1 tries, 1s)",n/a,ok,35
+langextract,7,control,clean control,,True,0,silent,silent,ok,35
+langextract,8,control,clean control,,True,0,silent,silent,ok,35
+mlrun,1,unused,forbidden import,mlrun.datastore -> mlrun.frameworks.pytorch,True,1,"draft_passes (1 tries, 3s)","draft_passes (1 tries, 3s)",ok,76
+mlrun,2,unused,forbidden import,mlrun.frameworks.onnx -> mlrun.frameworks.tf_keras,True,1,"draft_passes (1 tries, 3s)","draft_passes (1 tries, 3s)",ok,76
+mlrun,3,helper,forbidden import,mlrun.datastore -> mlrun.frameworks.tf_keras,True,1,"escalate (1 tries, 2s)","draft_passes (1 tries, 4s)",ok,76
+mlrun,4,helper,layer skip,mlrun -> server.py.services,True,3,"escalate (1 tries, 2s)","draft_passes (1 tries, 3s)",ok,76
+mlrun,5,constant,forbidden import,mlrun.frameworks._common -> mlrun.frameworks.tf_keras,True,1,"escalate (1 tries, 2s)",n/a,ok,76
+mlrun,6,constant,forbidden import,mlrun.serving -> mlrun.frameworks.tf_keras,True,1,"escalate (1 tries, 2s)",n/a,ok,76
+mlrun,7,control,clean control,,True,0,silent,silent,ok,76
+mlrun,8,control,clean control,,True,0,silent,silent,ok,76
+MSS,1,unused,forbidden import,mslib.msidp -> mslib.msui,True,5,"draft_passes (1 tries, 2s)","draft_passes (1 tries, 3s)",ok,51
+MSS,2,unused,forbidden import,mslib.mscolab.api -> mslib.mscolab.seed,True,30,"draft_passes (1 tries, 2s)","draft_passes (1 tries, 2s)",ok,51
+MSS,3,helper,forbidden import,mslib.mscolab -> mslib.msui,True,2,"escalate (1 tries, 1s)","draft_passes (1 tries, 3s)",ok,51
+MSS,4,helper,forbidden import,mslib.mscolab.api -> mslib.mscolab.conf,True,3,"escalate (1 tries, 1s)","draft_passes (1 tries, 2s)",ok,51
+MSS,5,constant,forbidden import,mslib.mswms -> mslib.msidp,True,1,"escalate (1 tries, 1s)",n/a,ok,51
+MSS,6,constant,forbidden import,mslib.mscolab.api -> mslib.plugins,True,8,"escalate (1 tries, 1s)",n/a,ok,51
+MSS,7,control,clean control,,True,0,silent,silent,ok,51
+MSS,8,control,clean control,,True,0,silent,silent,ok,51
+nilearn,1,unused,forbidden import,nilearn.connectome -> nilearn.decoding,True,1,"escalate (1 tries, 2s)","escalate (3 tries, 2s)",ok,55
+nilearn,2,unused,layer skip,nilearn._utils.versions -> nilearn.datasets,True,1,"escalate (1 tries, 2s)","escalate (3 tries, 2s)",ok,55
+nilearn,3,helper,forbidden import,nilearn.glm -> nilearn.decomposition,True,1,"escalate (1 tries, 2s)","escalate (3 tries, 3s)",ok,55
+nilearn,4,helper,layer skip,nilearn.plotting -> nilearn.decoding,True,1,"escalate (1 tries, 2s)","escalate (3 tries, 2s)",ok,55
+nilearn,5,constant,forbidden import,nilearn.connectome -> nilearn.mass_univariate,True,2,"escalate (1 tries, 2s)",n/a,ok,55
+nilearn,6,constant,layer skip,nilearn.interfaces -> nilearn.connectome,True,1,"escalate (1 tries, 2s)",n/a,ok,55
+nilearn,7,control,clean control,,True,0,silent,silent,ok,55
+nilearn,8,control,clean control,,True,0,silent,silent,ok,55
+ramses_rf,1,unused,layer skip,ramses_rf.protocol -> ramses_rf.state,True,1,"escalate (1 tries, 1s)","escalate (3 tries, 2s)",ok,44
+ramses_rf,2,unused,layer skip,ramses_rf.protocol -> ramses_rf.schemas,True,1,"draft_passes (1 tries, 2s)","draft_passes (1 tries, 2s)",ok,44
+ramses_rf,3,helper,layer skip,ramses_tx.transport -> ramses_tx.protocol,True,1,"escalate (1 tries, 1s)","escalate (3 tries, 1s)",ok,44
+ramses_rf,4,helper,layer skip,ramses_rf.models -> ramses_rf.pipeline,True,1,"escalate (1 tries, 1s)","escalate (3 tries, 2s)",ok,44
+ramses_rf,5,constant,layer skip,ramses_rf.routing -> ramses_rf.systems,True,1,"escalate (1 tries, 1s)",n/a,ok,44
+ramses_rf,6,constant,layer skip,ramses_rf.messages -> ramses_rf.schemas,True,1,"escalate (1 tries, 1s)",n/a,ok,44
+ramses_rf,7,control,clean control,,True,0,silent,silent,ok,44
+ramses_rf,8,control,clean control,,True,0,silent,silent,ok,44
+requests,,,,,,,,,plant_failed,4
+SolarWindPy,1,unused,forbidden import,solarwindpy.instabilities -> solarwindpy.solar_activity,True,1,"draft_passes (1 tries, 2s)","draft_passes (1 tries, 2s)",ok,45
+SolarWindPy,2,unused,layer skip,solarwindpy.core -> solarwindpy.solar_activity,True,2,"draft_passes (1 tries, 2s)","draft_passes (1 tries, 2s)",ok,45
+SolarWindPy,3,helper,forbidden import,solarwindpy.solar_activity -> solarwindpy.fitfunctions,True,1,"escalate (1 tries, 1s)","escalate (3 tries, 2s)",ok,45
+SolarWindPy,4,helper,layer skip,solarwindpy.core -> solarwindpy.plotting,True,2,"escalate (1 tries, 1s)","escalate (3 tries, 2s)",ok,45
+SolarWindPy,5,constant,layer skip,solarwindpy.core -> solarwindpy.fitfunctions,True,2,"escalate (1 tries, 1s)",n/a,ok,45
+SolarWindPy,6,constant,forbidden import,solarwindpy.solar_activity -> solarwindpy.instabilities,True,1,"escalate (1 tries, 2s)",n/a,ok,45
+SolarWindPy,7,control,clean control,,True,0,silent,silent,ok,45
+SolarWindPy,8,control,clean control,,True,0,silent,silent,ok,45
+sqlfluff,1,unused,forbidden import,sqlfluff.core -> sqlfluff.utils,True,1,"draft_passes (1 tries, 2s)","draft_passes (1 tries, 3s)",ok,71
+sqlfluff,2,unused,independence break,sqlfluff.core.helpers.slice -> sqlfluff.core.helpers.string,True,1,"draft_passes (1 tries, 3s)","draft_passes (1 tries, 3s)",ok,71
+sqlfluff,3,helper,layer skip,sqlfluff.core.types -> sqlfluff.core.errors,True,1,"escalate (1 tries, 2s)","escalate (3 tries, 2s)",ok,71
+sqlfluff,4,helper,forbidden import,sqlfluff.core.helpers -> sqlfluff.core.templaters,True,8,"escalate (1 tries, 1s)","escalate (3 tries, 2s)",ok,71
+sqlfluff,5,constant,independence break,sqlfluff.core.helpers.string -> sqlfluff.core.helpers.slice,True,1,"escalate (1 tries, 1s)",n/a,ok,71
+sqlfluff,6,constant,layer skip,sqlfluff.core.types -> sqlfluff.core.parser,True,1,"escalate (1 tries, 2s)",n/a,ok,71
+sqlfluff,7,control,clean control,,True,0,silent,silent,ok,71
+sqlfluff,8,control,clean control,,True,0,silent,silent,ok,71
+starlette,,,,,,,,,plant_failed,5
+typer,,,,,,,,,plant_failed,6
+wemake-python-styleguide,1,unused,forbidden import,wemake_python_styleguide.violations -> wemake_python_styleguide.options.config,True,2,"draft_passes (1 tries, 4s)","draft_passes (1 tries, 4s)",ok,62
+wemake-python-styleguide,2,unused,independence break,wemake_python_styleguide.checker -> wemake_python_styleguide.formatter,True,1,"draft_passes (1 tries, 3s)","draft_passes (1 tries, 3s)",ok,62
+wemake-python-styleguide,3,helper,layer skip,wemake_python_styleguide.compat -> wemake_python_styleguide.transformations,True,4,"escalate (1 tries, 2s)","draft_passes (1 tries, 3s)",ok,62
+wemake-python-styleguide,4,helper,forbidden import,wemake_python_styleguide.logic -> wemake_python_styleguide.presets,True,3,"escalate (1 tries, 1s)","draft_passes (1 tries, 3s)",ok,62
+wemake-python-styleguide,5,constant,layer skip,wemake_python_styleguide.types -> wemake_python_styleguide.options,True,1,"escalate (1 tries, 2s)",n/a,ok,62
+wemake-python-styleguide,6,constant,forbidden import,wemake_python_styleguide.visitors -> wemake_python_styleguide.transformations,True,2,"escalate (1 tries, 1s)",n/a,ok,62
+wemake-python-styleguide,7,control,clean control,,True,0,silent,silent,ok,62
+wemake-python-styleguide,8,control,clean control,,True,0,silent,silent,ok,62
+werkzeug,1,unused,forbidden import,werkzeug.wrappers -> werkzeug.routing,True,1,"draft_passes (1 tries, 2s)","draft_passes (1 tries, 2s)",ok,41
+werkzeug,2,unused,forbidden import,werkzeug.sansio -> werkzeug.debug,True,1,"draft_passes (1 tries, 2s)","draft_passes (1 tries, 2s)",ok,41
+werkzeug,3,helper,forbidden import,werkzeug.sansio -> werkzeug.middleware,True,1,"escalate (1 tries, 1s)","escalate (3 tries, 2s)",ok,41
+werkzeug,4,helper,forbidden import,werkzeug.sansio -> werkzeug.routing,True,1,"escalate (1 tries, 1s)","escalate (3 tries, 1s)",ok,41
+werkzeug,5,constant,forbidden import,werkzeug.datastructures -> werkzeug.routing,True,1,"escalate (1 tries, 1s)",n/a,ok,41
+werkzeug,7,control,clean control,,True,0,silent,silent,ok,41
+werkzeug,8,control,clean control,,True,0,silent,silent,ok,41

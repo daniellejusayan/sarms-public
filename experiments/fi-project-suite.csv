@@ -1,0 +1,24 @@
+repo,n,kind,drafter,suite_with_fix,suite_at_plant_without_fix,summary,seconds
+ggshield,1,unused,qwen,pass,,"3145 passed, 144 skipped, 91 deselected, 711 warnings in 147.23s (0:02:27)",152
+ggshield,1,unused,template,pass,,"3145 passed, 144 skipped, 91 deselected, 711 warnings in 143.30s (0:02:23)",146
+ggshield,1,unused,oracle,pass,,"3145 passed, 144 skipped, 91 deselected, 711 warnings in 138.08s (0:02:18)",143
+ggshield,2,unused,qwen,pass,,"3145 passed, 144 skipped, 91 deselected, 711 warnings in 131.14s (0:02:11)",134
+checkov,1,unused,template,pass,,"5253 passed, 40 skipped, 1 xfailed, 2 warnings in 304.14s (0:05:04)",321
+checkov,1,unused,oracle,fail (1),pass,"1 failed, 5252 passed, 40 skipped, 1 xfailed, 2 warnings in 298.21s (0:04:58)",542
+checkov,2,unused,qwen,fail (1),fail (1),"1 failed, 5252 passed, 40 skipped, 1 xfailed, 2 warnings in 315.94s (0:05:15)",514
+checkov,2,unused,template,pass,,"5253 passed, 40 skipped, 1 xfailed, 2 warnings in 396.80s (0:06:36)",409
+checkov,2,unused,oracle,fail (1),fail (1),"1 failed, 5252 passed, 40 skipped, 1 xfailed, 2 warnings in 475.37s (0:07:55)",903
+ggshield,2,unused,template,pass,,"3145 passed, 144 skipped, 91 deselected, 711 warnings in 272.56s (0:04:32)",282
+ggshield,2,unused,oracle,pass,,"3145 passed, 144 skipped, 91 deselected, 711 warnings in 279.99s (0:04:39)",286
+kedro,1,unused,qwen,pass,,"2424 passed, 1 skipped, 7 deselected in 234.42s (0:03:54)",246
+kedro,1,unused,template,pass,,"2424 passed, 1 skipped, 7 deselected in 242.21s (0:04:02)",250
+kedro,1,unused,oracle,pass,,"2424 passed, 1 skipped, 7 deselected in 218.90s (0:03:38)",226
+kedro,2,unused,qwen,pass,,"2424 passed, 1 skipped, 7 deselected in 208.69s (0:03:28)",215
+kedro,2,unused,template,pass,,"2424 passed, 1 skipped, 7 deselected in 230.44s (0:03:50)",237
+kedro,2,unused,oracle,pass,,"2424 passed, 1 skipped, 7 deselected in 228.59s (0:03:48)",236
+wemake-python-styleguide,1,unused,qwen,pass,,"27559 passed, 178 skipped, 64 deselected in 162.95s (0:02:42)",173
+wemake-python-styleguide,1,unused,template,pass,,"27559 passed, 178 skipped, 64 deselected in 160.04s (0:02:40)",169
+wemake-python-styleguide,1,unused,oracle,pass,,"27559 passed, 178 skipped, 64 deselected in 139.24s (0:02:19)",148
+wemake-python-styleguide,2,unused,qwen,pass,,"27559 passed, 178 skipped, 64 deselected in 134.93s (0:02:14)",143
+wemake-python-styleguide,2,unused,template,pass,,"27559 passed, 178 skipped, 64 deselected in 144.38s (0:02:24)",152
+wemake-python-styleguide,2,unused,oracle,pass,,"27559 passed, 178 skipped, 64 deselected in 141.05s (0:02:21)",149

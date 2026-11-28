@@ -1,0 +1,48 @@
+{
+ "repo": "ramses_rf",
+ "head": "a886932ebcaf64bee27388f1bd98411d031a2347",
+ "rules": {
+  "written": 112,
+  "certified": 0,
+  "changes": {
+   "new": 0,
+   "kept": 0,
+   "retired": 0
+  },
+  "verified": true
+ },
+ "violations": 15,
+ "enforceable": 3,
+ "demoted": [],
+ "outcomes": [
+  {
+   "edge": "ramses_rf.schemas->ramses_rf.gateway",
+   "rule": "R-ramses-rf-ramses-rf-CQRS-Architecture-Layers-9",
+   "outcome": "left_standing",
+   "why": "no passing draft"
+  },
+  {
+   "edge": "ramses_rf.schemas->ramses_rf.devices",
+   "rule": "R-ramses-rf-ramses-rf-CQRS-Architecture-Layers-51",
+   "outcome": "left_standing",
+   "why": "no passing draft"
+  },
+  {
+   "edge": "ramses_rf.schemas->ramses_rf.systems",
+   "rule": "R-ramses-rf-ramses-rf-CQRS-Architecture-Layers-39",
+   "outcome": "left_standing",
+   "why": "no passing draft"
+  }
+ ],
+ "ledger": {
+  "hyperedges": 3849,
+  "bulk": 7,
+  "files": 412,
+  "components": 58,
+  "graph_snapshots": 39,
+  "graph_edges_now": 382,
+  "labels": 30,
+  "actions": 15,
+  "certificates": 0
+ }
+}

@@ -1,0 +1,4 @@
+
+=== kedro ===
+    LLM busy (http://localhost:11434/v1 answered HTTP 500: b'{"error":{"me...), retry 1 in 15s
+kedro: 183s, tests=on, LLM calls so far 2

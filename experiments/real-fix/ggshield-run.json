@@ -1,0 +1,60 @@
+{
+ "repo": "ggshield",
+ "head": "5240dd6bb4c0d7b8792e7131fe6c33d2fea90fee",
+ "rules": {
+  "written": 522,
+  "certified": 0,
+  "changes": {
+   "new": 0,
+   "kept": 0,
+   "retired": 0
+  },
+  "verified": true
+ },
+ "violations": 24,
+ "enforceable": 5,
+ "demoted": [],
+ "outcomes": [
+  {
+   "edge": "ggshield.cmd.machine->ggshield.cmd.honeytoken",
+   "rule": "R-ggshield-ggshield-layers-375",
+   "outcome": "left_standing",
+   "why": "no passing draft"
+  },
+  {
+   "edge": "ggshield.cmd.install->ggshield.verticals.ai",
+   "rule": "R-ggshield-verticals-cmd-transversals-26",
+   "outcome": "left_standing",
+   "why": "no passing draft"
+  },
+  {
+   "edge": "ggshield.cmd.secret->ggshield.verticals.ai",
+   "rule": "R-ggshield-verticals-cmd-transversals-46",
+   "outcome": "left_standing",
+   "why": "no passing draft"
+  },
+  {
+   "edge": "ggshield.cmd.auth->ggshield.verticals.auth",
+   "rule": "R-ggshield-verticals-cmd-transversals-7",
+   "outcome": "left_standing",
+   "why": "no passing draft"
+  },
+  {
+   "edge": "ggshield.cmd.auth->ggshield.verticals.hmsl",
+   "rule": "R-ggshield-verticals-cmd-transversals-8",
+   "outcome": "left_standing",
+   "why": "no passing draft"
+  }
+ ],
+ "ledger": {
+  "hyperedges": 856,
+  "bulk": 4,
+  "files": 414,
+  "components": 44,
+  "graph_snapshots": 59,
+  "graph_edges_now": 192,
+  "labels": 48,
+  "actions": 23,
+  "certificates": 0
+ }
+}

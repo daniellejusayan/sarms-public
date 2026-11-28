@@ -1,0 +1,42 @@
+{
+ "repo": "sqlfluff",
+ "head": "63fd396b5c0af320810724bbc4a5d3327d033093",
+ "rules": {
+  "written": 42,
+  "certified": 27,
+  "changes": {
+   "new": 0,
+   "kept": 27,
+   "retired": 0
+  },
+  "verified": true
+ },
+ "violations": 5,
+ "enforceable": 2,
+ "demoted": [],
+ "outcomes": [
+  {
+   "edge": "sqlfluff.core.errors->sqlfluff.core.parser",
+   "rule": "R-sqlfluff-Dependency-layers-within-core-19",
+   "outcome": "left_standing",
+   "why": "no passing draft"
+  },
+  {
+   "edge": "sqlfluff.core.errors->sqlfluff.core.rules",
+   "rule": "R-sqlfluff-Dependency-layers-within-core-13",
+   "outcome": "left_standing",
+   "why": "no passing draft"
+  }
+ ],
+ "ledger": {
+  "hyperedges": 4067,
+  "bulk": 17,
+  "files": 525,
+  "components": 35,
+  "graph_snapshots": 99,
+  "graph_edges_now": 143,
+  "labels": 10,
+  "actions": 65,
+  "certificates": 27
+ }
+}

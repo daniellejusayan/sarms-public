@@ -1,0 +1,36 @@
+{
+ "repo": "mlrun",
+ "head": "1c1d2cbe801aa507d117cb6ab6710bb2487c5f6e",
+ "rules": {
+  "written": 44,
+  "certified": 22,
+  "changes": {
+   "new": 0,
+   "kept": 22,
+   "retired": 0
+  },
+  "verified": true
+ },
+ "violations": 24,
+ "enforceable": 1,
+ "demoted": [],
+ "outcomes": [
+  {
+   "edge": "tests->framework",
+   "rule": "R-mlrun-MLRun-tests-shouldn-t-import-server-code-2",
+   "outcome": "left_standing",
+   "why": "no passing draft"
+  }
+ ],
+ "ledger": {
+  "hyperedges": 5265,
+  "bulk": 23,
+  "files": 1544,
+  "components": 80,
+  "graph_snapshots": 160,
+  "graph_edges_now": 518,
+  "labels": 72,
+  "actions": 76,
+  "certificates": 22
+ }
+}
