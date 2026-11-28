@@ -1,9 +1,13 @@
 """A readable results summary at the end of every pytest run: what each group of tests checks, what passed or
 failed, and what the safer-fixes tests show. Add `--results-file PATH` to also save the summary as Markdown."""
+import os
 import sys
 import time
 from collections import defaultdict
 from pathlib import Path
+
+# Tests never write a .salt into the repository: they use a fixed test salt unless a test sets its own.
+os.environ.setdefault("RMS_SALT", "sarms-test-salt")
 
 # What each reproducing test shows when it passes: the defect it guards against, in plain words.
 FINDINGS = {

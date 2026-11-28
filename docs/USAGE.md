@@ -15,11 +15,12 @@ PowerShell (Windows) and bash (macOS/Linux); everything is run from the folder w
    uv run python reproduce.py demo        # optional: see the whole loop on a tiny example first
    ```
 
-3. Optional: a signing key. Every gate decision is signed so that the kernel lands only a decision nobody altered.
-   Put a secret string in a file named `.salt` in the SARMS folder (it is git-ignored); without it, a built-in
-   development key is used, which is fine for trying SARMS but not for trusting records across machines. The
-   older study tools in `tools/` (for example `tools/run_step1.py`) also need a salt for pseudonymising author
-   e-mails: set `RMS_SALT` (PowerShell `$env:RMS_SALT = "..."`, bash `export RMS_SALT=...`) or use the same `.salt`.
+3. Nothing to do for privacy: author names are never stored in clear. The ledger stores a salted hash, and on the
+   first run SARMS creates a random secret in a file named `.salt` in the SARMS folder (git-ignored). **Keep that
+   file**: it keeps the pseudonyms stable between runs, and the gate also uses it to sign its decisions, so the
+   kernel lands only a decision nobody altered. To share pseudonyms across machines or with your team, use the same
+   secret everywhere: copy the file, or set `RMS_SALT` (PowerShell `$env:RMS_SALT = "..."`, bash
+   `export RMS_SALT=...`). The older study tools in `tools/` (for example `tools/run_step1.py`) require it.
 
 ## 2. Tell SARMS your architecture rules
 

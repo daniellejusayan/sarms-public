@@ -25,6 +25,8 @@ from pathlib import Path
 import duckdb
 import pandas as pd
 
+from sarms.mining.common import salt_or_create
+
 DDL = """
 CREATE TABLE IF NOT EXISTS nodes       (id VARCHAR PRIMARY KEY, kind VARCHAR, parent VARCHAR, first_seen TIMESTAMPTZ, last_seen TIMESTAMPTZ);
 CREATE TABLE IF NOT EXISTS hyperedges  (sha VARCHAR PRIMARY KEY, idx INTEGER, ts TIMESTAMPTZ, author_hash VARCHAR, n_files INTEGER,
@@ -42,8 +44,9 @@ CREATE TABLE IF NOT EXISTS certificates(rule_id VARCHAR, run_sha VARCHAR, axioms
 """
 
 
-def _hash(s: str) -> str:
-    return hashlib.sha256(s.encode()).hexdigest()[:16]
+def _hash(s: str, salt: str = "") -> str:
+    """Pseudonym of an author name: salted SHA-256, first 16 hex characters (see sarms.mining.common.salt_or_create)."""
+    return hashlib.sha256((salt + s).encode()).hexdigest()[:16]
 
 
 class Ledger:
@@ -64,7 +67,8 @@ class Ledger:
             return 0
         hyper = df.groupby("sha").agg(idx=("idx", "first"), ts=("ts", "first"), author=("author", "first"),
                                       n_files=("path", "nunique"), n_components=("component", "nunique")).reset_index()
-        hyper["author_hash"] = hyper.author.map(_hash)
+        salt = salt_or_create()
+        hyper["author_hash"] = hyper.author.map(lambda a: _hash(a, salt))
         hyper["bulk"] = hyper.n_files > bulk_files
         hyper["source"] = hyper.author.map(source_of) if source_of else "human"
         self.db.register("h", hyper[["sha", "idx", "ts", "author_hash", "n_files", "n_components", "bulk", "source"]])

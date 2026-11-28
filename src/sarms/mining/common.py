@@ -3,7 +3,8 @@
 Paths (run every command from the sarms repository root):
   data/raw/REPO/          clones (git-ignored); REPO is the repository name without the owner
   data/REPO/              derived files (Parquet is git-ignored this week)
-  .salt                   the team's secret salt (git-ignored), or RMS_SALT in the environment
+  .salt                   the secret salt (git-ignored), or RMS_SALT in the environment; created at random
+                          on first use by the ledger if neither exists (salt_or_create)
 
 History is always the first-parent chain of the default branch, so every merge commit is
 read as its diff against parents[0]: what that push added to the branch.
@@ -149,6 +150,23 @@ def salt() -> str:
         s = Path(".salt").read_text().strip()
     if not s:
         sys.exit("No salt: put the team's secret in .salt (git-ignored) or set RMS_SALT.")
+    return s
+
+
+def salt_or_create() -> str:
+    """The salt for pseudonyms in the ledger: RMS_SALT, else .salt, else a new random salt written to .salt.
+
+    Author names are never stored in clear; they are stored as a salted hash, so a guessed name cannot be confirmed
+    by hashing it. Creating the salt on first use keeps that true by default, and keeping the file keeps the pseudonyms
+    stable between runs (a different salt changes only the pseudonyms, never a count)."""
+    s = os.environ.get("RMS_SALT", "").strip()
+    if not s and Path(".salt").exists():
+        s = Path(".salt").read_text().strip()
+    if not s:
+        import secrets  # noqa: PLC0415
+
+        s = secrets.token_hex(16)
+        Path(".salt").write_text(s + "\n")
     return s
 
 

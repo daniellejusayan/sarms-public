@@ -15,10 +15,12 @@ the proposal; this is the operational version the team follows.
 
 Commit author names and e-mail addresses are personal data. They never leave the clone:
 `sarms.mining.first_parent` writes `author_hash` = SHA-256 of a team salt plus the lowercased
-e-mail, truncated to 16 hex characters. The salt lives in `.salt` (git-ignored; `.salt.example`
-is the committed placeholder) and is shared between members outside git. Without the salt the
-hash cannot be reversed or matched across projects; with it, the same author gets the same
-hash across our repositories, which is all the analysis needs. Names are not stored at all.
+e-mail, and the ledger (`sarms.ledger.hypergraph`) writes `author_hash` = SHA-256 of the salt plus
+the author name, both truncated to 16 hex characters. The salt is `RMS_SALT` or the file `.salt`
+(git-ignored), shared between members outside git; if neither exists, the ledger creates a random
+`.salt` on first use, so pseudonyms are always salted. Without the salt the hash cannot be
+reversed, confirmed by guessing a name, or matched across projects; with it, the same author gets
+the same hash across our repositories, which is all the analysis needs. Names are not stored at all.
 Commit messages and PR text may contain names; they are kept in `data/` (git-ignored) and
 quoted in reports only with the name removed.
 

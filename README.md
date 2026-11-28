@@ -97,8 +97,9 @@ Every stage on its own: [`docs/runbook-commands.md`](docs/runbook-commands.md).
 - Windows 11, Python 3.13 (installed by uv; any Python ≥ 3.11 works), git 2.51.
 - Language model for RQ1/RQ2 drafts: `qwen2.5-coder:latest` (7B) through Ollama, model ID `dae161e27b0e`, temperature 0.
   Only the optional experiment scripts use it; `reproduce.py` does not.
-- No author names or e-mails are stored in clear (see [`docs/ethics.md`](docs/ethics.md)). `reproduce.py` sets a public
-  salt for the study tools automatically; a salt changes only pseudonyms, never a count.
+- No author names or e-mails are stored in clear: only salted hashes (see [`docs/ethics.md`](docs/ethics.md)). SARMS
+  creates a random `.salt` on first use; `reproduce.py` sets a public salt instead. A salt changes only pseudonyms,
+  never a count.
 
 ## Repository layout
 
