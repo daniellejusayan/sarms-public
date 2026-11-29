@@ -5,13 +5,15 @@ PowerShell (Windows) and bash (macOS/Linux); everything is run from the folder w
 
 ## 1. Install (once)
 
-1. Install [git](https://git-scm.com/) and [uv](https://docs.astral.sh/uv/getting-started/installation/).
+1. Install [git](https://git-scm.com/) and [uv](https://docs.astral.sh/uv/getting-started/installation/)
+   (Windows: `powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"`;
+   macOS/Linux: `curl -LsSf https://astral.sh/uv/install.sh | sh`).
 2. Clone and set up SARMS:
 
    ```bash
    git clone https://github.com/daniellejusayan/sarms-public.git sarms
    cd sarms
-   uv sync --all-groups
+   uv sync                              # first time: Python plus about 260 MB of packages
    uv run python reproduce.py demo        # optional: see the whole loop on a tiny example first
    ```
 

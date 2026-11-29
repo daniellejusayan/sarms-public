@@ -13,18 +13,31 @@ drafts), **Execute** (the kernel), over shared **Knowledge** (a DuckDB ledger of
 **Course:** 1305394 Seminar in Software Engineering, Mae Fah Luang University, 1/2569 ·
 **Advisor:** Dr. Nacha Chondamrongkul
 
-## Try it in five minutes
+## Try it
 
-You need [git](https://git-scm.com/) and [uv](https://docs.astral.sh/uv/) (it installs the right Python for you).
+You need [uv](https://docs.astral.sh/uv/getting-started/installation/) (it also installs the right Python for you)
+and [git](https://git-scm.com/). Install uv with one command:
+
+```powershell
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"   # Windows
+```
+```bash
+curl -LsSf https://astral.sh/uv/install.sh | sh                                   # macOS / Linux
+```
+
+Then:
 
 ```bash
 git clone https://github.com/daniellejusayan/sarms-public.git sarms && cd sarms
-uv sync --all-groups
+uv sync                              # first time only: downloads Python and about 260 MB of packages
 uv run python reproduce.py demo
 ```
 
 Got the code as a ZIP download instead (for example from an anonymised review copy)? Skip the `git clone` line:
 unzip, open a terminal in the unzipped folder, and run the other two commands. Nothing here needs the Git history.
+
+**How long it takes.** The first `uv sync` depends on your connection: well under a minute on a fast one, several
+minutes on a slow one. After that, `demo` takes about 15 seconds and `check` a few seconds.
 
 The demo builds a tiny project with one rule ("the UI must not import the database layer"), pushes a change that
 breaks it, and runs SARMS. You see every step and, at the end:
@@ -44,10 +57,14 @@ breaks it, and runs SARMS. You see every step and, at the end:
 
 | Command | Time | Needs | What it shows |
 | --- | --- | --- | --- |
-| `uv run python reproduce.py check` | 1 min | nothing (offline) | Rebuilds every table and number in the paper from the raw results in `experiments/` and compares them with the paper: RQ1–RQ4. |
-| `uv run python reproduce.py demo` | 1 min | nothing (offline) | The whole loop on a tiny repository (above). |
-| `uv run python reproduce.py subject usethis-python` | 1 min | network | Re-runs one field-run subject at the exact commit the paper analysed and compares its row. Try `sqlfluff` (about 5 min) for one with violations and certified rules. |
-| `uv run python reproduce.py field --only-ok` | 4–8 h | network, disk | Re-runs all 29 completed subjects of the field run (RQ1) and compares each with the paper. Drop `--only-ok` to retry the 9 that failed too. |
+| `uv run python reproduce.py check` | seconds | nothing (offline) | Rebuilds every table and number in the paper from the raw results in `experiments/` and compares them with the paper: RQ1–RQ4. |
+| `uv run python reproduce.py demo` | about 15 s | nothing (offline) | The whole loop on a tiny repository (above). |
+| `uv run python reproduce.py subject usethis-python` | about 30 s | network | Re-runs one field-run subject at the exact commit the paper analysed and compares its row. Try `sqlfluff` (about 2 min) for one with violations and certified rules. |
+| `uv run python reproduce.py field --only-ok` | about 5 h, plus cloning | network, several GB of disk | Re-runs all 29 completed subjects of the field run (RQ1) and compares each with the paper. Drop `--only-ok` to retry the 9 that failed too. |
+
+Times are from our Windows laptop; yours will differ with your machine and connection. `uv run pytest -q` (SARMS's own
+111 tests) takes about 3 minutes. The optional study test that needs PyTorch is skipped unless you run
+`uv sync --group hgnn` (an extra 500 MB).
 
 Expected output of `check` (shortened):
 

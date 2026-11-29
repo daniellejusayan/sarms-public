@@ -49,6 +49,10 @@ def test_graph_extract_on_ourselves(tmp_path):
     import subprocess
     import sys
 
+    import pytest
+
+    if subprocess.run(["git", "rev-parse", "--verify", "-q", "HEAD"], capture_output=True).returncode != 0:
+        pytest.skip("no Git history here (e.g. a ZIP download): this test analyses SARMS's own last commit")
     out = tmp_path / "g"
     p = subprocess.run([sys.executable, "-m", "sarms.graph.extract", ".", "--sha", "HEAD", "--root", "sarms", "--src", "src", "--out", str(out)],
                        capture_output=True, text=True)

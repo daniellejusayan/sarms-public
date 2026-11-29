@@ -1,6 +1,6 @@
 """Reproduce the results of the SARMS paper and see the system work.
 
-Run from the repository root, after `uv sync --all-groups`:
+Run from the repository root, after `uv sync`:
 
     uv run python reproduce.py check              # minutes, offline: rebuild every table and number from the shipped results
     uv run python reproduce.py demo               # minutes, offline: the whole loop on a tiny repository, step by step
