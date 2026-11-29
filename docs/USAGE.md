@@ -17,6 +17,9 @@ PowerShell (Windows) and bash (macOS/Linux); everything is run from the folder w
    uv run python reproduce.py demo        # optional: see the whole loop on a tiny example first
    ```
 
+   Got the code as a ZIP file instead (for example from an anonymous review link)? Unzip it, open a terminal in the
+   unzipped folder, and run the same commands from `uv sync` on. Nothing needs Git except step 6.
+
 3. Nothing to do for privacy: author names are never stored in clear. The ledger stores a salted hash, and on the
    first run SARMS creates a random secret in a file named `.salt` in the SARMS folder (git-ignored). **Keep that
    file**: it keeps the pseudonyms stable between runs, and the gate also uses it to sign its decisions, so the
